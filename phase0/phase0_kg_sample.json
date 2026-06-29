@@ -1,0 +1,5661 @@
+{
+  "nodes": [
+    {
+      "id": "world",
+      "type": "World",
+      "name": "StoryWorld",
+      "description": "物語世界全体（世界観・ルールの親ノード）",
+      "source_category": "world",
+      "source_index": 0,
+      "aliases": [],
+      "evidence_text": []
+    },
+    {
+      "id": "char_383fb29da2",
+      "type": "Character",
+      "name": "ロゼッタ",
+      "description": "物語に登場する人物",
+      "source_category": "characters",
+      "source_index": 0,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"少女――ロゼッタ は、ゆっくりと呼吸を始めた。\"}",
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"ロゼッタが目を覚ましてから数分。\"}",
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"ロゼッタは息を呑んだ。\"}",
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"ロゼッタは全身が凍りつくような感覚に襲われた。\"}",
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"ロゼッタは息を荒げながら身を伏せた。\"}",
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"ロゼッタはひんやりとした夜風を胸いっぱいに吸い込んだ。\"}",
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。\"}",
+        "{\"chunk_id\": \"chunk_00009\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑦　“生きる”ための刃\", \"text\": \"「ロゼッタ、お前の右腕はもう武器にはならん。\"}",
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。\"}",
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ロゼッタとホーゲルはその陰に身を滑り込ませた。\"}",
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"ロゼッタの背筋が凍る。\"}",
+        "{\"chunk_id\": \"chunk_00013\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑪　激突\", \"text\": \"ロゼッタは、即席の盾を構えた。\"}",
+        "{\"chunk_id\": \"chunk_00014\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑫　スパルタカス・プログラム\", \"text\": \"ロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。\"}",
+        "{\"chunk_id\": \"chunk_00015\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑬　帝国の計画\", \"text\": \"ロゼッタはふらつきながら膝をついた。\"}",
+        "{\"chunk_id\": \"chunk_00016\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑭　決意\", \"text\": \"ロゼッタはベッド代わりの金属板に腰を下ろしていた。\"}",
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"不意にロゼッタがつぶやいた\"}",
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"目覚めたロゼッタにホーゲルが言った\"}",
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。\"}",
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"ロゼッタの前に立つ黒鎧の皇帝\"}",
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。\"}",
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"ロゼッタの視界は完全にひっくり返った。\"}",
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"ロゼッタ（スパルタカス）は肩で息をしながら笑った。\"}",
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。\"}",
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"右腕を失ったロゼッタの身体が、突然、石像のように硬直した。\"}",
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。\"}",
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"彼はロゼッタの前に身を投げ出した。\"}"
+      ]
+    },
+    {
+      "id": "char_bf2c13bc11",
+      "type": "Character",
+      "name": "皇帝",
+      "description": "物語に登場する人物",
+      "source_category": "characters",
+      "source_index": 2,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"帝国の歴史上、これを身につける資格を持つ者は――ただ一人。\"}",
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。\"}",
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"ロゼッタの前に立つ黒鎧の皇帝\"}",
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"皇帝は、黒い影のように微動だにせず立っていた。\"}",
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"皇帝だけはその場から動かない。\"}",
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"赤い爪痕が皇帝に刻まれてた。\"}",
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"皇帝は静かに立ち止まった。\"}",
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"皇帝が片方の手をロゼッタへ向けて掲げていた。\"}",
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。\"}",
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"黒鎧の皇帝が一歩踏み出すよりも早く\"}"
+      ]
+    },
+    {
+      "id": "char_c3aded6e93",
+      "type": "Character",
+      "name": "スパルタカス",
+      "description": "物語に登場する人物",
+      "source_category": "characters",
+      "source_index": 3,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。\"}",
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"ロゼッタ（スパルタカス）は肩で息をしながら笑った。\"}",
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"ロゼッタの体内で“スパルタカス”が怒号のように響く。\"}",
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"スパルタカスの声が、初めて混じりけのない焦りを帯びた。\"}",
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。\"}"
+      ]
+    },
+    {
+      "id": "char_b1b81f9fb6",
+      "type": "Character",
+      "name": "白衣の人物",
+      "description": "物語に登場する人物",
+      "source_category": "characters",
+      "source_index": 4,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"その時、皇帝の背後から、静かに近づく白衣の影があった。\"}"
+      ]
+    },
+    {
+      "id": "org_827f50dfd9",
+      "type": "Organization",
+      "name": "帝国",
+      "description": "物語内の組織・勢力",
+      "source_category": "organizations",
+      "source_index": 0,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。\"}",
+        "{\"chunk_id\": \"chunk_00015\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑬　帝国の計画\", \"text\": \"帝国の“大陸覇権”が生まれる。\"}",
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"帝国はそれを隠して……兵をそのまま使ったのね\"}",
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"普通の帝国兵が着る親衛装甲とは明らかに異なる\"}"
+      ]
+    },
+    {
+      "id": "org_f6fc152cbd",
+      "type": "Organization",
+      "name": "皇帝直属親衛隊",
+      "description": "物語内の組織・勢力",
+      "source_category": "organizations",
+      "source_index": 2,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"皇帝直属親衛隊、第七分隊が皇城制圧を試みる。\"}"
+      ]
+    },
+    {
+      "id": "org_b72b84f9f3",
+      "type": "Organization",
+      "name": "帝国中央研究院",
+      "description": "物語内の組織・勢力",
+      "source_category": "organizations",
+      "source_index": 3,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00018\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの\", \"text\": \"【帝国中央研究院・極秘文書】\"}"
+      ]
+    },
+    {
+      "id": "org_cf4f0a14c0",
+      "type": "Organization",
+      "name": "十二枢機軍評議会",
+      "description": "物語内の組織・勢力",
+      "source_category": "organizations",
+      "source_index": 4,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00018\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの\", \"text\": \"閲覧権限：十二枢機軍評議会のみ\"}"
+      ]
+    },
+    {
+      "id": "org_ca599ccdbf",
+      "type": "Organization",
+      "name": "黒衛兵",
+      "description": "物語内の組織・勢力",
+      "source_category": "organizations",
+      "source_index": 5,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"それが、旧帝国最強の親衛隊——〈黒衛兵〉。\"}"
+      ]
+    },
+    {
+      "id": "org_2bbb0a9b83",
+      "type": "Organization",
+      "name": "黒龍特化異能兵",
+      "description": "物語内の組織・勢力",
+      "source_category": "organizations",
+      "source_index": 6,
+      "aliases": [],
+      "evidence_text": []
+    },
+    {
+      "id": "org_ce5be650d6",
+      "type": "Organization",
+      "name": "帝国軍",
+      "description": "物語内の組織・勢力",
+      "source_category": "organizations",
+      "source_index": 7,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"帝国正規の拘束部隊だ。\"}"
+      ]
+    },
+    {
+      "id": "term_97c2949137",
+      "type": "Concept",
+      "name": "機械化剣闘士",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 0,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00001\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む\", \"text\": \"《機械化剣闘士》\"}"
+      ]
+    },
+    {
+      "id": "term_3c7218b63a",
+      "type": "Concept",
+      "name": "テラフォーム",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 1,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00001\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む\", \"text\": \"——テラフォーム。\"}"
+      ]
+    },
+    {
+      "id": "term_f35da86d29",
+      "type": "Concept",
+      "name": "剣闘士",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 2,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"かつて大陸全体が熱狂した　”剣闘士”\"}",
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"「……お前は本当に剣闘士のままだな」\"}",
+        "{\"chunk_id\": \"chunk_00015\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑬　帝国の計画\", \"text\": \"剣闘士としての戦闘適応強化……\"}",
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。\"}",
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"立てって言われたら立つんだよ、剣闘士ってのはなァ！\"}",
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"元剣闘士としては惜しいが、実験体としての価値は依然として高い。\"}"
+      ]
+    },
+    {
+      "id": "term_46a7be02e6",
+      "type": "Concept",
+      "name": "自律兵器",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 3,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"自律兵器は暴走し、スカベンジャーは殺し合い、\"}"
+      ]
+    },
+    {
+      "id": "term_80d508a8a2",
+      "type": "Concept",
+      "name": "スカベンジャー",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 4,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"自律兵器は暴走し、スカベンジャーは殺し合い、\"}"
+      ]
+    },
+    {
+      "id": "term_a1b52eb981",
+      "type": "Concept",
+      "name": "機械獣",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 5,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"地下には機械獣がうろついている。\"}"
+      ]
+    },
+    {
+      "id": "term_8e044e8d69",
+      "type": "Concept",
+      "name": "機械棺桶",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 6,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"機械棺桶の再起動を成功させた張本人\"}"
+      ]
+    },
+    {
+      "id": "term_f7da8a1c60",
+      "type": "Concept",
+      "name": "処分者",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 7,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。\"}"
+      ]
+    },
+    {
+      "id": "term_f372197f7b",
+      "type": "Concept",
+      "name": "機械兵《回収者》",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 8,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。\"}"
+      ]
+    },
+
+    {
+      "id": "term_d60c490de2",
+      "type": "Concept",
+      "name": "覚醒候補",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 10,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。\"}"
+      ]
+    },
+    {
+      "id": "term_b706403ea6",
+      "type": "Concept",
+      "name": "エネルギーブレード",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 11,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——\"}"
+      ]
+    },
+    {
+      "id": "term_4d0b82e088",
+      "type": "Concept",
+      "name": "人工心臓",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 12,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、\"}"
+      ]
+    },
+    {
+      "id": "term_b65eae18e8",
+      "type": "Concept",
+      "name": "限定モード",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 13,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"《感情値：閾値突破——限定モードへ移行》\"}"
+      ]
+    },
+    {
+      "id": "term_d0f6ff7bc3",
+      "type": "Concept",
+      "name": "EMP起爆器",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 14,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。\"}"
+      ]
+    },
+    {
+      "id": "term_a05ae5640e",
+      "type": "Concept",
+      "name": "監視ドローン",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 16,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。\"}"
+      ]
+    },
+    {
+      "id": "term_e0dc1976af",
+      "type": "Concept",
+      "name": "旧地下鉄メンテナンス区画",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 17,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。\"}"
+      ]
+    },
+    {
+      "id": "term_5f46341810",
+      "type": "Concept",
+      "name": "機械化兵",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 18,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"おそらく……機械化兵、あるいはそれに類する強化兵だ。\"}"
+      ]
+    },
+    {
+      "id": "term_21fe0418a4",
+      "type": "Concept",
+      "name": "アジト",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 19,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"「もうすぐ俺のアジトがある。そこで一度休憩だ」\"}"
+      ]
+    },
+    {
+      "id": "term_61532177e4",
+      "type": "Concept",
+      "name": "戦闘モード",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 20,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"戦闘モードの警戒アルゴリズムが過敏に作動していた。\"}"
+      ]
+    },
+    {
+      "id": "term_2664e27eb0",
+      "type": "Concept",
+      "name": "修復ベッド",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 21,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"中央には古い医療ユニットを改造した修復ベッド。\"}"
+      ]
+    },
+    {
+      "id": "term_4bcae1944d",
+      "type": "Concept",
+      "name": "再生薬",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 22,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"再生薬で筋繊維も部分的に再生中だ。\"}"
+      ]
+    },
+    {
+      "id": "term_97f1a4677f",
+      "type": "Concept",
+      "name": "黒龍兵",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 23,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"黒龍兵との戦闘で受けた損傷は想像以上に深く、\"}",
+        "{\"chunk_id\": \"chunk_00014\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑫　スパルタカス・プログラム\", \"text\": \"黒龍兵が壊れた脚を使って最後の突進を行う。\"}",
+        "{\"chunk_id\": \"chunk_00016\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑭　決意\", \"text\": \"スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが\"}"
+      ]
+    },
+    {
+      "id": "term_1304f1e6ce",
+      "type": "Concept",
+      "name": "旧帝国",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 24,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。\"}"
+      ]
+    },
+    {
+      "id": "term_aed713396d",
+      "type": "Concept",
+      "name": "再構成試験区画《Re-Frame 07》",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 25,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。\"}"
+      ]
+    },
+  
+    {
+      "id": "term_de94f75c59",
+      "type": "Concept",
+      "name": "黒龍部隊",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 27,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00009\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑦　“生きる”ための刃\", \"text\": \"「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。\"}",
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"黒龍部隊の精鋭兵。\"}"
+      ]
+    },
+    {
+      "id": "term_3ba870a3b5",
+      "type": "Concept",
+      "name": "スクラップ・ブレード",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 28,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。\"}"
+      ]
+    },
+    {
+      "id": "term_697e3715fc",
+      "type": "Concept",
+      "name": "装甲外骨格",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 30,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している\"}"
+      ]
+    },
+    {
+      "id": "term_8913bfdb99",
+      "type": "Concept",
+      "name": "インパクト・ロッド",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 31,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、\"}"
+      ]
+    },
+    {
+      "id": "term_a80b6155ff",
+      "type": "Concept",
+      "name": "黒龍",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 32,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"黒龍はもう本格的に包囲網を敷いてきてる。\"}"
+      ]
+    },
+    {
+      "id": "term_ddb6bd8dfa",
+      "type": "Concept",
+      "name": "盾",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 33,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"「“盾”だ」\"}"
+      ]
+    },
+    {
+      "id": "term_f2bb649202",
+      "type": "Concept",
+      "name": "対機械化特化",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 34,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"“対機械化特化”の異能兵士黒龍特化異能兵。\"}"
+      ]
+    },
+    {
+      "id": "term_b1dbde5648",
+      "type": "Concept",
+      "name": "スパルタカス・プログラム",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 36,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00014\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑫　スパルタカス・プログラム\", \"text\": \"《SPARTACUS PROGRAM—FORBIDDEN SEAL LIFTED》\"}"
+      ]
+    },
+    {
+      "id": "term_970887e7d3",
+      "type": "Concept",
+      "name": "スパルタカス計画",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 37,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00015\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑬　帝国の計画\", \"text\": \"【スパルタカス計画 ― 目的コード：機密指定】\"}",
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"スパルタカス計画——。あれは、帝国が大陸を奪うための道具だった\"}"
+      ]
+    },
+    {
+      "id": "term_827f50dfd9",
+      "type": "Concept",
+      "name": "帝国",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 39,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00016\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑭　決意\", \"text\": \"帝国のためでも、誰のためでもない。\"}"
+      ]
+    },
+    {
+      "id": "term_0c905352fa",
+      "type": "Concept",
+      "name": "極秘：帝国崩壊報告書",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 40,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。\"}"
+      ]
+    },
+    {
+      "id": "term_b2e50aed74",
+      "type": "Concept",
+      "name": "混植因子",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 41,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる……\"}",
+        "{\"chunk_id\": \"chunk_00018\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの\", \"text\": \"〈混植因子〉の“完全発現型”として作成された唯一の成功例である。\"}"
+      ]
+    },
+    {
+      "id": "term_0c9e05d905",
+      "type": "Concept",
+      "name": "深層因子抑制機構（DFI）",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 42,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00018\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの\", \"text\": \"“深層因子抑制機構（DFI）”を連続稼働。\"}"
+      ]
+    },
+    {
+      "id": "term_32abefeeca",
+      "type": "Concept",
+      "name": "赤き皇印",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 43,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"胸に刻まれた“赤き皇印”。\"}"
+      ]
+    },
+    {
+      "id": "term_a780eb6deb",
+      "type": "Concept",
+      "name": "儀礼剣",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 44,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。\"}"
+      ]
+    },
+    {
+      "id": "term_8740d69eb8",
+      "type": "Concept",
+      "name": "源核",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 45,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"やがてあいつは“源核”に覚醒した。\"}",
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。\"}",
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"彼らの胸の“種”が皇帝の源核に共鳴し、\"}",
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"圧縮された闘争本能と“源核”の余波がまとわりついたそれは\"}"
+      ]
+    },
+    {
+      "id": "term_93629988ac",
+      "type": "Concept",
+      "name": "適応型閃力",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 46,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"“適応型閃力”。\"}"
+      ]
+    },
+    {
+      "id": "term_ca599ccdbf",
+      "type": "Concept",
+      "name": "黒衛兵",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 47,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"そして闇の中から、〈黒衛兵〉たちが歩み出た。\"}",
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"黒衛兵たちの円陣が一歩、二歩と後退した。\"}"
+      ]
+    },
+    {
+      "id": "term_2a1859023f",
+      "type": "Concept",
+      "name": "オリジン",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 48,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"「くそっ……オリジンの制御波だ！\"}",
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"“オリジン”が本気で取りに来てる！！\"}"
+      ]
+    },
+    {
+      "id": "term_ec48162a15",
+      "type": "Concept",
+      "name": "反逆者",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 49,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"てめぇの身体ん中に仕込まれた“反逆者”だよ。\"}"
+      ]
+    },
+    {
+      "id": "term_961e2a3641",
+      "type": "Concept",
+      "name": "黒剣",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 50,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"皇帝が黒剣を横に流す。\"}"
+      ]
+    },
+    {
+      "id": "term_540cb259e1",
+      "type": "Concept",
+      "name": "封印級の戦闘モード",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 51,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"“あれ”は……封印級の戦闘モードだ……！\"}"
+      ]
+    },
+    {
+      "id": "term_efd16567fc",
+      "type": "Concept",
+      "name": "帝国皇帝──コード：《皇帝威臨》",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 52,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"「帝国皇帝──コード：《皇帝威臨》」\"}"
+      ]
+    },
+    {
+      "id": "term_a4eb412884",
+      "type": "Concept",
+      "name": "ナノマシン",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 53,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"千切れた筋肉がナノマシンに引き寄せられ、\"}"
+      ]
+    },
+    {
+      "id": "term_fa782ad163",
+      "type": "Concept",
+      "name": "覇王形態",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 54,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……\"}"
+      ]
+    },
+    {
+      "id": "term_0db68a25cd",
+      "type": "Concept",
+      "name": "意識世界",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 57,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"ロゼッタの意識世界が、突然、泥のように沈み込む。\"}"
+      ]
+    },
+    {
+      "id": "term_9ad97f33a7",
+      "type": "Concept",
+      "name": "意識核",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 58,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"皇帝の手が、スパルタカスの“意識核”へと触れた。\"}"
+      ]
+    },
+    {
+      "id": "term_9d2f197495",
+      "type": "Concept",
+      "name": "オリジン・コア",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 59,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。\"}"
+      ]
+    },
+    {
+      "id": "term_21142020d3",
+      "type": "Concept",
+      "name": "帝国紋章",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 60,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"胸に輝く帝国紋章は、血のような赤。\"}"
+      ]
+    },
+    {
+      "id": "term_ccf7cb50c0",
+      "type": "Concept",
+      "name": "親衛隊",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 61,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。\"}"
+      ]
+    },
+    {
+      "id": "term_c3aded6e93",
+      "type": "Concept",
+      "name": "スパルタカス",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 62,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"スパルタカスの意識は五つに分かれ、世界へ散った。\"}"
+      ]
+    },
+    {
+      "id": "event_d850ba2159",
+      "type": "Event",
+      "name": "ロゼッタが機械棺桶から目覚める",
+      "description": "ロゼッタが機械棺桶から目覚める",
+      "source_category": "events",
+      "source_index": 0,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"白い蒸気が舞い散り、その中心に少女の姿があった。\"}"
+      ],
+      "participants": [
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_57fc5e9a9e",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタに話しかける",
+      "description": "ホーゲルがロゼッタに話しかける",
+      "source_category": "events",
+      "source_index": 1,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」\"}"
+      ],
+      "participants": [
+        "ホーゲル",
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_6d1d701601",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタを連れて逃げる",
+      "description": "ホーゲルがロゼッタを連れて逃げる",
+      "source_category": "events",
+      "source_index": 4,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"ホーゲルは彼女の手を引き、階段を駆け上がる。\"}"
+      ],
+      "participants": [
+        "ホーゲル",
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_31dba9ab75",
+      "type": "Event",
+      "name": "ロゼッタが衝撃波を放つ",
+      "description": "ロゼッタが衝撃波を放つ",
+      "source_category": "events",
+      "source_index": 5,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"衝撃波が放たれ、回収者の脚部を斜めに裂いた。\"}"
+      ],
+      "participants": [
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_e10e3742f8",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "description": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "source_category": "events",
+      "source_index": 6,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル",
+        "機械兵《回収者》"
+      ]
+    },
+    {
+      "id": "event_1f00178bce",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタを守るために体当たりをする。",
+      "description": "ホーゲルがロゼッタを守るために体当たりをする。",
+      "source_category": "events",
+      "source_index": 7,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_4c3395fa8f",
+      "type": "Event",
+      "name": "ロゼッタが“覚醒の片鱗”を発動させる。",
+      "description": "ロゼッタが“覚醒の片鱗”を発動させる。",
+      "source_category": "events",
+      "source_index": 8,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"ロゼッタは初めて　“覚醒の片鱗”　を発動させる。\"}"
+      ],
+      "participants": [
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_3354e32946",
+      "type": "Event",
+      "name": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+      "description": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+      "source_category": "events",
+      "source_index": 9,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"ロゼッタは刃の軌道を予測し、紙一重で回避した。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "壱式"
+      ]
+    },
+    {
+      "id": "event_079fd59e09",
+      "type": "Event",
+      "name": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+      "description": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+      "source_category": "events",
+      "source_index": 10,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。\"}"
+      ],
+      "participants": [
+        "ホーゲル",
+        "壱式"
+      ]
+    },
+    {
+      "id": "event_56d2affc5f",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+      "description": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+      "source_category": "events",
+      "source_index": 11,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"ロゼッタはホーゲルを支え、夜の廃都市を走り出した。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_864cd6cd20",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+      "description": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+      "source_category": "events",
+      "source_index": 12,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"二人は崩壊した高架道路の影を縫うように進む。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_5658c110ad",
+      "type": "Event",
+      "name": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+      "description": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+      "source_category": "events",
+      "source_index": 13,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"黒龍部隊は、廃線地下道そのものを“地形ごと”破壊して追い詰めるつもりだった。\"}"
+      ],
+      "participants": [
+        "黒龍部隊"
+      ]
+    },
+    {
+      "id": "event_169d10636d",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+      "description": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+      "source_category": "events",
+      "source_index": 14,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_a512c13624",
+      "type": "Event",
+      "name": "ロゼッタの右腕ユニットが再生不能になる",
+      "description": "ロゼッタの右腕ユニットが再生不能になる",
+      "source_category": "events",
+      "source_index": 15,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"《右腕ユニット：再生不能》\"}"
+      ],
+      "participants": [
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_1232140ae6",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタに新しい義手を装着する",
+      "description": "ホーゲルがロゼッタに新しい義手を装着する",
+      "source_category": "events",
+      "source_index": 16,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"ホーゲルは慎重に接続作業を始めた。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_d57c6561ff",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタのために武器を作る",
+      "description": "ホーゲルがロゼッタのために武器を作る",
+      "source_category": "events",
+      "source_index": 17,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00009\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑦　“生きる”ための刃\", \"text\": \"ホーゲルはスクラップの山をかき分けながら言った。\"}"
+      ],
+      "participants": [
+        "ホーゲル",
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_0b568f1b2d",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "description": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "source_category": "events",
+      "source_index": 18,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"ロゼッタが《ジャンク・ダーツ》を投げ込む。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル",
+        "黒龍部隊"
+      ]
+    },
+    {
+      "id": "event_1dbf6a08d4",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが撤退する",
+      "description": "ロゼッタとホーゲルが撤退する",
+      "source_category": "events",
+      "source_index": 19,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"「撤退だ、ロゼッタ！」\\n\\n「……わかった！　ルートは！」\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_433d983036",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "description": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "source_category": "events",
+      "source_index": 20,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ロゼッタとホーゲルはその陰に身を滑り込ませた。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_3894ac0c87",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタの壊れた義手を修理する。",
+      "description": "ホーゲルがロゼッタの壊れた義手を修理する。",
+      "source_category": "events",
+      "source_index": 21,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ホーゲルは壊れた義手を切開し、まだ生きている神経接続ケーブルを探った。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_12535927fe",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "description": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "source_category": "events",
+      "source_index": 22,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ホーゲルは壊れた自走砲の内部から、衝撃吸収材と古い装甲板を引きずり出す。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_5df06f9a37",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+      "description": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+      "source_category": "events",
+      "source_index": 23,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"「……行こう、ホーゲル。包囲が来る前に抜ける」\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_59756a58e6",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+      "description": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+      "source_category": "events",
+      "source_index": 24,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"ふたりは崩れた階段へ走り込み、下層街区へと消えていった。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_80cc314181",
+      "type": "Event",
+      "name": "ロゼッタが黒龍兵と戦う。",
+      "description": "ロゼッタが黒龍兵と戦う。",
+      "source_category": "events",
+      "source_index": 25,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"黒龍兵が再び動いた瞬間。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "黒龍兵"
+      ]
+    },
+    {
+      "id": "event_eeb04338cb",
+      "type": "Event",
+      "name": "ロゼッタが黒龍特化異能兵と戦う",
+      "description": "ロゼッタが黒龍特化異能兵と戦う",
+      "source_category": "events",
+      "source_index": 26,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00013\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑪　激突\", \"text\": \"ロゼッタは盾を前に突き出した。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "黒龍特化異能兵"
+      ]
+    },
+    {
+      "id": "event_754b51a06d",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+      "description": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+      "source_category": "events",
+      "source_index": 27,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00016\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑭　決意\", \"text\": \"２人は下層の小さな部屋へ逃げ込んだ。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_7da90176eb",
+      "type": "Event",
+      "name": "帝国が滅びた。",
+      "description": "帝国が滅びた。",
+      "source_category": "events",
+      "source_index": 28,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"「滅びたよ‥」\"}"
+      ],
+      "participants": [
+        "帝国"
+      ]
+    },
+    {
+      "id": "event_a463e60460",
+      "type": "Event",
+      "name": "剣闘士反乱が制御不能化した。",
+      "description": "剣闘士反乱が制御不能化した。",
+      "source_category": "events",
+      "source_index": 29,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"第一段階：〈波及〉—剣闘士反乱の制御不能化\"}"
+      ],
+      "participants": []
+    },
+    {
+      "id": "event_63e7f4f934",
+      "type": "Event",
+      "name": "帝国の中枢が崩壊した。",
+      "description": "帝国の中枢が崩壊した。",
+      "source_category": "events",
+      "source_index": 30,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"第四段階：〈自己破壊〉—帝国の中枢崩壊\"}"
+      ],
+      "participants": [
+        "帝国"
+      ]
+    },
+    {
+      "id": "event_66edd852e7",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタを発見し蘇らせた",
+      "description": "ホーゲルがロゼッタを発見し蘇らせた",
+      "source_category": "events",
+      "source_index": 31,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00018\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの\", \"text\": \"ホーゲルがその遺構を見つけて、彼女は蘇った。\"}"
+      ],
+      "participants": [
+        "ホーゲル",
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_a98416d284",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが装甲車に向かう",
+      "description": "ロゼッタとホーゲルが装甲車に向かう",
+      "source_category": "events",
+      "source_index": 32,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"二人は走り大通りの近くまでたどり着いた。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_ca4f7dfee2",
+      "type": "Event",
+      "name": "鎧の男が現れる",
+      "description": "鎧の男が現れる",
+      "source_category": "events",
+      "source_index": 33,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"次の瞬間、廃ビルの影から“それ”が姿を現した。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_ffb58e99fb",
+      "type": "Event",
+      "name": "ロゼッタとホーゲルが皇帝と対峙する。",
+      "description": "ロゼッタとホーゲルが皇帝と対峙する。",
+      "source_category": "events",
+      "source_index": 34,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "ホーゲル",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_de1e3367ba",
+      "type": "Event",
+      "name": "ロゼッタと皇帝のデュエルが始まる。",
+      "description": "ロゼッタと皇帝のデュエルが始まる。",
+      "source_category": "events",
+      "source_index": 35,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"いよいよ皇帝とのデュエルです。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_c65c317e86",
+      "type": "Event",
+      "name": "黒衛兵がロゼッタと皇帝を囲む。",
+      "description": "黒衛兵がロゼッタと皇帝を囲む。",
+      "source_category": "events",
+      "source_index": 36,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"無言のままロゼッタと皇帝の周囲を囲み、円を描く。\"}"
+      ],
+      "participants": [
+        "黒衛兵",
+        "ロゼッタ",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_747b36173f",
+      "type": "Event",
+      "name": "ロゼッタのスパルタカス・プログラムが起動する。",
+      "description": "ロゼッタのスパルタカス・プログラムが起動する。",
+      "source_category": "events",
+      "source_index": 37,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"——スパルタカス・プログラム：反乱因子稼働開始。\"}"
+      ],
+      "participants": [
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_9578f53fe4",
+      "type": "Event",
+      "name": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "description": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "source_category": "events",
+      "source_index": 38,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"ロゼッタは咄嗟に盾で受けた。\"}"
+      ],
+      "participants": [
+        "皇帝",
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_06ed219a10",
+      "type": "Event",
+      "name": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+      "description": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+      "source_category": "events",
+      "source_index": 39,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"赤い光の残像を引いて皇帝へ突進した。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_fe6078955e",
+      "type": "Event",
+      "name": "ロゼッタが皇帝に傷を負わせる。",
+      "description": "ロゼッタが皇帝に傷を負わせる。",
+      "source_category": "events",
+      "source_index": 40,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"皇帝の頬を、わずかに血が伝う。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_dc7dcf3778",
+      "type": "Event",
+      "name": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+      "description": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+      "source_category": "events",
+      "source_index": 41,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"ロゼッタの身体は最後の跳躍に入る。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_cb82a2cb75",
+      "type": "Event",
+      "name": "皇帝が初めての痛みを感じる",
+      "description": "皇帝が初めての痛みを感じる",
+      "source_category": "events",
+      "source_index": 42,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"皇帝にとっては“初めての痛み”だった。\"}"
+      ],
+      "participants": [
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_fd5b65c918",
+      "type": "Event",
+      "name": "皇帝がコード《皇帝威臨》を起動する",
+      "description": "皇帝がコード《皇帝威臨》を起動する",
+      "source_category": "events",
+      "source_index": 43,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"「帝国皇帝──コード：《皇帝威臨》」\"}"
+      ],
+      "participants": [
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_948e6210d7",
+      "type": "Event",
+      "name": "ロゼッタが皇帝に挑む",
+      "description": "ロゼッタが皇帝に挑む",
+      "source_category": "events",
+      "source_index": 44,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"もっと来いよ皇帝ェ！\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_2b1b1f19d8",
+      "type": "Event",
+      "name": "ロゼッタの身体が再生する",
+      "description": "ロゼッタの身体が再生する",
+      "source_category": "events",
+      "source_index": 46,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"折れた足が、強引に再生し、\"}"
+      ],
+      "participants": [
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_349070ea95",
+      "type": "Event",
+      "name": "ロゼッタが皇帝に蹴撃を放つ",
+      "description": "ロゼッタが皇帝に蹴撃を放つ",
+      "source_category": "events",
+      "source_index": 47,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_2382d23621",
+      "type": "Event",
+      "name": "皇帝が覇王形態に変化する",
+      "description": "皇帝が覇王形態に変化する",
+      "source_category": "events",
+      "source_index": 48,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"皇帝の身体表面に走るラインが逆流し、深紅から“光を吸い込む黒”へと反転。\"}"
+      ],
+      "participants": [
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_4ece3f64f0",
+      "type": "Event",
+      "name": "ロゼッタが皇帝に突撃する",
+      "description": "ロゼッタが皇帝に突撃する",
+      "source_category": "events",
+      "source_index": 49,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"ロゼッタは地面をえぐる勢いで加速し、皇帝へ突撃した。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_992f9dc555",
+      "type": "Event",
+      "name": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+      "description": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+      "source_category": "events",
+      "source_index": 50,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"皇帝の巨剣が、無音で振り上げられていた。\"}"
+      ],
+      "participants": [
+        "皇帝",
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_dc4a1b4725",
+      "type": "Event",
+      "name": "皇帝がスパルタカスを制御できないことを明かす",
+      "description": "皇帝がスパルタカスを制御できないことを明かす",
+      "source_category": "events",
+      "source_index": 51,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"“覚醒したスパルタカスの人格”だ。\"}"
+      ],
+      "participants": [
+        "皇帝",
+        "スパルタカス"
+      ]
+    },
+    {
+      "id": "event_27bd1abb98",
+      "type": "Event",
+      "name": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+      "description": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+      "source_category": "events",
+      "source_index": 52,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"右腕を失ったロゼッタの身体が、突然、石像のように硬直した。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_b10f19c68f",
+      "type": "Event",
+      "name": "スパルタカスが皇帝の影と戦う。",
+      "description": "スパルタカスが皇帝の影と戦う。",
+      "source_category": "events",
+      "source_index": 53,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"スパルタカスが地を踏み鳴らすと、精神世界の砂が爆ぜる。\"}"
+      ],
+      "participants": [
+        "スパルタカス",
+        "皇帝"
+      ]
+    },
+    {
+      "id": "event_79582eab2e",
+      "type": "Event",
+      "name": "スパルタカスの意識核が五方向へ裂ける。",
+      "description": "スパルタカスの意識核が五方向へ裂ける。",
+      "source_category": "events",
+      "source_index": 54,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"スパルタカスの意識核が五方向へ裂けた。\"}"
+      ],
+      "participants": [
+        "スパルタカス"
+      ]
+    },
+    {
+      "id": "event_dd8043ea9e",
+      "type": "Event",
+      "name": "皇帝がロゼッタを連れて行こうとする。",
+      "description": "皇帝がロゼッタを連れて行こうとする。",
+      "source_category": "events",
+      "source_index": 55,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"「連れていけ」\"}"
+      ],
+      "participants": [
+        "皇帝",
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_2c8754b940",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタを守るために現れる。",
+      "description": "ホーゲルがロゼッタを守るために現れる。",
+      "source_category": "events",
+      "source_index": 56,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"「──触るなァ！！　そいつは俺の　“患者”　だ！！」\"}"
+      ],
+      "participants": [
+        "ホーゲル",
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_7536d74cf2",
+      "type": "Event",
+      "name": "ホーゲルがロゼッタを守ろうとする",
+      "description": "ホーゲルがロゼッタを守ろうとする",
+      "source_category": "events",
+      "source_index": 57,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"彼はロゼッタの前に身を投げ出した。\"}"
+      ],
+      "participants": [
+        "ホーゲル",
+        "ロゼッタ"
+      ]
+    },
+    {
+      "id": "event_6e5946cf1b",
+      "type": "Event",
+      "name": "皇帝がホーゲルを攻撃する",
+      "description": "皇帝がホーゲルを攻撃する",
+      "source_category": "events",
+      "source_index": 58,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"皇帝の拳は、ただの打撃ではなかった。\"}"
+      ],
+      "participants": [
+        "皇帝",
+        "ホーゲル"
+      ]
+    },
+    {
+      "id": "event_e1d8f952a2",
+      "type": "Event",
+      "name": "ロゼッタが帝国軍に捕獲される",
+      "description": "ロゼッタが帝国軍に捕獲される",
+      "source_category": "events",
+      "source_index": 59,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"ロゼッタは抵抗できないまま、引きずられるようにその場を離れていく。\"}"
+      ],
+      "participants": [
+        "ロゼッタ",
+        "帝国軍"
+      ]
+    },
+    {
+      "id": "rule_bf3b71e192",
+      "type": "WorldRule",
+      "name": "人類は宇宙へと進出し、進化した。",
+      "description": "人類は宇宙へと進出し、進化した。",
+      "source_category": "world_constraints",
+      "source_index": 0,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00001\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む\", \"text\": \"人類が宇宙へと歩み出したのは、進化の必然だった。\"}"
+      ]
+    },
+    {
+      "id": "rule_7ad0a46312",
+      "type": "WorldRule",
+      "name": "人類は星の環境に合わせて変質することを恐れなくなった。",
+      "description": "人類は星の環境に合わせて変質することを恐れなくなった。",
+      "source_category": "world_constraints",
+      "source_index": 1,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00001\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む\", \"text\": \"星の環境に合わせて、己を変質させることを恐れなくなった。\"}"
+      ]
+    },
+    {
+      "id": "rule_92227b4af0",
+      "type": "WorldRule",
+      "name": "機械化剣闘士は命を失わない闘争の器として造られた。",
+      "description": "機械化剣闘士は命を失わない闘争の器として造られた。",
+      "source_category": "world_constraints",
+      "source_index": 2,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00001\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む\", \"text\": \"“命を失わない闘争の器”として造られた戦士たち。\"}"
+      ]
+    },
+    {
+      "id": "rule_4cd689761d",
+      "type": "WorldRule",
+      "name": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+      "description": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+      "source_category": "world_constraints",
+      "source_index": 3,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。\"}"
+      ]
+    },
+    {
+      "id": "rule_8122798a4f",
+      "type": "WorldRule",
+      "name": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+      "description": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+      "source_category": "world_constraints",
+      "source_index": 4,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。\"}"
+      ]
+    },
+    {
+      "id": "rule_3223056569",
+      "type": "WorldRule",
+      "name": "ロゼッタは人工心臓を持っている。",
+      "description": "ロゼッタは人工心臓を持っている。",
+      "source_category": "world_constraints",
+      "source_index": 5,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、\"}"
+      ]
+    },
+    {
+      "id": "rule_57081ff6eb",
+      "type": "WorldRule",
+      "name": "黒龍部隊は機械化兵を使用している可能性がある。",
+      "description": "黒龍部隊は機械化兵を使用している可能性がある。",
+      "source_category": "world_constraints",
+      "source_index": 6,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"おそらく……機械化兵、あるいはそれに類する強化兵だ。\"}"
+      ]
+    },
+    {
+      "id": "rule_260cec0e20",
+      "type": "WorldRule",
+      "name": "旧区画は旧ネットワークから外れている。",
+      "description": "旧区画は旧ネットワークから外れている。",
+      "source_category": "world_constraints",
+      "source_index": 7,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"そもそもこの区画は旧ネットワークから外れてる。\"}"
+      ]
+    },
+    {
+      "id": "rule_7177f4b553",
+      "type": "WorldRule",
+      "name": "ロゼッタの義手は旧世界の遺物であり、現在の設備では部品の互換性がない。",
+      "description": "ロゼッタの義手は旧世界の遺物であり、現在の設備では部品の互換性がない。",
+      "source_category": "world_constraints",
+      "source_index": 8,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"お前の義手は、特にその右手は言ってしまえば旧世界の遺物だ。今の俺の設備でも部品の互換性がない。\"}"
+      ]
+    },
+    {
+      "id": "rule_2cdb21eaff",
+      "type": "WorldRule",
+      "name": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+      "description": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+      "source_category": "world_constraints",
+      "source_index": 9,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している\"}"
+      ]
+    },
+    {
+      "id": "rule_905767bbe2",
+      "type": "WorldRule",
+      "name": "廃都市南部に旧式自走砲基地跡が存在する。",
+      "description": "廃都市南部に旧式自走砲基地跡が存在する。",
+      "source_category": "world_constraints",
+      "source_index": 10,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"廃都市南部にある旧式自走砲基地跡は、コンクリートの装甲壁にひびが走り、天井の穴から月光が漏れていた。\"}"
+      ]
+    },
+    {
+      "id": "rule_f89ce7f2ac",
+      "type": "WorldRule",
+      "name": "剣闘士は“興行”のため国境を越えて移動することもある。",
+      "description": "剣闘士は“興行”のため国境を越えて移動することもある。",
+      "source_category": "world_constraints",
+      "source_index": 11,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00015\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑬　帝国の計画\", \"text\": \"剣闘士は“興行”のため国境を越えて移動することもある\"}"
+      ]
+    },
+    {
+      "id": "rule_01c11d46a4",
+      "type": "WorldRule",
+      "name": "ロゼッタは誰かの指示に従って生きてきた。",
+      "description": "ロゼッタは誰かの指示に従って生きてきた。",
+      "source_category": "world_constraints",
+      "source_index": 12,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00016\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑭　決意\", \"text\": \"お前は……ずっと、誰かの指示に従って生きてきた。\"}"
+      ]
+    },
+    {
+      "id": "rule_3d38c24e4e",
+      "type": "WorldRule",
+      "name": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+      "description": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+      "source_category": "world_constraints",
+      "source_index": 15,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"帝国の歴史上、これを身につける資格を持つ者は――ただ一人。\"}"
+      ]
+    },
+    {
+      "id": "rule_0f512b0a7a",
+      "type": "WorldRule",
+      "name": "皇帝はかつて闘技場で最強の剣闘士だった。",
+      "description": "皇帝はかつて闘技場で最強の剣闘士だった。",
+      "source_category": "world_constraints",
+      "source_index": 16,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。\"}"
+      ]
+    },
+    {
+      "id": "rule_fc4078941f",
+      "type": "WorldRule",
+      "name": "黒衛兵は言葉を話さない。",
+      "description": "黒衛兵は言葉を話さない。",
+      "source_category": "world_constraints",
+      "source_index": 17,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"黒衛兵は決して言葉を話さない。\"}"
+      ]
+    },
+    {
+      "id": "rule_2559ec34cb",
+      "type": "WorldRule",
+      "name": "ロゼッタの身体にはスパルタカスの声が仕込まれている。",
+      "description": "ロゼッタの身体にはスパルタカスの声が仕込まれている。",
+      "source_category": "world_constraints",
+      "source_index": 18,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"てめぇの身体ん中に仕込まれた“反逆者”だよ。\"}"
+      ]
+    },
+    {
+      "id": "rule_682160a9a3",
+      "type": "WorldRule",
+      "name": "皇帝は痛覚を感じることができる",
+      "description": "皇帝は痛覚を感じることができる",
+      "source_category": "world_constraints",
+      "source_index": 19,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"痛覚というものを感じたのは、いつ以来か。\"}"
+      ]
+    },
+    {
+      "id": "rule_11e6a0b1ad",
+      "type": "WorldRule",
+      "name": "皇帝の存在は圧として周囲に影響を与える",
+      "description": "皇帝の存在は圧として周囲に影響を与える",
+      "source_category": "world_constraints",
+      "source_index": 20,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"彼の存在は、声より先に“圧”として襲う。\"}"
+      ]
+    },
+    {
+      "id": "rule_c9f50088cf",
+      "type": "WorldRule",
+      "name": "皇帝の命令は絶対の律法である。",
+      "description": "皇帝の命令は絶対の律法である。",
+      "source_category": "world_constraints",
+      "source_index": 21,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"皇帝の命令は絶対の律法だ。\"}"
+      ]
+    },
+    {
+      "id": "rule_fac72c80ab",
+      "type": "WorldRule",
+      "name": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+      "description": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+      "source_category": "world_constraints",
+      "source_index": 22,
+      "aliases": [],
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"スパルタカスの意識は五つに分かれ、世界へ散った。\"}"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "char_383fb29da2",
+      "target_name": "ロゼッタ",
+      "target_type": "Character",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "char_ae09e75256",
+      "target_name": "ホーゲル",
+      "target_type": "Character",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "char_bf2c13bc11",
+      "target_name": "皇帝",
+      "target_type": "Character",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "char_c3aded6e93",
+      "target_name": "スパルタカス",
+      "target_type": "Character",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "char_b1b81f9fb6",
+      "target_name": "白衣の人物",
+      "target_type": "Character",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "org_827f50dfd9",
+      "target_name": "帝国",
+      "target_type": "Organization",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "org_de94f75c59",
+      "target_name": "黒龍部隊",
+      "target_type": "Organization",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "org_f6fc152cbd",
+      "target_name": "皇帝直属親衛隊",
+      "target_type": "Organization",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "org_b72b84f9f3",
+      "target_name": "帝国中央研究院",
+      "target_type": "Organization",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "org_cf4f0a14c0",
+      "target_name": "十二枢機軍評議会",
+      "target_type": "Organization",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "org_ca599ccdbf",
+      "target_name": "黒衛兵",
+      "target_type": "Organization",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "org_2bbb0a9b83",
+      "target_name": "黒龍特化異能兵",
+      "target_type": "Organization",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "org_ce5be650d6",
+      "target_name": "帝国軍",
+      "target_type": "Organization",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_97c2949137",
+      "target_name": "機械化剣闘士",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_3c7218b63a",
+      "target_name": "テラフォーム",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_f35da86d29",
+      "target_name": "剣闘士",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_46a7be02e6",
+      "target_name": "自律兵器",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_80d508a8a2",
+      "target_name": "スカベンジャー",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_a1b52eb981",
+      "target_name": "機械獣",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_8e044e8d69",
+      "target_name": "機械棺桶",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_f7da8a1c60",
+      "target_name": "処分者",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_d60c490de2",
+      "target_name": "覚醒候補",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_b706403ea6",
+      "target_name": "エネルギーブレード",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_4d0b82e088",
+      "target_name": "人工心臓",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_b65eae18e8",
+      "target_name": "限定モード",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_d0f6ff7bc3",
+      "target_name": "EMP起爆器",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_a05ae5640e",
+      "target_name": "監視ドローン",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_21fe0418a4",
+      "target_name": "アジト",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_61532177e4",
+      "target_name": "戦闘モード",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_2664e27eb0",
+      "target_name": "修復ベッド",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_4bcae1944d",
+      "target_name": "再生薬",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_97f1a4677f",
+      "target_name": "黒龍兵",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_1304f1e6ce",
+      "target_name": "旧帝国",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_aed713396d",
+      "target_name": "再構成試験区画《Re-Frame 07》",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_24764e42c3",
+      "target_name": "ジャンク・ダーツ",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_de94f75c59",
+      "target_name": "黒龍部隊",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_3ba870a3b5",
+      "target_name": "スクラップ・ブレード",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_df7a5cf32d",
+      "target_name": "義手",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_697e3715fc",
+      "target_name": "装甲外骨格",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_8913bfdb99",
+      "target_name": "インパクト・ロッド",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_a80b6155ff",
+      "target_name": "黒龍",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_ddb6bd8dfa",
+      "target_name": "盾",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_f2bb649202",
+      "target_name": "対機械化特化",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_b1dbde5648",
+      "target_name": "スパルタカス・プログラム",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_970887e7d3",
+      "target_name": "スパルタカス計画",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_827f50dfd9",
+      "target_name": "帝国",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_0c905352fa",
+      "target_name": "極秘：帝国崩壊報告書",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_b2e50aed74",
+      "target_name": "混植因子",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_0c9e05d905",
+      "target_name": "深層因子抑制機構（DFI）",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_32abefeeca",
+      "target_name": "赤き皇印",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_a780eb6deb",
+      "target_name": "儀礼剣",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_8740d69eb8",
+      "target_name": "源核",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_93629988ac",
+      "target_name": "適応型閃力",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_ca599ccdbf",
+      "target_name": "黒衛兵",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_2a1859023f",
+      "target_name": "オリジン",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_ec48162a15",
+      "target_name": "反逆者",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_961e2a3641",
+      "target_name": "黒剣",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_540cb259e1",
+      "target_name": "封印級の戦闘モード",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_efd16567fc",
+      "target_name": "帝国皇帝──コード：《皇帝威臨》",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_a4eb412884",
+      "target_name": "ナノマシン",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_fa782ad163",
+      "target_name": "覇王形態",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_00f56231bd",
+      "target_name": "覚醒体",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_24ad7a0e62",
+      "target_name": "制御領域",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_0db68a25cd",
+      "target_name": "意識世界",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_9ad97f33a7",
+      "target_name": "意識核",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_ccf7cb50c0",
+      "target_name": "親衛隊",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "term_c3aded6e93",
+      "target_name": "スパルタカス",
+      "target_type": "Concept",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_d850ba2159",
+      "target_name": "ロゼッタが機械棺桶から目覚める",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_57fc5e9a9e",
+      "target_name": "ホーゲルがロゼッタに話しかける",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_55f41f196c",
+      "target_name": "旧時代の自律兵器が復活する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_64c5bb2f7a",
+      "target_name": "ロゼッタが目を覚ます",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_6d1d701601",
+      "target_name": "ホーゲルがロゼッタを連れて逃げる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_31dba9ab75",
+      "target_name": "ロゼッタが衝撃波を放つ",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_e10e3742f8",
+      "target_name": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_1f00178bce",
+      "target_name": "ホーゲルがロゼッタを守るために体当たりをする。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_4c3395fa8f",
+      "target_name": "ロゼッタが“覚醒の片鱗”を発動させる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_3354e32946",
+      "target_name": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_079fd59e09",
+      "target_name": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_56d2affc5f",
+      "target_name": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_864cd6cd20",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_5658c110ad",
+      "target_name": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_169d10636d",
+      "target_name": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_a512c13624",
+      "target_name": "ロゼッタの右腕ユニットが再生不能になる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_1232140ae6",
+      "target_name": "ホーゲルがロゼッタに新しい義手を装着する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_d57c6561ff",
+      "target_name": "ホーゲルがロゼッタのために武器を作る",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_0b568f1b2d",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_1dbf6a08d4",
+      "target_name": "ロゼッタとホーゲルが撤退する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_433d983036",
+      "target_name": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_3894ac0c87",
+      "target_name": "ホーゲルがロゼッタの壊れた義手を修理する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_12535927fe",
+      "target_name": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_5df06f9a37",
+      "target_name": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_59756a58e6",
+      "target_name": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_80cc314181",
+      "target_name": "ロゼッタが黒龍兵と戦う。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_eeb04338cb",
+      "target_name": "ロゼッタが黒龍特化異能兵と戦う",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_754b51a06d",
+      "target_name": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_7da90176eb",
+      "target_name": "帝国が滅びた。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_a463e60460",
+      "target_name": "剣闘士反乱が制御不能化した。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_63e7f4f934",
+      "target_name": "帝国の中枢が崩壊した。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_66edd852e7",
+      "target_name": "ホーゲルがロゼッタを発見し蘇らせた",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_a98416d284",
+      "target_name": "ロゼッタとホーゲルが装甲車に向かう",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_ca4f7dfee2",
+      "target_name": "鎧の男が現れる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_ffb58e99fb",
+      "target_name": "ロゼッタとホーゲルが皇帝と対峙する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_de1e3367ba",
+      "target_name": "ロゼッタと皇帝のデュエルが始まる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_c65c317e86",
+      "target_name": "黒衛兵がロゼッタと皇帝を囲む。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_747b36173f",
+      "target_name": "ロゼッタのスパルタカス・プログラムが起動する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_9578f53fe4",
+      "target_name": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_06ed219a10",
+      "target_name": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_fe6078955e",
+      "target_name": "ロゼッタが皇帝に傷を負わせる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_dc7dcf3778",
+      "target_name": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_cb82a2cb75",
+      "target_name": "皇帝が初めての痛みを感じる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_fd5b65c918",
+      "target_name": "皇帝がコード《皇帝威臨》を起動する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_948e6210d7",
+      "target_name": "ロゼッタが皇帝に挑む",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_fb77c2f0f2",
+      "target_name": "ロゼッタが吹き飛ばされる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_2b1b1f19d8",
+      "target_name": "ロゼッタの身体が再生する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_4ece3f64f0",
+      "target_name": "ロゼッタが皇帝に突撃する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_992f9dc555",
+      "target_name": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_dc4a1b4725",
+      "target_name": "皇帝がスパルタカスを制御できないことを明かす",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_27bd1abb98",
+      "target_name": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_b10f19c68f",
+      "target_name": "スパルタカスが皇帝の影と戦う。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_79582eab2e",
+      "target_name": "スパルタカスの意識核が五方向へ裂ける。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_dd8043ea9e",
+      "target_name": "皇帝がロゼッタを連れて行こうとする。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_2c8754b940",
+      "target_name": "ホーゲルがロゼッタを守るために現れる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_7536d74cf2",
+      "target_name": "ホーゲルがロゼッタを守ろうとする",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_6e5946cf1b",
+      "target_name": "皇帝がホーゲルを攻撃する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "has_event",
+      "target": "event_e1d8f952a2",
+      "target_name": "ロゼッタが帝国軍に捕獲される",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_bf3b71e192",
+      "target_name": "人類は宇宙へと進出し、進化した。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_7ad0a46312",
+      "target_name": "人類は星の環境に合わせて変質することを恐れなくなった。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_92227b4af0",
+      "target_name": "機械化剣闘士は命を失わない闘争の器として造られた。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_4cd689761d",
+      "target_name": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_8122798a4f",
+      "target_name": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_3223056569",
+      "target_name": "ロゼッタは人工心臓を持っている。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_57081ff6eb",
+      "target_name": "黒龍部隊は機械化兵を使用している可能性がある。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_260cec0e20",
+      "target_name": "旧区画は旧ネットワークから外れている。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_7177f4b553",
+      "target_name": "ロゼッタの義手は旧世界の遺物であり、現在の設備では部品の互換性がない。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_2cdb21eaff",
+      "target_name": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_905767bbe2",
+      "target_name": "廃都市南部に旧式自走砲基地跡が存在する。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_f89ce7f2ac",
+      "target_name": "剣闘士は“興行”のため国境を越えて移動することもある。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_01c11d46a4",
+      "target_name": "ロゼッタは誰かの指示に従って生きてきた。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_1837e8dbf7",
+      "target_name": "帝国は大陸を統一した。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_50d20162d7",
+      "target_name": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_3d38c24e4e",
+      "target_name": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_0f512b0a7a",
+      "target_name": "皇帝はかつて闘技場で最強の剣闘士だった。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_fc4078941f",
+      "target_name": "黒衛兵は言葉を話さない。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_2559ec34cb",
+      "target_name": "ロゼッタの身体にはスパルタカスの声が仕込まれている。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_682160a9a3",
+      "target_name": "皇帝は痛覚を感じることができる",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_11e6a0b1ad",
+      "target_name": "皇帝の存在は圧として周囲に影響を与える",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_c9f50088cf",
+      "target_name": "皇帝の命令は絶対の律法である。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "contains",
+      "target": "rule_fac72c80ab",
+      "target_name": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+      "target_type": "WorldRule",
+      "evidence_text": []
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_d850ba2159",
+      "target_name": "ロゼッタが機械棺桶から目覚める",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"白い蒸気が舞い散り、その中心に少女の姿があった。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_57fc5e9a9e",
+      "target_name": "ホーゲルがロゼッタに話しかける",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_57fc5e9a9e",
+      "target_name": "ホーゲルがロゼッタに話しかける",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00002\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"序章　崩壊都市に咲く深紅\", \"text\": \"「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_64c5bb2f7a",
+      "target_name": "ロゼッタが目を覚ます",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"ロゼッタが目を覚ましてから数分。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_6d1d701601",
+      "target_name": "ホーゲルがロゼッタを連れて逃げる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"ホーゲルは彼女の手を引き、階段を駆け上がる。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_6d1d701601",
+      "target_name": "ホーゲルがロゼッタを連れて逃げる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"ホーゲルは彼女の手を引き、階段を駆け上がる。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_31dba9ab75",
+      "target_name": "ロゼッタが衝撃波を放つ",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"衝撃波が放たれ、回収者の脚部を斜めに裂いた。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_e10e3742f8",
+      "target_name": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_e10e3742f8",
+      "target_name": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。\"}"
+      ]
+    },
+    {
+      "source": "term_f372197f7b",
+      "source_name": "機械兵《回収者》",
+      "source_type": "Concept",
+      "relation": "participates_in",
+      "target": "event_e10e3742f8",
+      "target_name": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_1f00178bce",
+      "target_name": "ホーゲルがロゼッタを守るために体当たりをする。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_1f00178bce",
+      "target_name": "ホーゲルがロゼッタを守るために体当たりをする。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_4c3395fa8f",
+      "target_name": "ロゼッタが“覚醒の片鱗”を発動させる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"ロゼッタは初めて　“覚醒の片鱗”　を発動させる。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_3354e32946",
+      "target_name": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"ロゼッタは刃の軌道を予測し、紙一重で回避した。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_079fd59e09",
+      "target_name": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_56d2affc5f",
+      "target_name": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"ロゼッタはホーゲルを支え、夜の廃都市を走り出した。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_56d2affc5f",
+      "target_name": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"ロゼッタはホーゲルを支え、夜の廃都市を走り出した。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_864cd6cd20",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"二人は崩壊した高架道路の影を縫うように進む。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_864cd6cd20",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"二人は崩壊した高架道路の影を縫うように進む。\"}"
+      ]
+    },
+    {
+      "source": "org_de94f75c59",
+      "source_name": "黒龍部隊",
+      "source_type": "Organization",
+      "relation": "participates_in",
+      "target": "event_5658c110ad",
+      "target_name": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"黒龍部隊は、廃線地下道そのものを“地形ごと”破壊して追い詰めるつもりだった。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_169d10636d",
+      "target_name": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_169d10636d",
+      "target_name": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_a512c13624",
+      "target_name": "ロゼッタの右腕ユニットが再生不能になる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"《右腕ユニット：再生不能》\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_1232140ae6",
+      "target_name": "ホーゲルがロゼッタに新しい義手を装着する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"ホーゲルは慎重に接続作業を始めた。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_d57c6561ff",
+      "target_name": "ホーゲルがロゼッタのために武器を作る",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00009\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑦　“生きる”ための刃\", \"text\": \"ホーゲルはスクラップの山をかき分けながら言った。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_0b568f1b2d",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"ロゼッタが《ジャンク・ダーツ》を投げ込む。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_0b568f1b2d",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"ロゼッタが《ジャンク・ダーツ》を投げ込む。\"}"
+      ]
+    },
+    {
+      "source": "org_de94f75c59",
+      "source_name": "黒龍部隊",
+      "source_type": "Organization",
+      "relation": "participates_in",
+      "target": "event_0b568f1b2d",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"ロゼッタが《ジャンク・ダーツ》を投げ込む。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_1dbf6a08d4",
+      "target_name": "ロゼッタとホーゲルが撤退する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"「撤退だ、ロゼッタ！」\\n\\n「……わかった！　ルートは！」\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_1dbf6a08d4",
+      "target_name": "ロゼッタとホーゲルが撤退する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"「撤退だ、ロゼッタ！」\\n\\n「……わかった！　ルートは！」\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_433d983036",
+      "target_name": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ロゼッタとホーゲルはその陰に身を滑り込ませた。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_433d983036",
+      "target_name": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ロゼッタとホーゲルはその陰に身を滑り込ませた。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_3894ac0c87",
+      "target_name": "ホーゲルがロゼッタの壊れた義手を修理する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ホーゲルは壊れた義手を切開し、まだ生きている神経接続ケーブルを探った。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_3894ac0c87",
+      "target_name": "ホーゲルがロゼッタの壊れた義手を修理する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ホーゲルは壊れた義手を切開し、まだ生きている神経接続ケーブルを探った。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_12535927fe",
+      "target_name": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ホーゲルは壊れた自走砲の内部から、衝撃吸収材と古い装甲板を引きずり出す。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_12535927fe",
+      "target_name": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"ホーゲルは壊れた自走砲の内部から、衝撃吸収材と古い装甲板を引きずり出す。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_59756a58e6",
+      "target_name": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"ふたりは崩れた階段へ走り込み、下層街区へと消えていった。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_59756a58e6",
+      "target_name": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"ふたりは崩れた階段へ走り込み、下層街区へと消えていった。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_80cc314181",
+      "target_name": "ロゼッタが黒龍兵と戦う。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"黒龍兵が再び動いた瞬間。\"}"
+      ]
+    },
+    {
+      "source": "term_97f1a4677f",
+      "source_name": "黒龍兵",
+      "source_type": "Concept",
+      "relation": "participates_in",
+      "target": "event_80cc314181",
+      "target_name": "ロゼッタが黒龍兵と戦う。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"黒龍兵が再び動いた瞬間。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_eeb04338cb",
+      "target_name": "ロゼッタが黒龍特化異能兵と戦う",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00013\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑪　激突\", \"text\": \"ロゼッタは盾を前に突き出した。\"}"
+      ]
+    },
+    {
+      "source": "org_2bbb0a9b83",
+      "source_name": "黒龍特化異能兵",
+      "source_type": "Organization",
+      "relation": "participates_in",
+      "target": "event_eeb04338cb",
+      "target_name": "ロゼッタが黒龍特化異能兵と戦う",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00013\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑪　激突\", \"text\": \"ロゼッタは盾を前に突き出した。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_754b51a06d",
+      "target_name": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00016\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑭　決意\", \"text\": \"２人は下層の小さな部屋へ逃げ込んだ。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_754b51a06d",
+      "target_name": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00016\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑭　決意\", \"text\": \"２人は下層の小さな部屋へ逃げ込んだ。\"}"
+      ]
+    },
+    {
+      "source": "org_827f50dfd9",
+      "source_name": "帝国",
+      "source_type": "Organization",
+      "relation": "participates_in",
+      "target": "event_7da90176eb",
+      "target_name": "帝国が滅びた。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"「滅びたよ‥」\"}"
+      ]
+    },
+    {
+      "source": "org_827f50dfd9",
+      "source_name": "帝国",
+      "source_type": "Organization",
+      "relation": "participates_in",
+      "target": "event_63e7f4f934",
+      "target_name": "帝国の中枢が崩壊した。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"第四段階：〈自己破壊〉—帝国の中枢崩壊\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_66edd852e7",
+      "target_name": "ホーゲルがロゼッタを発見し蘇らせた",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00018\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの\", \"text\": \"ホーゲルがその遺構を見つけて、彼女は蘇った。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_66edd852e7",
+      "target_name": "ホーゲルがロゼッタを発見し蘇らせた",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00018\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの\", \"text\": \"ホーゲルがその遺構を見つけて、彼女は蘇った。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_a98416d284",
+      "target_name": "ロゼッタとホーゲルが装甲車に向かう",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"二人は走り大通りの近くまでたどり着いた。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_a98416d284",
+      "target_name": "ロゼッタとホーゲルが装甲車に向かう",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"二人は走り大通りの近くまでたどり着いた。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_ca4f7dfee2",
+      "target_name": "鎧の男が現れる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"次の瞬間、廃ビルの影から“それ”が姿を現した。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_ca4f7dfee2",
+      "target_name": "鎧の男が現れる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"次の瞬間、廃ビルの影から“それ”が姿を現した。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_ca4f7dfee2",
+      "target_name": "鎧の男が現れる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"次の瞬間、廃ビルの影から“それ”が姿を現した。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_ffb58e99fb",
+      "target_name": "ロゼッタとホーゲルが皇帝と対峙する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_ffb58e99fb",
+      "target_name": "ロゼッタとホーゲルが皇帝と対峙する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_ffb58e99fb",
+      "target_name": "ロゼッタとホーゲルが皇帝と対峙する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_de1e3367ba",
+      "target_name": "ロゼッタと皇帝のデュエルが始まる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"いよいよ皇帝とのデュエルです。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_de1e3367ba",
+      "target_name": "ロゼッタと皇帝のデュエルが始まる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"いよいよ皇帝とのデュエルです。\"}"
+      ]
+    },
+    {
+      "source": "org_ca599ccdbf",
+      "source_name": "黒衛兵",
+      "source_type": "Organization",
+      "relation": "participates_in",
+      "target": "event_c65c317e86",
+      "target_name": "黒衛兵がロゼッタと皇帝を囲む。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"無言のままロゼッタと皇帝の周囲を囲み、円を描く。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_c65c317e86",
+      "target_name": "黒衛兵がロゼッタと皇帝を囲む。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"無言のままロゼッタと皇帝の周囲を囲み、円を描く。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_9578f53fe4",
+      "target_name": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"ロゼッタは咄嗟に盾で受けた。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_9578f53fe4",
+      "target_name": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"ロゼッタは咄嗟に盾で受けた。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_06ed219a10",
+      "target_name": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"赤い光の残像を引いて皇帝へ突進した。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_06ed219a10",
+      "target_name": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"赤い光の残像を引いて皇帝へ突進した。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_fe6078955e",
+      "target_name": "ロゼッタが皇帝に傷を負わせる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"皇帝の頬を、わずかに血が伝う。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_fe6078955e",
+      "target_name": "ロゼッタが皇帝に傷を負わせる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"皇帝の頬を、わずかに血が伝う。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_dc7dcf3778",
+      "target_name": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"ロゼッタの身体は最後の跳躍に入る。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_dc7dcf3778",
+      "target_name": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"ロゼッタの身体は最後の跳躍に入る。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_cb82a2cb75",
+      "target_name": "皇帝が初めての痛みを感じる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"皇帝にとっては“初めての痛み”だった。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_fd5b65c918",
+      "target_name": "皇帝がコード《皇帝威臨》を起動する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"「帝国皇帝──コード：《皇帝威臨》」\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_948e6210d7",
+      "target_name": "ロゼッタが皇帝に挑む",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"もっと来いよ皇帝ェ！\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_948e6210d7",
+      "target_name": "ロゼッタが皇帝に挑む",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"もっと来いよ皇帝ェ！\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_fb77c2f0f2",
+      "target_name": "ロゼッタが吹き飛ばされる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"ロゼッタの身体が後ろへ大きく吹き飛ぶ。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_fb77c2f0f2",
+      "target_name": "ロゼッタが吹き飛ばされる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"ロゼッタの身体が後ろへ大きく吹き飛ぶ。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_2b1b1f19d8",
+      "target_name": "ロゼッタの身体が再生する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"折れた足が、強引に再生し、\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_349070ea95",
+      "target_name": "ロゼッタが皇帝に蹴撃を放つ",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_349070ea95",
+      "target_name": "ロゼッタが皇帝に蹴撃を放つ",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_2382d23621",
+      "target_name": "皇帝が覇王形態に変化する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"皇帝の身体表面に走るラインが逆流し、深紅から“光を吸い込む黒”へと反転。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_4ece3f64f0",
+      "target_name": "ロゼッタが皇帝に突撃する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"ロゼッタは地面をえぐる勢いで加速し、皇帝へ突撃した。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_4ece3f64f0",
+      "target_name": "ロゼッタが皇帝に突撃する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"ロゼッタは地面をえぐる勢いで加速し、皇帝へ突撃した。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_992f9dc555",
+      "target_name": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"皇帝の巨剣が、無音で振り上げられていた。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_992f9dc555",
+      "target_name": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"皇帝の巨剣が、無音で振り上げられていた。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_dc4a1b4725",
+      "target_name": "皇帝がスパルタカスを制御できないことを明かす",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"“覚醒したスパルタカスの人格”だ。\"}"
+      ]
+    },
+    {
+      "source": "char_c3aded6e93",
+      "source_name": "スパルタカス",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_dc4a1b4725",
+      "target_name": "皇帝がスパルタカスを制御できないことを明かす",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00025\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉓　皇帝から覇王へ\", \"text\": \"“覚醒したスパルタカスの人格”だ。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_27bd1abb98",
+      "target_name": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"右腕を失ったロゼッタの身体が、突然、石像のように硬直した。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_27bd1abb98",
+      "target_name": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"右腕を失ったロゼッタの身体が、突然、石像のように硬直した。\"}"
+      ]
+    },
+    {
+      "source": "char_c3aded6e93",
+      "source_name": "スパルタカス",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_79582eab2e",
+      "target_name": "スパルタカスの意識核が五方向へ裂ける。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00026\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉔　どんなにあがいても、生きろ\", \"text\": \"スパルタカスの意識核が五方向へ裂けた。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_dd8043ea9e",
+      "target_name": "皇帝がロゼッタを連れて行こうとする。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"「連れていけ」\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_dd8043ea9e",
+      "target_name": "皇帝がロゼッタを連れて行こうとする。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"「連れていけ」\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_2c8754b940",
+      "target_name": "ホーゲルがロゼッタを守るために現れる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"「──触るなァ！！　そいつは俺の　“患者”　だ！！」\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_2c8754b940",
+      "target_name": "ホーゲルがロゼッタを守るために現れる。",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"「──触るなァ！！　そいつは俺の　“患者”　だ！！」\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_7536d74cf2",
+      "target_name": "ホーゲルがロゼッタを守ろうとする",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"彼はロゼッタの前に身を投げ出した。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_7536d74cf2",
+      "target_name": "ホーゲルがロゼッタを守ろうとする",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"彼はロゼッタの前に身を投げ出した。\"}"
+      ]
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_6e5946cf1b",
+      "target_name": "皇帝がホーゲルを攻撃する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"皇帝の拳は、ただの打撃ではなかった。\"}"
+      ]
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_6e5946cf1b",
+      "target_name": "皇帝がホーゲルを攻撃する",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"皇帝の拳は、ただの打撃ではなかった。\"}"
+      ]
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "participates_in",
+      "target": "event_e1d8f952a2",
+      "target_name": "ロゼッタが帝国軍に捕獲される",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"ロゼッタは抵抗できないまま、引きずられるようにその場を離れていく。\"}"
+      ]
+    },
+    {
+      "source": "org_ce5be650d6",
+      "source_name": "帝国軍",
+      "source_type": "Organization",
+      "relation": "participates_in",
+      "target": "event_e1d8f952a2",
+      "target_name": "ロゼッタが帝国軍に捕獲される",
+      "target_type": "Event",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"ロゼッタは抵抗できないまま、引きずられるようにその場を離れていく。\"}"
+      ]
+    },
+    {
+      "source": "event_d850ba2159",
+      "source_name": "ロゼッタが機械棺桶から目覚める",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_57fc5e9a9e",
+      "target_name": "ホーゲルがロゼッタに話しかける",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_57fc5e9a9e",
+      "source_name": "ホーゲルがロゼッタに話しかける",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_55f41f196c",
+      "target_name": "旧時代の自律兵器が復活する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_55f41f196c",
+      "source_name": "旧時代の自律兵器が復活する",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_64c5bb2f7a",
+      "target_name": "ロゼッタが目を覚ます",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_64c5bb2f7a",
+      "source_name": "ロゼッタが目を覚ます",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_6d1d701601",
+      "target_name": "ホーゲルがロゼッタを連れて逃げる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_6d1d701601",
+      "source_name": "ホーゲルがロゼッタを連れて逃げる",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_31dba9ab75",
+      "target_name": "ロゼッタが衝撃波を放つ",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_31dba9ab75",
+      "source_name": "ロゼッタが衝撃波を放つ",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_e10e3742f8",
+      "target_name": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_e10e3742f8",
+      "source_name": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_1f00178bce",
+      "target_name": "ホーゲルがロゼッタを守るために体当たりをする。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_1f00178bce",
+      "source_name": "ホーゲルがロゼッタを守るために体当たりをする。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_4c3395fa8f",
+      "target_name": "ロゼッタが“覚醒の片鱗”を発動させる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_079fd59e09",
+      "source_name": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_56d2affc5f",
+      "target_name": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_56d2affc5f",
+      "source_name": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_864cd6cd20",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_864cd6cd20",
+      "source_name": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_5658c110ad",
+      "target_name": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_5658c110ad",
+      "source_name": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_169d10636d",
+      "target_name": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_169d10636d",
+      "source_name": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_a512c13624",
+      "target_name": "ロゼッタの右腕ユニットが再生不能になる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_a512c13624",
+      "source_name": "ロゼッタの右腕ユニットが再生不能になる",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_1232140ae6",
+      "target_name": "ホーゲルがロゼッタに新しい義手を装着する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_1232140ae6",
+      "source_name": "ホーゲルがロゼッタに新しい義手を装着する",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_d57c6561ff",
+      "target_name": "ホーゲルがロゼッタのために武器を作る",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_d57c6561ff",
+      "source_name": "ホーゲルがロゼッタのために武器を作る",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_0b568f1b2d",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_0b568f1b2d",
+      "source_name": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_1dbf6a08d4",
+      "target_name": "ロゼッタとホーゲルが撤退する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_1dbf6a08d4",
+      "source_name": "ロゼッタとホーゲルが撤退する",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_433d983036",
+      "target_name": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_433d983036",
+      "source_name": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_3894ac0c87",
+      "target_name": "ホーゲルがロゼッタの壊れた義手を修理する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_3894ac0c87",
+      "source_name": "ホーゲルがロゼッタの壊れた義手を修理する。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_12535927fe",
+      "target_name": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_12535927fe",
+      "source_name": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_5df06f9a37",
+      "target_name": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_5df06f9a37",
+      "source_name": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_59756a58e6",
+      "target_name": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_59756a58e6",
+      "source_name": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_80cc314181",
+      "target_name": "ロゼッタが黒龍兵と戦う。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_80cc314181",
+      "source_name": "ロゼッタが黒龍兵と戦う。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_eeb04338cb",
+      "target_name": "ロゼッタが黒龍特化異能兵と戦う",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_eeb04338cb",
+      "source_name": "ロゼッタが黒龍特化異能兵と戦う",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_754b51a06d",
+      "target_name": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_754b51a06d",
+      "source_name": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_7da90176eb",
+      "target_name": "帝国が滅びた。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_7da90176eb",
+      "source_name": "帝国が滅びた。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_a463e60460",
+      "target_name": "剣闘士反乱が制御不能化した。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_a463e60460",
+      "source_name": "剣闘士反乱が制御不能化した。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_63e7f4f934",
+      "target_name": "帝国の中枢が崩壊した。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_63e7f4f934",
+      "source_name": "帝国の中枢が崩壊した。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_66edd852e7",
+      "target_name": "ホーゲルがロゼッタを発見し蘇らせた",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_66edd852e7",
+      "source_name": "ホーゲルがロゼッタを発見し蘇らせた",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_a98416d284",
+      "target_name": "ロゼッタとホーゲルが装甲車に向かう",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_de1e3367ba",
+      "source_name": "ロゼッタと皇帝のデュエルが始まる。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_c65c317e86",
+      "target_name": "黒衛兵がロゼッタと皇帝を囲む。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_c65c317e86",
+      "source_name": "黒衛兵がロゼッタと皇帝を囲む。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_747b36173f",
+      "target_name": "ロゼッタのスパルタカス・プログラムが起動する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_747b36173f",
+      "source_name": "ロゼッタのスパルタカス・プログラムが起動する。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_9578f53fe4",
+      "target_name": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_9578f53fe4",
+      "source_name": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_06ed219a10",
+      "target_name": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_06ed219a10",
+      "source_name": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_fe6078955e",
+      "target_name": "ロゼッタが皇帝に傷を負わせる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_fe6078955e",
+      "source_name": "ロゼッタが皇帝に傷を負わせる。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_dc7dcf3778",
+      "target_name": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_dc7dcf3778",
+      "source_name": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_cb82a2cb75",
+      "target_name": "皇帝が初めての痛みを感じる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_cb82a2cb75",
+      "source_name": "皇帝が初めての痛みを感じる",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_fd5b65c918",
+      "target_name": "皇帝がコード《皇帝威臨》を起動する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_fd5b65c918",
+      "source_name": "皇帝がコード《皇帝威臨》を起動する",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_948e6210d7",
+      "target_name": "ロゼッタが皇帝に挑む",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_948e6210d7",
+      "source_name": "ロゼッタが皇帝に挑む",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_fb77c2f0f2",
+      "target_name": "ロゼッタが吹き飛ばされる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_fb77c2f0f2",
+      "source_name": "ロゼッタが吹き飛ばされる",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_2b1b1f19d8",
+      "target_name": "ロゼッタの身体が再生する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_2b1b1f19d8",
+      "source_name": "ロゼッタの身体が再生する",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_349070ea95",
+      "target_name": "ロゼッタが皇帝に蹴撃を放つ",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_349070ea95",
+      "source_name": "ロゼッタが皇帝に蹴撃を放つ",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_2382d23621",
+      "target_name": "皇帝が覇王形態に変化する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_2382d23621",
+      "source_name": "皇帝が覇王形態に変化する",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_4ece3f64f0",
+      "target_name": "ロゼッタが皇帝に突撃する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_4ece3f64f0",
+      "source_name": "ロゼッタが皇帝に突撃する",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_992f9dc555",
+      "target_name": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_992f9dc555",
+      "source_name": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_dc4a1b4725",
+      "target_name": "皇帝がスパルタカスを制御できないことを明かす",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_dc4a1b4725",
+      "source_name": "皇帝がスパルタカスを制御できないことを明かす",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_27bd1abb98",
+      "target_name": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_27bd1abb98",
+      "source_name": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_b10f19c68f",
+      "target_name": "スパルタカスが皇帝の影と戦う。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_b10f19c68f",
+      "source_name": "スパルタカスが皇帝の影と戦う。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_79582eab2e",
+      "target_name": "スパルタカスの意識核が五方向へ裂ける。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_79582eab2e",
+      "source_name": "スパルタカスの意識核が五方向へ裂ける。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_dd8043ea9e",
+      "target_name": "皇帝がロゼッタを連れて行こうとする。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_dd8043ea9e",
+      "source_name": "皇帝がロゼッタを連れて行こうとする。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_2c8754b940",
+      "target_name": "ホーゲルがロゼッタを守るために現れる。",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_2c8754b940",
+      "source_name": "ホーゲルがロゼッタを守るために現れる。",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_7536d74cf2",
+      "target_name": "ホーゲルがロゼッタを守ろうとする",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_7536d74cf2",
+      "source_name": "ホーゲルがロゼッタを守ろうとする",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_6e5946cf1b",
+      "target_name": "皇帝がホーゲルを攻撃する",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "event_6e5946cf1b",
+      "source_name": "皇帝がホーゲルを攻撃する",
+      "source_type": "Event",
+      "relation": "next_event",
+      "target": "event_e1d8f952a2",
+      "target_name": "ロゼッタが帝国軍に捕獲される",
+      "target_type": "Event",
+      "evidence_text": []
+    },
+    {
+      "source": "char_ae09e75256",
+      "source_name": "ホーゲル",
+      "source_type": "Character",
+      "relation": "ally",
+      "target": "char_383fb29da2",
+      "target_name": "ロゼッタ",
+      "target_type": "Character",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"ホーゲルは彼女の手を引き、階段を駆け上がる。\"}",
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」\"}",
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"「俺は、お前を戦闘兵器に戻したい訳じゃない。ただ、生き延びてほしい。\"}",
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"「──触るなァ！！　そいつは俺の　“患者”　だ！！」\"}",
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"彼はロゼッタの前に身を投げ出した。\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 0
+    },
+    {
+      "source": "org_827f50dfd9",
+      "source_name": "帝国",
+      "source_type": "Organization",
+      "relation": "adversary",
+      "target": "char_383fb29da2",
+      "target_name": "ロゼッタ",
+      "target_type": "Character",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"お前の中に眠る\\\"何か\\\"を帝国は今も狙っている。\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 1
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "ally",
+      "target": "char_ae09e75256",
+      "target_name": "ホーゲル",
+      "target_type": "Character",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。\"}",
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。\"}",
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"「前、頼んだ！」\\n\\n「任せて！」\\n\\nロゼッタが飛び出す。\"}",
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"「……行こう、ホーゲル。包囲が来る前に抜ける」\"}",
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"「……ロゼッタ。どうする？」\"}",
+        "{\"chunk_id\": \"chunk_00013\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑪　激突\", \"text\": \"「ロゼッタ、無理はするな！」\"}",
+        "{\"chunk_id\": \"chunk_00014\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑫　スパルタカス・プログラム\", \"text\": \"「ホーゲル逃げて！身体があなたを敵に！」\"}",
+        "{\"chunk_id\": \"chunk_00015\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑬　帝国の計画\", \"text\": \"ホーゲルは駆け寄り、肩を支えた。\"}",
+        "{\"chunk_id\": \"chunk_00016\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑭　決意\", \"text\": \"そのためなら……俺は手を貸す\"}",
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"「……ありがとう。ホーゲル」\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 2
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "adversary",
+      "target": "term_f372197f7b",
+      "target_name": "機械兵《回収者》",
+      "target_type": "Concept",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 3
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "adversary",
+      "target": "org_de94f75c59",
+      "target_name": "黒龍部隊",
+      "target_type": "Organization",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"黒龍部隊の巡回が、この区域にも迫っている。\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 4
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "adversary",
+      "target": "term_97f1a4677f",
+      "target_name": "黒龍兵",
+      "target_type": "Concept",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00012\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑩　闘士としての”本能”\", \"text\": \"黒龍兵が再び動いた瞬間。\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 5
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "adversary",
+      "target": "org_2bbb0a9b83",
+      "target_name": "黒龍特化異能兵",
+      "target_type": "Organization",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00013\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑪　激突\", \"text\": \"黒龍特化異能兵の首が、カク、とロゼッタの方向へ傾いた。\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 6
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "adversary",
+      "target": "char_bf2c13bc11",
+      "target_name": "皇帝",
+      "target_type": "Character",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"「……来なさい、皇帝。」\"}",
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"赤い光の残像を引いて皇帝へ突進した。\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 7
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "authority",
+      "target": "org_ca599ccdbf",
+      "target_name": "黒衛兵",
+      "target_type": "Organization",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。\"}",
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"黒衛兵たちが膝をつく。\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 8
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "adversary",
+      "target": "char_c3aded6e93",
+      "target_name": "スパルタカス",
+      "target_type": "Character",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00023\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉑　侵食\", \"text\": \"スパルタカスが完全に支配している。\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 11
+    },
+    {
+      "source": "char_383fb29da2",
+      "source_name": "ロゼッタ",
+      "source_type": "Character",
+      "relation": "ally",
+      "target": "char_c3aded6e93",
+      "target_name": "スパルタカス",
+      "target_type": "Character",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"オレとお前──二つの心臓でアイツをぶっ倒す！！\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 12
+    },
+    {
+      "source": "char_bf2c13bc11",
+      "source_name": "皇帝",
+      "source_type": "Character",
+      "relation": "target",
+      "target": "char_383fb29da2",
+      "target_name": "ロゼッタ",
+      "target_type": "Character",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"「連れていけ」\"}",
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"対象確認。コード：ロゼッタ。生存。捕獲フェーズに移行\"}"
+      ],
+      "source_category": "relations",
+      "source_index": 13
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_bf3b71e192",
+      "target_name": "人類は宇宙へと進出し、進化した。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00001\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む\", \"text\": \"人類が宇宙へと歩み出したのは、進化の必然だった。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_7ad0a46312",
+      "target_name": "人類は星の環境に合わせて変質することを恐れなくなった。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00001\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む\", \"text\": \"星の環境に合わせて、己を変質させることを恐れなくなった。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_92227b4af0",
+      "target_name": "機械化剣闘士は命を失わない闘争の器として造られた。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00001\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む\", \"text\": \"“命を失わない闘争の器”として造られた戦士たち。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_4cd689761d",
+      "target_name": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00003\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章　廃都市からの逃走\", \"text\": \"帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_8122798a4f",
+      "target_name": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00004\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー②　黒竜部隊の初戦闘\", \"text\": \"奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_3223056569",
+      "target_name": "ロゼッタは人工心臓を持っている。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00005\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー③　護るために\", \"text\": \"胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_57081ff6eb",
+      "target_name": "黒龍部隊は機械化兵を使用している可能性がある。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00006\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー④　心を持つもの\", \"text\": \"おそらく……機械化兵、あるいはそれに類する強化兵だ。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_260cec0e20",
+      "target_name": "旧区画は旧ネットワークから外れている。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00007\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑤　希望の灯り\", \"text\": \"そもそもこの区画は旧ネットワークから外れてる。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_7177f4b553",
+      "target_name": "ロゼッタの義手は旧世界の遺物であり、現在の設備では部品の互換性がない。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00008\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑥　代償と決意\", \"text\": \"お前の義手は、特にその右手は言ってしまえば旧世界の遺物だ。今の俺の設備でも部品の互換性がない。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_2cdb21eaff",
+      "target_name": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00010\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑧　死線\", \"text\": \"装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_905767bbe2",
+      "target_name": "廃都市南部に旧式自走砲基地跡が存在する。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00011\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑨　生き延びるために\", \"text\": \"廃都市南部にある旧式自走砲基地跡は、コンクリートの装甲壁にひびが走り、天井の穴から月光が漏れていた。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_f89ce7f2ac",
+      "target_name": "剣闘士は“興行”のため国境を越えて移動することもある。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00015\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑬　帝国の計画\", \"text\": \"剣闘士は“興行”のため国境を越えて移動することもある\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_01c11d46a4",
+      "target_name": "ロゼッタは誰かの指示に従って生きてきた。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00016\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑭　決意\", \"text\": \"お前は……ずっと、誰かの指示に従って生きてきた。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_1837e8dbf7",
+      "target_name": "帝国は大陸を統一した。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00017\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑮　極秘：帝国崩壊報告書\", \"text\": \"帝国は反乱を“敵国煽動工作”と偽装したまま、大陸を統一した。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_50d20162d7",
+      "target_name": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00018\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの\", \"text\": \"封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_3d38c24e4e",
+      "target_name": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00019\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑰　絶対者\", \"text\": \"帝国の歴史上、これを身につける資格を持つ者は――ただ一人。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_0f512b0a7a",
+      "target_name": "皇帝はかつて闘技場で最強の剣闘士だった。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00020\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑱　剣闘士皇帝\", \"text\": \"皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_fc4078941f",
+      "target_name": "黒衛兵は言葉を話さない。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00021\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑲　黒き王と深紅の剣闘士\", \"text\": \"黒衛兵は決して言葉を話さない。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_2559ec34cb",
+      "target_name": "ロゼッタの身体にはスパルタカスの声が仕込まれている。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00022\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー⑳　スパルタカスの声\", \"text\": \"てめぇの身体ん中に仕込まれた“反逆者”だよ。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_682160a9a3",
+      "target_name": "皇帝は痛覚を感じることができる",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"痛覚というものを感じたのは、いつ以来か。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_11e6a0b1ad",
+      "target_name": "皇帝の存在は圧として周囲に影響を与える",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00024\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉒　皇帝の威光\", \"text\": \"彼の存在は、声より先に“圧”として襲う。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_c9f50088cf",
+      "target_name": "皇帝の命令は絶対の律法である。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00027\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー㉕　俺の　“患者”\", \"text\": \"皇帝の命令は絶対の律法だ。\"}"
+      ]
+    },
+    {
+      "source": "world",
+      "source_name": "StoryWorld",
+      "source_type": "World",
+      "relation": "constrained_by",
+      "target": "rule_fac72c80ab",
+      "target_name": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+      "target_type": "WorldRule",
+      "evidence_text": [
+        "{\"chunk_id\": \"chunk_00028\", \"chapter\": \"第１章　廃都市脱出編\", \"title\": \"第１章ー最終話　運命の歯車\", \"text\": \"スパルタカスの意識は五つに分かれ、世界へ散った。\"}"
+      ]
+    }
+  ]
+}

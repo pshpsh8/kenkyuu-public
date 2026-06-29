@@ -1,0 +1,27 @@
+{
+  "characters": [
+    {
+      "a": "ホーグル",
+      "b": "ホーゲル",
+      "reason": "fuzzy_normalized_surface",
+      "score": 0.75,
+      "na": "ホーグル",
+      "nb": "ホーゲル"
+    }
+  ],
+  "organizations": [],
+  "terms": [
+    {
+      "a": "スクラップブレード",
+      "b": "スクラップ・ブレード",
+      "reason": "same_normalized_surface",
+      "score": 1.0
+    },
+    {
+      "a": "スパルタカスプログラム",
+      "b": "スパルタカス・プログラム",
+      "reason": "same_normalized_surface",
+      "score": 1.0
+    }
+  ]
+}

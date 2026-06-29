@@ -1,0 +1,79 @@
+{
+  "total_items": 225,
+  "judgement_status_counts": {
+    "supported": 143,
+    "partially_supported": 56,
+    "unsupported": 26
+  },
+  "memory_status_counts": {
+    "core": 143,
+    "candidate": 56,
+    "excluded": 26
+  },
+  "item_type_counts": {
+    "character": 38,
+    "organization": 13,
+    "term": 67,
+    "relation": 24,
+    "event": 60,
+    "world_constraint": 21,
+    "unresolved": 2
+  },
+  "item_type_breakdown": {
+    "character": {
+      "total": 38,
+      "supported": 34,
+      "partially_supported": 2,
+      "unsupported": 2,
+      "unknown": 0
+    },
+    "organization": {
+      "total": 13,
+      "supported": 10,
+      "partially_supported": 2,
+      "unsupported": 1,
+      "unknown": 0
+    },
+    "term": {
+      "total": 67,
+      "supported": 64,
+      "partially_supported": 2,
+      "unsupported": 1,
+      "unknown": 0
+    },
+    "relation": {
+      "total": 24,
+      "supported": 9,
+      "partially_supported": 13,
+      "unsupported": 2,
+      "unknown": 0
+    },
+    "event": {
+      "total": 60,
+      "supported": 9,
+      "partially_supported": 34,
+      "unsupported": 17,
+      "unknown": 0
+    },
+    "world_constraint": {
+      "total": 21,
+      "supported": 17,
+      "partially_supported": 3,
+      "unsupported": 1,
+      "unknown": 0
+    },
+    "unresolved": {
+      "total": 2,
+      "supported": 0,
+      "partially_supported": 0,
+      "unsupported": 2,
+      "unknown": 0
+    }
+  },
+  "phase2_memory_policy": {
+    "supported": "core_memory / hard_constraint",
+    "partially_supported": "candidate_memory / soft_reference",
+    "unsupported": "excluded_memory / not used in Phase2",
+    "unknown": "review_required / manual check"
+  }
+}

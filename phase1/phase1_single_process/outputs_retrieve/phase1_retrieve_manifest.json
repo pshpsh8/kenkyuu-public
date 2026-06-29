@@ -1,0 +1,2252 @@
+[
+  {
+    "item_id": "item_0001",
+    "claim_id": "claim_0001",
+    "item_type": "character",
+    "subtype": "state_change",
+    "verification_focus": "verify_state_change",
+    "claim_text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0001.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0002",
+    "claim_id": "claim_0003",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタは息を荒げながら身を伏せた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0002.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0003",
+    "claim_id": "claim_0004",
+    "item_type": "character",
+    "subtype": "body_state",
+    "verification_focus": "verify_state",
+    "claim_text": "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0003.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0004",
+    "claim_id": "claim_0005",
+    "item_type": "character",
+    "subtype": "body_state",
+    "verification_focus": "verify_state",
+    "claim_text": "ロゼッタ、お前の右腕はもう武器にはならん",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0004.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0005",
+    "claim_id": "claim_0006",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0005.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0006",
+    "claim_id": "claim_0007",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0006.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0007",
+    "claim_id": "claim_0008",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタは、即席の盾を構えた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0007.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0008",
+    "claim_id": "claim_0009",
+    "item_type": "character",
+    "subtype": "body_state",
+    "verification_focus": "verify_state",
+    "claim_text": "ロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0008.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0009",
+    "claim_id": "claim_0010",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタはふらつきながら膝をついた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0009.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0010",
+    "claim_id": "claim_0012",
+    "item_type": "character",
+    "subtype": "state_change",
+    "verification_focus": "verify_state_change",
+    "claim_text": "目覚めたロゼッタにホーゲルが言った",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0010.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0011",
+    "claim_id": "claim_0013",
+    "item_type": "character",
+    "subtype": "identity",
+    "verification_focus": "verify_identity",
+    "claim_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0011.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0012",
+    "claim_id": "claim_0015",
+    "item_type": "character",
+    "subtype": "body_state",
+    "verification_focus": "verify_state",
+    "claim_text": "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0012.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0013",
+    "claim_id": "claim_0016",
+    "item_type": "character",
+    "subtype": "state_change",
+    "verification_focus": "verify_state_change",
+    "claim_text": "ロゼッタの視界は完全にひっくり返った。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0013.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0014",
+    "claim_id": "claim_0017",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0014.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0015",
+    "claim_id": "claim_0018",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0015.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0016",
+    "claim_id": "claim_0019",
+    "item_type": "character",
+    "subtype": "state_change",
+    "verification_focus": "verify_state_change",
+    "claim_text": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0016.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0017",
+    "claim_id": "claim_0020",
+    "item_type": "character",
+    "subtype": "body_state",
+    "verification_focus": "verify_state",
+    "claim_text": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0017.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0018",
+    "claim_id": "claim_0021",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "彼はロゼッタの前に身を投げ出した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0018.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0019",
+    "claim_id": "claim_0022",
+    "item_type": "character",
+    "subtype": "identity",
+    "verification_focus": "verify_identity",
+    "claim_text": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0019.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0020",
+    "claim_id": "claim_0023",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0020.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0021",
+    "claim_id": "claim_0025",
+    "item_type": "character",
+    "subtype": "body_state",
+    "verification_focus": "verify_state",
+    "claim_text": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0021.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0022",
+    "claim_id": "claim_0027",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0022.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0023",
+    "claim_id": "claim_0028",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0023.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0024",
+    "claim_id": "claim_0030",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0024.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0025",
+    "claim_id": "claim_0032",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ホーゲルは駆け寄り、肩を支えた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0025.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0026",
+    "claim_id": "claim_0034",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0026.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0027",
+    "claim_id": "claim_0036",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0027.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0028",
+    "claim_id": "claim_0040",
+    "item_type": "character",
+    "subtype": "identity",
+    "verification_focus": "verify_identity",
+    "claim_text": "声の主は、ホーゲル。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0028.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0029",
+    "claim_id": "claim_0041",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ホーゲルは、迷わなかった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0029.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0030",
+    "claim_id": "claim_0042",
+    "item_type": "character",
+    "subtype": "identity",
+    "verification_focus": "verify_identity",
+    "claim_text": "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0030.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0031",
+    "claim_id": "claim_0043",
+    "item_type": "character",
+    "subtype": "identity",
+    "verification_focus": "verify_identity",
+    "claim_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影皇帝",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0031.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0032",
+    "claim_id": "claim_0047",
+    "item_type": "character",
+    "subtype": "body_state",
+    "verification_focus": "verify_state",
+    "claim_text": "赤い爪痕が皇帝に刻まれてた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0032.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0033",
+    "claim_id": "claim_0050",
+    "item_type": "character",
+    "subtype": "body_state",
+    "verification_focus": "verify_state",
+    "claim_text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0033.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0034",
+    "claim_id": "claim_0051",
+    "item_type": "character",
+    "subtype": "state_change",
+    "verification_focus": "verify_state_change",
+    "claim_text": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0034.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0035",
+    "claim_id": "claim_0052",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0035.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0036",
+    "claim_id": "claim_0053",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "ロゼッタの体内で“スパルタカス”が怒号のように響く。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0036.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0037",
+    "claim_id": "claim_0054",
+    "item_type": "character",
+    "subtype": "state_change",
+    "verification_focus": "verify_state_change",
+    "claim_text": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0037.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0038",
+    "claim_id": "claim_0055",
+    "item_type": "character",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "その時、皇帝の背後から、静かに近づく白衣の影があった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0038.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0039",
+    "claim_id": "claim_0056",
+    "item_type": "organization",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0039.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0040",
+    "claim_id": "claim_0057",
+    "item_type": "organization",
+    "subtype": "state",
+    "verification_focus": "verify_state",
+    "claim_text": "帝国の大陸覇権が生まれる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0040.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0041",
+    "claim_id": "claim_0058",
+    "item_type": "organization",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "帝国はそれを隠して……兵をそのまま使ったのね",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0041.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0042",
+    "claim_id": "claim_0059",
+    "item_type": "organization",
+    "subtype": "state",
+    "verification_focus": "verify_state",
+    "claim_text": "普通の帝国兵が着る親衛装甲とは明らかに異なる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0042.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0043",
+    "claim_id": "claim_0060",
+    "item_type": "organization",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "黒龍部隊の追撃は、想像以上に早かった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0043.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0044",
+    "claim_id": "claim_0061",
+    "item_type": "organization",
+    "subtype": "state",
+    "verification_focus": "verify_state",
+    "claim_text": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0044.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0045",
+    "claim_id": "claim_0062",
+    "item_type": "organization",
+    "subtype": "state",
+    "verification_focus": "verify_state",
+    "claim_text": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0045.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0046",
+    "claim_id": "claim_0063",
+    "item_type": "organization",
+    "subtype": "role",
+    "verification_focus": "verify_role",
+    "claim_text": "黒龍部隊の精鋭兵。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0046.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0047",
+    "claim_id": "claim_0064",
+    "item_type": "organization",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "黒龍部隊の巡回が、この区域にも迫っている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0047.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0048",
+    "claim_id": "claim_0065",
+    "item_type": "organization",
+    "subtype": "action",
+    "verification_focus": "verify_action",
+    "claim_text": "皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0048.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0049",
+    "claim_id": "claim_0066",
+    "item_type": "organization",
+    "subtype": "authority",
+    "verification_focus": "verify_role",
+    "claim_text": "閲覧権限：十二枢機軍評議会のみ",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0049.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0050",
+    "claim_id": "claim_0067",
+    "item_type": "organization",
+    "subtype": "role",
+    "verification_focus": "verify_role",
+    "claim_text": "それが、旧帝国最強の親衛隊〈黒衛兵〉",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0050.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0051",
+    "claim_id": "claim_0068",
+    "item_type": "organization",
+    "subtype": "role",
+    "verification_focus": "verify_role",
+    "claim_text": "帝国正規の拘束部隊だ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0051.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0052",
+    "claim_id": "claim_0069",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "かつて大陸全体が熱狂した　”剣闘士”",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0052.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0053",
+    "claim_id": "claim_0070",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "「……お前は本当に剣闘士のままだな」",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0053.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0054",
+    "claim_id": "claim_0071",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "剣闘士としての戦闘適応強化……",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0054.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0055",
+    "claim_id": "claim_0072",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0055.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0056",
+    "claim_id": "claim_0073",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "立てって言われたら立つんだよ、剣闘士ってのはなァ！",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0056.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0057",
+    "claim_id": "claim_0074",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "元剣闘士としては惜しいが、実験体としての価値は依然として高い。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0057.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0058",
+    "claim_id": "claim_0075",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0058.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0059",
+    "claim_id": "claim_0076",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0059.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0060",
+    "claim_id": "claim_0077",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "地下には機械獣がうろついている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0060.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0061",
+    "claim_id": "claim_0079",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "処分者だ。帝国が旧世代機械兵を再起動し危険因子を処分するために放っている",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0061.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0062",
+    "claim_id": "claim_0080",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0062.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0063",
+    "claim_id": "claim_0081",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "あれは……《黒竜回収者・壱式》……！",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0063.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0064",
+    "claim_id": "claim_0082",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0064.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0065",
+    "claim_id": "claim_0083",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0065.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0066",
+    "claim_id": "claim_0084",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_function",
+    "claim_text": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0066.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0067",
+    "claim_id": "claim_0085",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "感情値閾値突破限定モードへ移行",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0067.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0068",
+    "claim_id": "claim_0086",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0068.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0069",
+    "claim_id": "claim_0087",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0069.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0070",
+    "claim_id": "claim_0088",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0070.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0071",
+    "claim_id": "claim_0089",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0071.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0072",
+    "claim_id": "claim_0090",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "おそらく……機械化兵、あるいはそれに類する強化兵だ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0072.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0073",
+    "claim_id": "claim_0091",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "「もうすぐ俺のアジトがある。そこで一度休憩だ」",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0073.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0074",
+    "claim_id": "claim_0092",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "戦闘モードの警戒アルゴリズムが過敏に作動していた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0074.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0075",
+    "claim_id": "claim_0093",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "中央には古い医療ユニットを改造した修復ベッド。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0075.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0076",
+    "claim_id": "claim_0094",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "再生薬で筋繊維も部分的に再生中だ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0076.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0077",
+    "claim_id": "claim_0096",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "黒龍兵が壊れた脚を使って最後の突進を行う。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0077.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0078",
+    "claim_id": "claim_0097",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0078.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0079",
+    "claim_id": "claim_0098",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0079.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0080",
+    "claim_id": "claim_0099",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0080.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0081",
+    "claim_id": "claim_0100",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0081.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0082",
+    "claim_id": "claim_0101",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "黒龍部隊の精鋭兵。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0082.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0083",
+    "claim_id": "claim_0102",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0083.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0084",
+    "claim_id": "claim_0103",
+    "item_type": "term",
+    "subtype": "constraint",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "弱い義手は、握った刃の重さだけでも手首が痛む。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0084.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0085",
+    "claim_id": "claim_0105",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "弱い義手は完全に沈黙したまま。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0085.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0086",
+    "claim_id": "claim_0106",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0086.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0087",
+    "claim_id": "claim_0107",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_function",
+    "claim_text": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0087.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0088",
+    "claim_id": "claim_0108",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "黒龍はもう本格的に包囲網を敷いてきてる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0088.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0089",
+    "claim_id": "claim_0110",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "“対機械化特化”の異能兵士黒龍特化異能兵。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0089.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0090",
+    "claim_id": "claim_0111",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "スパルタカス計画あれは、帝国が大陸を奪うための道具だった",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0090.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0091",
+    "claim_id": "claim_0112",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0091.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0092",
+    "claim_id": "claim_0113",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "スパルタカス・プログラム：反乱因子稼働開始",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0092.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0093",
+    "claim_id": "claim_0114",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0093.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0094",
+    "claim_id": "claim_0115",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0094.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0095",
+    "claim_id": "claim_0116",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0095.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0096",
+    "claim_id": "claim_0117",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "深層因子抑制機構（DFI）を連続稼働。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0096.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0097",
+    "claim_id": "claim_0118",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "胸に刻まれた赤き皇印",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0097.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0098",
+    "claim_id": "claim_0119",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0098.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0099",
+    "claim_id": "claim_0120",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "やがてあいつは“源核”に覚醒した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0099.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0100",
+    "claim_id": "claim_0121",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0100.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0101",
+    "claim_id": "claim_0122",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "彼らの胸の“種”が皇帝の源核に共鳴し、",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0101.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0102",
+    "claim_id": "claim_0124",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "そして闇の中から、〈黒衛兵〉たちが歩み出た。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0102.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0103",
+    "claim_id": "claim_0126",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "くそっ……オリジンの制御波だ",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0103.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0104",
+    "claim_id": "claim_0127",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "“オリジン”が本気で取りに来てる！！",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0104.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0105",
+    "claim_id": "claim_0128",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "てめぇの身体ん中に仕込まれた“反逆者”だよ。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0105.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0106",
+    "claim_id": "claim_0130",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "“あれ”は……封印級の戦闘モードだ……！",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0106.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0107",
+    "claim_id": "claim_0131",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "帝国皇帝──コード：《皇帝威臨》",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0107.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0108",
+    "claim_id": "claim_0132",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "千切れた筋肉がナノマシンに引き寄せられ、",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0108.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0109",
+    "claim_id": "claim_0133",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0109.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0110",
+    "claim_id": "claim_0134",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_constraint",
+    "claim_text": "やはり……覚醒体は違う",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0110.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0111",
+    "claim_id": "claim_0135",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "あれは“覚醒体”を引き出すための過程にすぎん",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0111.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0112",
+    "claim_id": "claim_0136",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "今は私の制御領域に入った",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0112.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0113",
+    "claim_id": "claim_0137",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_function",
+    "claim_text": "ロゼッタの意識世界が、突然、泥のように沈み込む。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0113.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0114",
+    "claim_id": "claim_0138",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "皇帝の手が、スパルタカスの“意識核”へと触れた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0114.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0115",
+    "claim_id": "claim_0139",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0115.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0116",
+    "claim_id": "claim_0140",
+    "item_type": "term",
+    "subtype": "attribute",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "胸に輝く帝国紋章は、血のような赤。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0116.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0117",
+    "claim_id": "claim_0141",
+    "item_type": "term",
+    "subtype": "function",
+    "verification_focus": "verify_term_function",
+    "claim_text": "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0117.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0118",
+    "claim_id": "claim_0142",
+    "item_type": "term",
+    "subtype": "definition",
+    "verification_focus": "verify_term_definition",
+    "claim_text": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0118.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0119",
+    "claim_id": "claim_0143",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "ホーゲルは彼女の手を引き、階段を駆け上がる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0119.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0120",
+    "claim_id": "claim_0144",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0120.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0121",
+    "claim_id": "claim_0145",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "「俺は、お前を戦闘兵器に戻したい訳じゃない。ただ、生き延びてほしい。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0121.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0122",
+    "claim_id": "claim_0146",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "「──触るなァ！！　そいつは俺の　“患者”　だ！！」",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0122.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0123",
+    "claim_id": "claim_0147",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "彼はロゼッタの前に身を投げ出した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0123.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0124",
+    "claim_id": "claim_0148",
+    "item_type": "relation",
+    "subtype": "adversary",
+    "verification_focus": "verify_relation",
+    "claim_text": "お前の中に眠る\"何か\"を帝国は今も狙っている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0124.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0125",
+    "claim_id": "claim_0149",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0125.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0126",
+    "claim_id": "claim_0150",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0126.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0127",
+    "claim_id": "claim_0151",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "「前、頼んだ！」\n\n「任せて！」\n\nロゼッタが飛び出す。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0127.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0128",
+    "claim_id": "claim_0152",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "「……行こう、ホーゲル。包囲が来る前に抜ける」",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0128.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0129",
+    "claim_id": "claim_0153",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "「ロゼッタ、無理はするな！」",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0129.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0130",
+    "claim_id": "claim_0154",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "「ホーゲル逃げて！身体があなたを敵に！」",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0130.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0131",
+    "claim_id": "claim_0155",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "ホーゲルは駆け寄り、肩を支えた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0131.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0132",
+    "claim_id": "claim_0156",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "そのためなら……俺は手を貸す",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0132.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0133",
+    "claim_id": "claim_0157",
+    "item_type": "relation",
+    "subtype": "adversary",
+    "verification_focus": "verify_relation",
+    "claim_text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0133.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0134",
+    "claim_id": "claim_0158",
+    "item_type": "relation",
+    "subtype": "adversary",
+    "verification_focus": "verify_relation",
+    "claim_text": "黒龍部隊の巡回が、この区域にも迫っている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0134.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0135",
+    "claim_id": "claim_0159",
+    "item_type": "relation",
+    "subtype": "adversary",
+    "verification_focus": "verify_relation",
+    "claim_text": "「……来なさい、皇帝。」",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0135.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0136",
+    "claim_id": "claim_0160",
+    "item_type": "relation",
+    "subtype": "adversary",
+    "verification_focus": "verify_relation",
+    "claim_text": "赤い光の残像を引いて皇帝へ突進した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0136.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0137",
+    "claim_id": "claim_0161",
+    "item_type": "relation",
+    "subtype": "authority",
+    "verification_focus": "verify_relation",
+    "claim_text": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0137.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0138",
+    "claim_id": "claim_0162",
+    "item_type": "relation",
+    "subtype": "authority",
+    "verification_focus": "verify_relation",
+    "claim_text": "黒衛兵たちが膝をつく。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0138.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0139",
+    "claim_id": "claim_0163",
+    "item_type": "relation",
+    "subtype": "adversary",
+    "verification_focus": "verify_relation",
+    "claim_text": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0139.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0140",
+    "claim_id": "claim_0165",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "『いいぞ！　そん調子だ、ロゼッタ！",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0140.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0141",
+    "claim_id": "claim_0166",
+    "item_type": "relation",
+    "subtype": "ally",
+    "verification_focus": "verify_relation",
+    "claim_text": "オレとお前──二つの心臓でアイツをぶっ倒す！！",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0141.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0142",
+    "claim_id": "claim_0167",
+    "item_type": "relation",
+    "subtype": "adversary",
+    "verification_focus": "verify_relation",
+    "claim_text": "対象確認。コード：ロゼッタ。生存。捕獲フェーズに移行",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0142.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0143",
+    "claim_id": "claim_0168",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが機械棺桶から目覚める",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0143.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0144",
+    "claim_id": "claim_0169",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタに話しかける",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0144.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0145",
+    "claim_id": "claim_0170",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "旧時代の自律兵器が復活する",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0145.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0146",
+    "claim_id": "claim_0171",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが目を覚ます",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0146.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0147",
+    "claim_id": "claim_0172",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタを連れて逃げる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0147.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0148",
+    "claim_id": "claim_0173",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが衝撃波を放つ",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0148.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0149",
+    "claim_id": "claim_0174",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0149.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0150",
+    "claim_id": "claim_0175",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタを守るために体当たりをする。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0150.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0151",
+    "claim_id": "claim_0176",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが“覚醒の片鱗”を発動させる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0151.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0152",
+    "claim_id": "claim_0177",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0152.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0153",
+    "claim_id": "claim_0178",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0153.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0154",
+    "claim_id": "claim_0179",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0154.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0155",
+    "claim_id": "claim_0180",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0155.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0156",
+    "claim_id": "claim_0181",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0156.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0157",
+    "claim_id": "claim_0182",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0157.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0158",
+    "claim_id": "claim_0183",
+    "item_type": "event",
+    "subtype": "change",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタの右腕ユニットが再生不能になる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0158.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0159",
+    "claim_id": "claim_0184",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタに新しい義手を装着する",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0159.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0160",
+    "claim_id": "claim_0185",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタのために武器を作る",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0160.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0161",
+    "claim_id": "claim_0186",
+    "item_type": "event",
+    "subtype": "conflict",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0161.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0162",
+    "claim_id": "claim_0187",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが撤退する",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0162.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0163",
+    "claim_id": "claim_0188",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0163.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0164",
+    "claim_id": "claim_0189",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタの壊れた義手を修理する。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0164.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0165",
+    "claim_id": "claim_0190",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタのために即席の盾を作る。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0165.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0166",
+    "claim_id": "claim_0191",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0166.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0167",
+    "claim_id": "claim_0192",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0167.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0168",
+    "claim_id": "claim_0193",
+    "item_type": "event",
+    "subtype": "conflict",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが黒龍兵と戦う。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0168.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0169",
+    "claim_id": "claim_0194",
+    "item_type": "event",
+    "subtype": "conflict",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが黒龍特化異能兵と戦う",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0169.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0170",
+    "claim_id": "claim_0195",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0170.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0171",
+    "claim_id": "claim_0196",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "帝国が滅びた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0171.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0172",
+    "claim_id": "claim_0197",
+    "item_type": "event",
+    "subtype": "change",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "剣闘士反乱が制御不能化した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0172.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0173",
+    "claim_id": "claim_0198",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "帝国の中枢が崩壊した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0173.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0174",
+    "claim_id": "claim_0199",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタを発見し蘇らせた",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0174.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0175",
+    "claim_id": "claim_0200",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが装甲車に向かう",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0175.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0176",
+    "claim_id": "claim_0201",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "鎧の男が現れる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0176.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0177",
+    "claim_id": "claim_0202",
+    "item_type": "event",
+    "subtype": "conflict",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタとホーゲルが皇帝と対峙する。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0177.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0178",
+    "claim_id": "claim_0203",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタと皇帝のデュエルが始まる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0178.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0179",
+    "claim_id": "claim_0204",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "黒衛兵がロゼッタと皇帝を囲む。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0179.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0180",
+    "claim_id": "claim_0205",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタのスパルタカス・プログラムが起動する。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0180.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0181",
+    "claim_id": "claim_0206",
+    "item_type": "event",
+    "subtype": "conflict",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0181.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0182",
+    "claim_id": "claim_0207",
+    "item_type": "event",
+    "subtype": "conflict",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0182.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0183",
+    "claim_id": "claim_0208",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが皇帝に傷を負わせる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0183.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0184",
+    "claim_id": "claim_0209",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0184.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0185",
+    "claim_id": "claim_0210",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "皇帝が初めての痛みを感じる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0185.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0186",
+    "claim_id": "claim_0211",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "皇帝がコード《皇帝威臨》を起動する",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0186.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0187",
+    "claim_id": "claim_0212",
+    "item_type": "event",
+    "subtype": "conflict",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが皇帝に挑む",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0187.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0188",
+    "claim_id": "claim_0213",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが吹き飛ばされる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0188.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0189",
+    "claim_id": "claim_0214",
+    "item_type": "event",
+    "subtype": "change",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタの身体が再生する",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0189.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0190",
+    "claim_id": "claim_0215",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが皇帝に蹴撃を放つ",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0190.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0191",
+    "claim_id": "claim_0216",
+    "item_type": "event",
+    "subtype": "change",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "皇帝が覇王形態に変化する",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0191.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0192",
+    "claim_id": "claim_0217",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが皇帝に突撃する",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0192.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0193",
+    "claim_id": "claim_0218",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0193.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0194",
+    "claim_id": "claim_0219",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "皇帝がスパルタカスを制御できないことを明かす",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0194.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0195",
+    "claim_id": "claim_0220",
+    "item_type": "event",
+    "subtype": "change",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0195.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0196",
+    "claim_id": "claim_0221",
+    "item_type": "event",
+    "subtype": "conflict",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "スパルタカスが皇帝の影と戦う。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0196.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0197",
+    "claim_id": "claim_0222",
+    "item_type": "event",
+    "subtype": "change",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "スパルタカスの意識核が五方向へ裂ける。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0197.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0198",
+    "claim_id": "claim_0223",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "皇帝がロゼッタを連れて行こうとする。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0198.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0199",
+    "claim_id": "claim_0224",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタを守るために現れる。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0199.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0200",
+    "claim_id": "claim_0225",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ホーゲルがロゼッタを守ろうとする",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0200.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0201",
+    "claim_id": "claim_0226",
+    "item_type": "event",
+    "subtype": "action",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "皇帝がホーゲルを攻撃する",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0201.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0202",
+    "claim_id": "claim_0227",
+    "item_type": "event",
+    "subtype": "occurrence",
+    "verification_focus": "verify_event_occurrence",
+    "claim_text": "ロゼッタが帝国軍に捕獲される",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0202.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0203",
+    "claim_id": "claim_0229",
+    "item_type": "unresolved",
+    "subtype": "identity_gap",
+    "verification_focus": "verify_unresolved_status",
+    "claim_text": "赤髪の少女",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0203.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0204",
+    "claim_id": "claim_0230",
+    "item_type": "unresolved",
+    "subtype": "world_gap",
+    "verification_focus": "verify_unresolved_status",
+    "claim_text": "静域の室",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0204.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0205",
+    "claim_id": "claim_0231",
+    "item_type": "world_constraint",
+    "subtype": "rule",
+    "verification_focus": "verify_world_rule",
+    "claim_text": "人類は宇宙へと進出し、進化した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0205.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0206",
+    "claim_id": "claim_0232",
+    "item_type": "world_constraint",
+    "subtype": "rule",
+    "verification_focus": "verify_world_rule",
+    "claim_text": "人類は星の環境に合わせて変質することを恐れなくなった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0206.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0207",
+    "claim_id": "claim_0233",
+    "item_type": "world_constraint",
+    "subtype": "rule",
+    "verification_focus": "verify_world_rule",
+    "claim_text": "機械化剣闘士は命を失わない闘争の器として造られた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0207.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0208",
+    "claim_id": "claim_0234",
+    "item_type": "world_constraint",
+    "subtype": "mechanism",
+    "verification_focus": "verify_world_mechanism",
+    "claim_text": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0208.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0209",
+    "claim_id": "claim_0235",
+    "item_type": "world_constraint",
+    "subtype": "condition",
+    "verification_focus": "verify_world_condition",
+    "claim_text": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0209.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0210",
+    "claim_id": "claim_0236",
+    "item_type": "world_constraint",
+    "subtype": "condition",
+    "verification_focus": "verify_world_condition",
+    "claim_text": "ロゼッタは人工心臓を持っている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0210.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0211",
+    "claim_id": "claim_0237",
+    "item_type": "world_constraint",
+    "subtype": "condition",
+    "verification_focus": "verify_world_condition",
+    "claim_text": "旧区画は旧ネットワークから外れている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0211.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0212",
+    "claim_id": "claim_0239",
+    "item_type": "world_constraint",
+    "subtype": "mechanism",
+    "verification_focus": "verify_world_mechanism",
+    "claim_text": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0212.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0213",
+    "claim_id": "claim_0240",
+    "item_type": "world_constraint",
+    "subtype": "condition",
+    "verification_focus": "verify_world_condition",
+    "claim_text": "廃都市南部に旧式自走砲基地跡が存在する。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0213.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0214",
+    "claim_id": "claim_0241",
+    "item_type": "world_constraint",
+    "subtype": "rule",
+    "verification_focus": "verify_world_rule",
+    "claim_text": "剣闘士は“興行”のため国境を越えて移動することもある。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0214.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0215",
+    "claim_id": "claim_0242",
+    "item_type": "world_constraint",
+    "subtype": "condition",
+    "verification_focus": "verify_world_condition",
+    "claim_text": "ロゼッタは誰かの指示に従って生きてきた。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0215.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0216",
+    "claim_id": "claim_0243",
+    "item_type": "world_constraint",
+    "subtype": "rule",
+    "verification_focus": "verify_world_rule",
+    "claim_text": "帝国は大陸を統一した。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0216.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0217",
+    "claim_id": "claim_0244",
+    "item_type": "world_constraint",
+    "subtype": "condition",
+    "verification_focus": "verify_world_condition",
+    "claim_text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0217.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0218",
+    "claim_id": "claim_0245",
+    "item_type": "world_constraint",
+    "subtype": "rule",
+    "verification_focus": "verify_world_rule",
+    "claim_text": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0218.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0219",
+    "claim_id": "claim_0246",
+    "item_type": "world_constraint",
+    "subtype": "rule",
+    "verification_focus": "verify_world_rule",
+    "claim_text": "皇帝はかつて闘技場で最強の剣闘士だった。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0219.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0220",
+    "claim_id": "claim_0247",
+    "item_type": "world_constraint",
+    "subtype": "rule",
+    "verification_focus": "verify_world_rule",
+    "claim_text": "黒衛兵は言葉を話さない。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0220.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0221",
+    "claim_id": "claim_0248",
+    "item_type": "world_constraint",
+    "subtype": "mechanism",
+    "verification_focus": "verify_world_mechanism",
+    "claim_text": "ロゼッタの身体にはスパルタカスの声が仕込まれている。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0221.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0222",
+    "claim_id": "claim_0249",
+    "item_type": "world_constraint",
+    "subtype": "condition",
+    "verification_focus": "verify_world_condition",
+    "claim_text": "皇帝は痛覚を感じることができる",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0222.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0223",
+    "claim_id": "claim_0250",
+    "item_type": "world_constraint",
+    "subtype": "mechanism",
+    "verification_focus": "verify_world_mechanism",
+    "claim_text": "皇帝の存在は圧として周囲に影響を与える",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0223.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0224",
+    "claim_id": "claim_0251",
+    "item_type": "world_constraint",
+    "subtype": "rule",
+    "verification_focus": "verify_world_rule",
+    "claim_text": "皇帝の命令は絶対の律法である。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0224.json",
+    "topk": 8
+  },
+  {
+    "item_id": "item_0225",
+    "claim_id": "claim_0252",
+    "item_type": "world_constraint",
+    "subtype": "mechanism",
+    "verification_focus": "verify_world_mechanism",
+    "claim_text": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+    "output_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_retrieve\\phase1_retrieve_item_0225.json",
+    "topk": 8
+  }
+]

@@ -1,0 +1,233 @@
+{
+  "phase": "phase1-2",
+  "source_stage": "phase1-1-item-based",
+  "item_id": "item_0001",
+  "item_type": "character",
+  "subtype": "state_change",
+  "verification_focus": "verify_state_change",
+  "claim_text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+  "subject": "ロゼッタ",
+  "predicate": "呼吸を始めた",
+  "object": "",
+  "source_retrieve_file": "phase1_retrieve_item_0001.json",
+  "results": [
+    {
+      "faiss_index": 33,
+      "score_raw": 0.9486380219459534,
+      "score_bonus": 0.32000000000000006,
+      "score_final": 1.2686380219459534,
+      "chunk_id": "pchunk_000034",
+      "chapter_index": null,
+      "chapter_title": null,
+      "paragraph_index": null,
+      "text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。\n冷たい空気が胸に流れ込み、眠りの世界から意識が浮上してゆく。",
+      "source_path": null,
+      "support_units": [
+        {
+          "text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+          "unit_score": 5,
+          "support_labels": [
+            "subject_match",
+            "predicate_match",
+            "focus_hint_match"
+          ],
+          "focus_match_words": [
+            "呼吸を始めた",
+            "始めた"
+          ],
+          "direct_support": false
+        }
+      ],
+      "best_support_score": 5
+    },
+    {
+      "faiss_index": 78,
+      "score_raw": 0.9315630197525024,
+      "score_bonus": 0.24,
+      "score_final": 1.1715630197525024,
+      "chunk_id": "pchunk_000079",
+      "chapter_index": null,
+      "chapter_title": null,
+      "paragraph_index": null,
+      "text": "ロゼッタが目を覚ましてから数分。\n彼女はまだ自分の身体の変化に慣れていなかった。四肢に走る微細な振動、視界の端で勝手に調整される焦点、胸奥で金属が鳴らす規則的な脈動。\n——これはもう、人間の鼓動ではない。",
+      "source_path": null,
+      "support_units": [
+        {
+          "text": "ロゼッタが目を覚ましてから数分。",
+          "unit_score": 2,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "direct_support": false
+        },
+        {
+          "text": "彼女はまだ自分の身体の変化に慣れていなかった。四肢に走る微細な振動、視界の端で勝手に調整される焦点、胸奥で金属が鳴らす規則的な脈動。",
+          "unit_score": 1,
+          "support_labels": [
+            "focus_hint_match"
+          ],
+          "focus_match_words": [
+            "変化"
+          ],
+          "direct_support": false
+        }
+      ],
+      "best_support_score": 2
+    },
+    {
+      "faiss_index": 41,
+      "score_raw": 0.931098461151123,
+      "score_bonus": 0.22,
+      "score_final": 1.151098461151123,
+      "chunk_id": "pchunk_000042",
+      "chapter_index": null,
+      "chapter_title": null,
+      "paragraph_index": null,
+      "text": "声がした。\nロゼッタは反射的に起き上がる――義肢が過敏に反応し、金属片を弾き飛ばした。",
+      "source_path": null,
+      "support_units": [
+        {
+          "text": "ロゼッタは反射的に起き上がる――義肢が過敏に反応し、金属片を弾き飛ばした。",
+          "unit_score": 2,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "direct_support": false
+        }
+      ],
+      "best_support_score": 2
+    },
+    {
+      "faiss_index": 1020,
+      "score_raw": 0.9282407760620117,
+      "score_bonus": 0.22,
+      "score_final": 1.1482407760620117,
+      "chunk_id": "pchunk_001021",
+      "chapter_index": null,
+      "chapter_title": null,
+      "paragraph_index": null,
+      "text": "ロゼッタもまた、一歩踏み出す。\n動作制限のせいで重い体。だが拳を握り、姿勢を整える。",
+      "source_path": null,
+      "support_units": [
+        {
+          "text": "ロゼッタもまた、一歩踏み出す。",
+          "unit_score": 2,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "direct_support": false
+        }
+      ],
+      "best_support_score": 2
+    },
+    {
+      "faiss_index": 703,
+      "score_raw": 0.9270511865615845,
+      "score_bonus": 0.22,
+      "score_final": 1.1470511865615844,
+      "chunk_id": "pchunk_000704",
+      "chapter_index": null,
+      "chapter_title": null,
+      "paragraph_index": null,
+      "text": "落ちていた刀が、冷たく光っている。\nロゼッタは膝をつき、深呼吸を繰り返した。",
+      "source_path": null,
+      "support_units": [
+        {
+          "text": "ロゼッタは膝をつき、深呼吸を繰り返した。",
+          "unit_score": 2,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "direct_support": false
+        }
+      ],
+      "best_support_score": 2
+    },
+    {
+      "faiss_index": 123,
+      "score_raw": 0.9260627031326294,
+      "score_bonus": 0.22,
+      "score_final": 1.1460627031326294,
+      "chunk_id": "pchunk_000124",
+      "chapter_index": null,
+      "chapter_title": null,
+      "paragraph_index": null,
+      "text": "金属音と共に、脳の奥がきしむ。\n足が止まり、ロゼッタは壁に手をついた。",
+      "source_path": null,
+      "support_units": [
+        {
+          "text": "足が止まり、ロゼッタは壁に手をついた。",
+          "unit_score": 2,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "direct_support": false
+        }
+      ],
+      "best_support_score": 2
+    },
+    {
+      "faiss_index": 100,
+      "score_raw": 0.9250971674919128,
+      "score_bonus": 0.22,
+      "score_final": 1.1450971674919128,
+      "chunk_id": "pchunk_000101",
+      "chapter_index": null,
+      "chapter_title": null,
+      "paragraph_index": null,
+      "text": "ホーゲルはロゼッタの背を押す。\nロゼッタは廊下を駆ける。床の破片を踏みしめて疾走したが、身体の反応は想像より遥かに速く、鋭かった。",
+      "source_path": null,
+      "support_units": [
+        {
+          "text": "ホーゲルはロゼッタの背を押す。",
+          "unit_score": 2,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "direct_support": false
+        },
+        {
+          "text": "ロゼッタは廊下を駆ける。床の破片を踏みしめて疾走したが、身体の反応は想像より遥かに速く、鋭かった。",
+          "unit_score": 2,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "direct_support": false
+        }
+      ],
+      "best_support_score": 2
+    },
+    {
+      "faiss_index": 342,
+      "score_raw": 0.9241779446601868,
+      "score_bonus": 0.22,
+      "score_final": 1.1441779446601867,
+      "chunk_id": "pchunk_000343",
+      "chapter_index": null,
+      "chapter_title": null,
+      "paragraph_index": null,
+      "text": "ホーゲルはしばらく黙ってロゼッタを見つめた。\nやがて、深く、重い息を吐いた。",
+      "source_path": null,
+      "support_units": [
+        {
+          "text": "ホーゲルはしばらく黙ってロゼッタを見つめた。",
+          "unit_score": 2,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "direct_support": false
+        }
+      ],
+      "best_support_score": 2
+    }
+  ],
+  "status": "success"
+}

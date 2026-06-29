@@ -1,0 +1,40 @@
+{
+  "total_unresolved": 7,
+  "averages": {
+    "avg_vector_candidates": 8.0,
+    "avg_kg_matched_nodes": 0.8571428571428571,
+    "avg_kg_neighbor_edges": 3.4285714285714284,
+    "avg_kg_related_chunks": 3.4285714285714284,
+    "avg_merged_candidates": 8.0,
+    "avg_both_vector_and_kg_hits": 0.42857142857142855
+  },
+  "quality_checks": {
+    "items_with_zero_kg_matched_nodes": [
+      "unresolved_001",
+      "unresolved_002",
+      "unresolved_003",
+      "unresolved_005",
+      "unresolved_006",
+      "unresolved_007"
+    ],
+    "items_with_zero_kg_related_chunks": [
+      "unresolved_001",
+      "unresolved_002",
+      "unresolved_003",
+      "unresolved_005",
+      "unresolved_006",
+      "unresolved_007"
+    ],
+    "items_with_zero_both_vector_and_kg_hits": [
+      "unresolved_001",
+      "unresolved_002",
+      "unresolved_003",
+      "unresolved_005",
+      "unresolved_006",
+      "unresolved_007"
+    ],
+    "items_with_zero_kg_matched_nodes_count": 6,
+    "items_with_zero_kg_related_chunks_count": 6,
+    "items_with_zero_both_vector_and_kg_hits_count": 6
+  }
+}

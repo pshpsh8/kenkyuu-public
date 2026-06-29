@@ -1,0 +1,36 @@
+[
+  {
+    "candidate_id": "cand_0212",
+    "claim_id": "claim_0238",
+    "source_id": "rule_0009",
+    "category": "world_constraint",
+    "item_type": "world_constraint",
+    "claim_text": "ロゼッタの義手は旧世界の遺物であり、現在の設備では部品の互換性がない。",
+    "claim_type": "world_constraint",
+    "subject": "ロゼッタの義手",
+    "predicate": "旧世界の遺物であり、現在の設備では部品の互換性がない",
+    "object": null,
+    "candidateability": "accepted",
+    "candidate_reason": "stable_world_rule",
+    "difficulty": "easy",
+    "evidence_expectation": "high",
+    "priority": "high",
+    "itemability": "deferred",
+    "item_reason": "unclear_subtype",
+    "subtype": "condition",
+    "verification_focus": "verify_world_rule",
+    "processable": false,
+    "source_text": "ロゼッタの義手は旧世界の遺物であり、現在の設備では部品の互換性がない。",
+    "raw_path": "world_constraints[8]",
+    "chapter": "第１章　廃都市脱出編",
+    "title": "第１章ー⑥　代償と決意",
+    "chunk_id": "chunk_00008",
+    "metadata": {
+      "rule_text": "ロゼッタの義手は旧世界の遺物であり、現在の設備では部品の互換性がない。",
+      "evidence_texts": [
+        "お前の義手は、特にその右手は言ってしまえば旧世界の遺物だ。今の俺の設備でも部品の互換性がない。"
+      ],
+      "preliminary_flag": "structured_source"
+    }
+  }
+]

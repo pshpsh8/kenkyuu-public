@@ -1,0 +1,65 @@
+{
+  "accepted_total": 225,
+  "deferred_total": 1,
+  "rejected_total": 0,
+  "accepted_by_item_type": {
+    "character": 38,
+    "organization": 13,
+    "term": 67,
+    "relation": 24,
+    "event": 60,
+    "unresolved": 2,
+    "world_constraint": 21
+  },
+  "accepted_by_subtype": {
+    "state_change": 6,
+    "action": 50,
+    "body_state": 8,
+    "identity": 5,
+    "state": 4,
+    "role": 3,
+    "authority": 3,
+    "attribute": 25,
+    "function": 26,
+    "definition": 15,
+    "constraint": 1,
+    "ally": 15,
+    "adversary": 7,
+    "occurrence": 20,
+    "change": 6,
+    "conflict": 8,
+    "identity_gap": 1,
+    "world_gap": 1,
+    "rule": 9,
+    "mechanism": 5,
+    "condition": 7
+  },
+  "accepted_by_verification_focus": {
+    "verify_state_change": 6,
+    "verify_action": 24,
+    "verify_state": 12,
+    "verify_identity": 5,
+    "verify_role": 4,
+    "verify_term_definition": 28,
+    "verify_term_function": 29,
+    "verify_term_constraint": 10,
+    "verify_relation": 24,
+    "verify_event_occurrence": 60,
+    "verify_unresolved_status": 2,
+    "verify_world_rule": 9,
+    "verify_world_mechanism": 5,
+    "verify_world_condition": 7
+  },
+  "accepted_by_item_reason": {
+    "well_structured_verification_unit": 195,
+    "usable_for_phase1_pipeline": 30
+  },
+  "deferred_by_item_type": {
+    "world_constraint": 1
+  },
+  "deferred_by_item_reason": {
+    "unclear_subtype": 1
+  },
+  "rejected_by_item_type": {},
+  "rejected_by_item_reason": {}
+}

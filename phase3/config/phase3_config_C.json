@@ -1,0 +1,66 @@
+{
+  "phase": "phase3",
+  "condition": "C",
+  "run_id": "run_001",
+
+  "project_root": "D:/VS code/code/kenkyuu pshpsh8",
+
+"input_files": {
+  "outline": "phase2/outputs/outlines/phase2_exp_c_story_bible_strong_weak_outline",
+  "story_bible": "phase0/story_bible_phase0_A_ver",
+  "verified_memory": "phase1/phase1_kg_rag/phase2_inputs_kg_rag/phase1_kg_rag_outline_memory_required.json",
+  "unresolved_context": "phase2/unresolved_process/unresolved/phase3_input/unresolved_candidates_for_generation.json"
+  },
+
+  "output_files": {
+    "chapter_packages_all": "phase3/inputs/phase3_C_chapter_packages.json",
+    "build_summary": "phase3/inputs/phase3_C_build_summary.json"
+  },
+
+  "output_dirs": {
+    "chapter_packages": "phase3/inputs/chapter_packages",
+    "prompts": "phase3/prompts/chapter_prompts",
+    "raw_responses": "phase3/outputs/C/run_001/raw_responses",
+    "generated_chapters": "phase3/outputs/C/run_001/generated_chapters",
+    "merged_output": "phase3/outputs/C/run_001",
+    "eval_output": "phase3/eval/C/run_001",
+    "logs": "phase3/logs"
+  },
+
+  "package_settings": {
+    "max_strong_memory_per_chapter": "unlimited",
+    "max_weak_memory_per_chapter": "unlimited",
+    "max_unresolved_per_chapter": "unlimited",
+    "max_story_bible_items_per_section": "unlimited"
+  },
+
+  "generation_settings": {
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "max_output_tokens": 2500,
+    "target_text_length_ja": "1200-1800 Japanese characters per chapter",
+    "output_language": "Japanese",
+    "output_format": "json"
+  },
+
+  "phase3_policy": {
+    "main_source": "phase2_C_outline",
+    "generate_by_chapter": true,
+
+    "use_story_bible": true,
+    "use_strong_memory": true,
+    "use_weak_memory": true,
+    "use_unresolved_context": true,
+
+    "do_not_rewrite_outline": true,
+    "do_not_change_event_order": true,
+    "do_not_resolve_unrelated_unresolved": true,
+    "do_not_force_all_unresolved_into_one_chapter": true,
+    "do_not_treat_unresolved_as_solved": true,
+    "do_not_use_limited_context_as_main_plot": true,
+
+    "strong_memory_rule": "must_follow",
+    "weak_memory_rule": "reference_only",
+    "unresolved_rule": "optional_foreshadowing_or_background"
+  }
+}

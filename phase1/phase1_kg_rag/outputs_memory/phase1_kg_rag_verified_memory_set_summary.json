@@ -1,0 +1,71 @@
+{
+  "phase": "phase1-kg-rag-verified-memory-set-summary",
+  "source_stage": "phase1-kg-rag-verified-items",
+  "total_memory_records": 225,
+  "strong_memory_supported": 147,
+  "weak_memory_partially_supported": 58,
+  "excluded_memory_unsupported": 20,
+  "phase2_usable_memory": 205,
+  "review_required_memory": 184,
+  "memory_policy_counter": {
+    "hard_constraint": 147,
+    "soft_reference": 58,
+    "excluded": 20
+  },
+  "retrieval_origin_counter": {
+    "vector_plus_kg": 159,
+    "kg+vector": 159,
+    "vector": 87,
+    "kg": 12
+  },
+  "item_type_breakdown": {
+    "character": {
+      "total": 38,
+      "strong": 36,
+      "weak": 2,
+      "excluded": 0
+    },
+    "organization": {
+      "total": 13,
+      "strong": 12,
+      "weak": 1,
+      "excluded": 0
+    },
+    "term": {
+      "total": 67,
+      "strong": 62,
+      "weak": 4,
+      "excluded": 1
+    },
+    "relation": {
+      "total": 24,
+      "strong": 12,
+      "weak": 10,
+      "excluded": 2
+    },
+    "event": {
+      "total": 60,
+      "strong": 10,
+      "weak": 37,
+      "excluded": 13
+    },
+    "unresolved": {
+      "total": 2,
+      "strong": 0,
+      "weak": 0,
+      "excluded": 2
+    },
+    "world_constraint": {
+      "total": 21,
+      "strong": 15,
+      "weak": 4,
+      "excluded": 2
+    },
+    "other": {
+      "total": 0,
+      "strong": 0,
+      "weak": 0,
+      "excluded": 0
+    }
+  }
+}

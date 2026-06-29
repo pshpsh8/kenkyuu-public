@@ -1,0 +1,3506 @@
+{
+  "phase": "phase1-verified-items-summary",
+  "total_items": 225,
+  "supported": 143,
+  "partially_supported": 56,
+  "unsupported": 26,
+  "item_type_breakdown": {
+    "character": {
+      "total": 38,
+      "supported": 34,
+      "partially_supported": 2,
+      "unsupported": 2
+    },
+    "organization": {
+      "total": 13,
+      "supported": 10,
+      "partially_supported": 2,
+      "unsupported": 1
+    },
+    "term": {
+      "total": 67,
+      "supported": 64,
+      "partially_supported": 2,
+      "unsupported": 1
+    },
+    "relation": {
+      "total": 24,
+      "supported": 9,
+      "partially_supported": 13,
+      "unsupported": 2
+    },
+    "event": {
+      "total": 60,
+      "supported": 9,
+      "partially_supported": 34,
+      "unsupported": 17
+    },
+    "unresolved": {
+      "total": 2,
+      "supported": 0,
+      "partially_supported": 0,
+      "unsupported": 2
+    },
+    "world_constraint": {
+      "total": 21,
+      "supported": 17,
+      "partially_supported": 3,
+      "unsupported": 1
+    },
+    "other": {
+      "total": 0,
+      "supported": 0,
+      "partially_supported": 0,
+      "unsupported": 0
+    }
+  },
+  "subtype_breakdown": {
+    "state_change": {
+      "total": 6,
+      "supported": 5,
+      "partially_supported": 1,
+      "unsupported": 0
+    },
+    "action": {
+      "total": 50,
+      "supported": 23,
+      "partially_supported": 17,
+      "unsupported": 10
+    },
+    "body_state": {
+      "total": 8,
+      "supported": 8,
+      "partially_supported": 0,
+      "unsupported": 0
+    },
+    "identity": {
+      "total": 5,
+      "supported": 4,
+      "partially_supported": 0,
+      "unsupported": 1
+    },
+    "state": {
+      "total": 4,
+      "supported": 4,
+      "partially_supported": 0,
+      "unsupported": 0
+    },
+    "role": {
+      "total": 3,
+      "supported": 2,
+      "partially_supported": 0,
+      "unsupported": 1
+    },
+    "authority": {
+      "total": 3,
+      "supported": 2,
+      "partially_supported": 1,
+      "unsupported": 0
+    },
+    "attribute": {
+      "total": 25,
+      "supported": 25,
+      "partially_supported": 0,
+      "unsupported": 0
+    },
+    "function": {
+      "total": 26,
+      "supported": 23,
+      "partially_supported": 2,
+      "unsupported": 1
+    },
+    "definition": {
+      "total": 15,
+      "supported": 15,
+      "partially_supported": 0,
+      "unsupported": 0
+    },
+    "constraint": {
+      "total": 1,
+      "supported": 1,
+      "partially_supported": 0,
+      "unsupported": 0
+    },
+    "ally": {
+      "total": 15,
+      "supported": 5,
+      "partially_supported": 8,
+      "unsupported": 2
+    },
+    "adversary": {
+      "total": 7,
+      "supported": 3,
+      "partially_supported": 4,
+      "unsupported": 0
+    },
+    "occurrence": {
+      "total": 20,
+      "supported": 3,
+      "partially_supported": 12,
+      "unsupported": 5
+    },
+    "change": {
+      "total": 6,
+      "supported": 2,
+      "partially_supported": 3,
+      "unsupported": 1
+    },
+    "conflict": {
+      "total": 8,
+      "supported": 1,
+      "partially_supported": 5,
+      "unsupported": 2
+    },
+    "identity_gap": {
+      "total": 1,
+      "supported": 0,
+      "partially_supported": 0,
+      "unsupported": 1
+    },
+    "world_gap": {
+      "total": 1,
+      "supported": 0,
+      "partially_supported": 0,
+      "unsupported": 1
+    },
+    "rule": {
+      "total": 9,
+      "supported": 8,
+      "partially_supported": 1,
+      "unsupported": 0
+    },
+    "mechanism": {
+      "total": 5,
+      "supported": 3,
+      "partially_supported": 2,
+      "unsupported": 0
+    },
+    "condition": {
+      "total": 7,
+      "supported": 6,
+      "partially_supported": 0,
+      "unsupported": 1
+    }
+  },
+  "items": [
+    {
+      "item_id": "item_0001",
+      "item_type": "character",
+      "subtype": "state_change",
+      "verification_focus": "verify_state_change",
+      "claim_text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "少女――ロゼッタ は、ゆっくりと呼吸を始めた。"
+      ]
+    },
+    {
+      "item_id": "item_0002",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタは息を荒げながら身を伏せた。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタは息を荒げながら、ただ一言。",
+        "ロゼッタは肩で息をしながらも、笑った。",
+        "ロゼッタは目を伏せた。"
+      ]
+    },
+    {
+      "item_id": "item_0003",
+      "item_type": "character",
+      "subtype": "body_state",
+      "verification_focus": "verify_state",
+      "claim_text": "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。"
+      ]
+    },
+    {
+      "item_id": "item_0004",
+      "item_type": "character",
+      "subtype": "body_state",
+      "verification_focus": "verify_state",
+      "claim_text": "ロゼッタ、お前の右腕はもう武器にはならん",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「ロゼッタ、お前の右腕はもう武器にはならん。"
+      ]
+    },
+    {
+      "item_id": "item_0005",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。"
+      ]
+    },
+    {
+      "item_id": "item_0006",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+      ]
+    },
+    {
+      "item_id": "item_0007",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタは、即席の盾を構えた。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "ロゼッタは、即席の盾を構えた。"
+      ]
+    },
+    {
+      "item_id": "item_0008",
+      "item_type": "character",
+      "subtype": "body_state",
+      "verification_focus": "verify_state",
+      "claim_text": "ロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "それはロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。"
+      ]
+    },
+    {
+      "item_id": "item_0009",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタはふらつきながら膝をついた。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタはふらつきながら膝をついた。"
+      ]
+    },
+    {
+      "item_id": "item_0010",
+      "item_type": "character",
+      "subtype": "state_change",
+      "verification_focus": "verify_state_change",
+      "claim_text": "目覚めたロゼッタにホーゲルが言った",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの右腕が震える。",
+        "動けるか、ロゼッタ！」"
+      ]
+    },
+    {
+      "item_id": "item_0011",
+      "item_type": "character",
+      "subtype": "identity",
+      "verification_focus": "verify_identity",
+      "claim_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。"
+      ]
+    },
+    {
+      "item_id": "item_0012",
+      "item_type": "character",
+      "subtype": "body_state",
+      "verification_focus": "verify_state",
+      "claim_text": "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。",
+        "ロゼッタの視界は揺れていた。",
+        "ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。"
+      ]
+    },
+    {
+      "item_id": "item_0013",
+      "item_type": "character",
+      "subtype": "state_change",
+      "verification_focus": "verify_state_change",
+      "claim_text": "ロゼッタの視界は完全にひっくり返った。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの視界は完全にひっくり返った。"
+      ]
+    },
+    {
+      "item_id": "item_0014",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+        "ロゼッタは肩で息をしながらも、笑った。"
+      ]
+    },
+    {
+      "item_id": "item_0015",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。"
+      ]
+    },
+    {
+      "item_id": "item_0016",
+      "item_type": "character",
+      "subtype": "state_change",
+      "verification_focus": "verify_state_change",
+      "claim_text": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+        "ロゼッタの身体は硬直したまま、声すら出せない。"
+      ]
+    },
+    {
+      "item_id": "item_0017",
+      "item_type": "character",
+      "subtype": "body_state",
+      "verification_focus": "verify_state",
+      "claim_text": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+        "ロゼッタの身体は地面に片膝をついたまま、動かない。"
+      ]
+    },
+    {
+      "item_id": "item_0018",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "彼はロゼッタの前に身を投げ出した。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。"
+      ]
+    },
+    {
+      "item_id": "item_0019",
+      "item_type": "character",
+      "subtype": "identity",
+      "verification_focus": "verify_identity",
+      "claim_text": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」"
+      ]
+    },
+    {
+      "item_id": "item_0020",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "機械棺桶の再起動を成功させた張本人、修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。",
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+      ]
+    },
+    {
+      "item_id": "item_0021",
+      "item_type": "character",
+      "subtype": "body_state",
+      "verification_focus": "verify_state",
+      "claim_text": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。"
+      ]
+    },
+    {
+      "item_id": "item_0022",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。",
+        "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。"
+      ]
+    },
+    {
+      "item_id": "item_0023",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。"
+      ]
+    },
+    {
+      "item_id": "item_0024",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+      ]
+    },
+    {
+      "item_id": "item_0025",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ホーゲルは駆け寄り、肩を支えた。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルは駆け寄り、肩を支えた。"
+      ]
+    },
+    {
+      "item_id": "item_0026",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。"
+      ]
+    },
+    {
+      "item_id": "item_0027",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。"
+      ]
+    },
+    {
+      "item_id": "item_0028",
+      "item_type": "character",
+      "subtype": "identity",
+      "verification_focus": "verify_identity",
+      "claim_text": "声の主は、ホーゲル。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "声の主は、ホーゲル。",
+        "ホーゲルの声がかすれる。",
+        "ホーゲルが遠くで呟く。"
+      ]
+    },
+    {
+      "item_id": "item_0029",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ホーゲルは、迷わなかった。",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "どれも“自分の選択だ”とホーゲルは言ってくれたが、その確信は揺れていた。"
+      ]
+    },
+    {
+      "item_id": "item_0030",
+      "item_type": "character",
+      "subtype": "identity",
+      "verification_focus": "verify_identity",
+      "claim_text": "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "そして皇帝は、その頂点に立つ“観測者”だった。",
+        "皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。"
+      ]
+    },
+    {
+      "item_id": "item_0031",
+      "item_type": "character",
+      "subtype": "identity",
+      "verification_focus": "verify_identity",
+      "claim_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影皇帝",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。"
+      ]
+    },
+    {
+      "item_id": "item_0032",
+      "item_type": "character",
+      "subtype": "body_state",
+      "verification_focus": "verify_state",
+      "claim_text": "赤い爪痕が皇帝に刻まれてた。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "赤い爪痕が皇帝に刻まれてた。",
+        "皇帝にとっては“初めての痛み”だった。"
+      ]
+    },
+    {
+      "item_id": "item_0033",
+      "item_type": "character",
+      "subtype": "body_state",
+      "verification_focus": "verify_state",
+      "claim_text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+        "彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。"
+      ]
+    },
+    {
+      "item_id": "item_0034",
+      "item_type": "character",
+      "subtype": "state_change",
+      "verification_focus": "verify_state_change",
+      "claim_text": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。",
+        "スパルタカスの咆哮が全てを上塗りしていく。"
+      ]
+    },
+    {
+      "item_id": "item_0035",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+        "ロゼッタは肩で息をしながらも、笑った。"
+      ]
+    },
+    {
+      "item_id": "item_0036",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "ロゼッタの体内で“スパルタカス”が怒号のように響く。",
+      "final_judgement": "supported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "スパルタカスの怒号が、制御波を吹き飛ばすように胸の内側から爆ぜた。",
+        "スパルタカス・プログラムが抵抗し、ロゼッタの中で暴れようとする。"
+      ]
+    },
+    {
+      "item_id": "item_0037",
+      "item_type": "character",
+      "subtype": "state_change",
+      "verification_focus": "verify_state_change",
+      "claim_text": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。"
+      ]
+    },
+    {
+      "item_id": "item_0038",
+      "item_type": "character",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "その時、皇帝の背後から、静かに近づく白衣の影があった。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "その時、皇帝の背後から、静かに近づく白衣の影があった。"
+      ]
+    },
+    {
+      "item_id": "item_0039",
+      "item_type": "organization",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」",
+        "対象処分は “帝国中枢が自壊する引き金となる” と判断された。"
+      ]
+    },
+    {
+      "item_id": "item_0040",
+      "item_type": "organization",
+      "subtype": "state",
+      "verification_focus": "verify_state",
+      "claim_text": "帝国の大陸覇権が生まれる",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "その隙を突いた帝国の“大陸覇権”が生まれる。",
+        "そして帝国の軍が介入し、“支援”と称して各地を制圧した。",
+        "大陸は帝国の旗色へと染まっていった。"
+      ]
+    },
+    {
+      "item_id": "item_0041",
+      "item_type": "organization",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "帝国はそれを隠して……兵をそのまま使ったのね",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "でも、それが帝国の思惑に使われた」",
+        "「帝国が作った剣闘士も、帝国の兵も……"
+      ]
+    },
+    {
+      "item_id": "item_0042",
+      "item_type": "organization",
+      "subtype": "state",
+      "verification_focus": "verify_state",
+      "claim_text": "普通の帝国兵が着る親衛装甲とは明らかに異なる",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "普通の帝国兵が着る親衛装甲とは明らかに異なる、異様な密度を持つ板金。"
+      ]
+    },
+    {
+      "item_id": "item_0043",
+      "item_type": "organization",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "黒龍部隊の追撃は、想像以上に早かった。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+        "黒龍部隊の追撃部隊が到達したのだ。"
+      ]
+    },
+    {
+      "item_id": "item_0044",
+      "item_type": "organization",
+      "subtype": "state",
+      "verification_focus": "verify_state",
+      "claim_text": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。",
+        "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+      ]
+    },
+    {
+      "item_id": "item_0045",
+      "item_type": "organization",
+      "subtype": "state",
+      "verification_focus": "verify_state",
+      "claim_text": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。",
+        "それを高速で投げれば、センサー部に刺さる」",
+        "「止まる。強化兵の弱点は“視覚センサーの露出”だからな」"
+      ]
+    },
+    {
+      "item_id": "item_0046",
+      "item_type": "organization",
+      "subtype": "role",
+      "verification_focus": "verify_role",
+      "claim_text": "黒龍部隊の精鋭兵。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒龍部隊の精鋭兵。"
+      ]
+    },
+    {
+      "item_id": "item_0047",
+      "item_type": "organization",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "黒龍部隊の巡回が、この区域にも迫っている。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+        "黒龍部隊の追撃部隊が到達したのだ。",
+        "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。"
+      ]
+    },
+    {
+      "item_id": "item_0048",
+      "item_type": "organization",
+      "subtype": "action",
+      "verification_focus": "verify_action",
+      "claim_text": "皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。"
+      ]
+    },
+    {
+      "item_id": "item_0049",
+      "item_type": "organization",
+      "subtype": "authority",
+      "verification_focus": "verify_role",
+      "claim_text": "閲覧権限：十二枢機軍評議会のみ",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "閲覧権限：十二枢機軍評議会のみ"
+      ]
+    },
+    {
+      "item_id": "item_0050",
+      "item_type": "organization",
+      "subtype": "role",
+      "verification_focus": "verify_role",
+      "claim_text": "それが、旧帝国最強の親衛隊〈黒衛兵〉",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "それが、旧帝国最強の親衛隊——〈黒衛兵〉。"
+      ]
+    },
+    {
+      "item_id": "item_0051",
+      "item_type": "organization",
+      "subtype": "role",
+      "verification_focus": "verify_role",
+      "claim_text": "帝国正規の拘束部隊だ。",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+        "“対象剣闘士の一部、処分漏れ。"
+      ]
+    },
+    {
+      "item_id": "item_0052",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "かつて大陸全体が熱狂した　”剣闘士”",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "かつて大陸全体が熱狂した　”剣闘士”　ある事件においてそれは人々の記憶から消えていった",
+        "そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた"
+      ]
+    },
+    {
+      "item_id": "item_0053",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "「……お前は本当に剣闘士のままだな」",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「……お前は本当に剣闘士のままだな」",
+        "「理由は簡単だよ……“あいつが一番強い剣闘士だからだ”。」"
+      ]
+    },
+    {
+      "item_id": "item_0054",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "剣闘士としての戦闘適応強化……",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "『剣闘士としての戦闘適応強化……"
+      ]
+    },
+    {
+      "item_id": "item_0055",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で",
+        "“戦って勝ったから”皇帝になったんだ。」"
+      ]
+    },
+    {
+      "item_id": "item_0056",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "立てって言われたら立つんだよ、剣闘士ってのはなァ！",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "立てって言われたら立つんだよ、剣闘士ってのはなァ！』"
+      ]
+    },
+    {
+      "item_id": "item_0057",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "元剣闘士としては惜しいが、実験体としての価値は依然として高い。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「元剣闘士としては惜しいが、実験体としての価値は依然として高い。",
+        "剣闘士としての自分にとって“片腕が使えない”という事実は致命的だった。",
+        "握力も反応速度も、元・剣闘士としては笑うしかないほど低い。"
+      ]
+    },
+    {
+      "item_id": "item_0058",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "自律兵器は暴走し、スカベンジャーは殺し合い、",
+        "「マズい。復活反応を察知して、旧時代の自律兵器が起きたらしい。"
+      ]
+    },
+    {
+      "item_id": "item_0059",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "自律兵器は暴走し、スカベンジャーは殺し合い、"
+      ]
+    },
+    {
+      "item_id": "item_0060",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "地下には機械獣がうろついている。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "地下には機械獣がうろついている。"
+      ]
+    },
+    {
+      "item_id": "item_0061",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "処分者だ。帝国が旧世代機械兵を再起動し危険因子を処分するために放っている",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」"
+      ]
+    },
+    {
+      "item_id": "item_0062",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+        "しかし三体の黒竜回収者は、寸分違わぬ連携で追撃してくる。"
+      ]
+    },
+    {
+      "item_id": "item_0063",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "あれは……《黒竜回収者・壱式》……！",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「あれは……《黒竜回収者・壱式》……！"
+      ]
+    },
+    {
+      "item_id": "item_0064",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。"
+      ]
+    },
+    {
+      "item_id": "item_0065",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——"
+      ]
+    },
+    {
+      "item_id": "item_0066",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_function",
+      "claim_text": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、",
+        "彼女はまだ自分の身体の変化に慣れていなかった。四肢に走る微細な振動、視界の端で勝手に調整される焦点、胸奥で金属が鳴らす規則的な脈動。"
+      ]
+    },
+    {
+      "item_id": "item_0067",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "感情値閾値突破限定モードへ移行",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "《感情値：閾値突破——限定モードへ移行》"
+      ]
+    },
+    {
+      "item_id": "item_0068",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。"
+      ]
+    },
+    {
+      "item_id": "item_0069",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+      ]
+    },
+    {
+      "item_id": "item_0070",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+      ]
+    },
+    {
+      "item_id": "item_0071",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "やがて、ビルの地下駐車場跡へのスロープが見えた。入口は半ば崩落していたが、奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。",
+        "「そうだ。旧地下鉄網のメンテナンス用入口が近くにある。あそこなら、奴らの探知網をかいくぐれる可能性がある」"
+      ]
+    },
+    {
+      "item_id": "item_0072",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "おそらく……機械化兵、あるいはそれに類する強化兵だ。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「さっき戦った奴ら、動きが機械仕掛けに近すぎるが、あれは普通の兵士じゃない。おそらく……機械化兵、あるいはそれに類する強化兵だ。君の復活と同じ技術の延長線上にある可能性が高い」",
+        "機械化兵士たちは、もはや“人を捕らえる”動作に感情を伴っていない。"
+      ]
+    },
+    {
+      "item_id": "item_0073",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "「もうすぐ俺のアジトがある。そこで一度休憩だ」",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「もうすぐ俺のアジトがある。そこで一度休憩だ」",
+        "「ああ、廃都市を探索するため、少しずつ物資などを運び込んだ。あそこなら機材や作業台、簡単なメンテナンスもできる」"
+      ]
+    },
+    {
+      "item_id": "item_0074",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "戦闘モードの警戒アルゴリズムが過敏に作動していた。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタは無意識に周囲の音へ反応し、戦闘モードの警戒アルゴリズムが過敏に作動していた。"
+      ]
+    },
+    {
+      "item_id": "item_0075",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "中央には古い医療ユニットを改造した修復ベッド。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "壁際には作業台、中央には古い医療ユニットを改造した修復ベッド。"
+      ]
+    },
+    {
+      "item_id": "item_0076",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "再生薬で筋繊維も部分的に再生中だ。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「心配するな。骨は折れてないし、再生薬で筋繊維も部分的に再生中だ。応急処置は済ませてある。だが、少し休ませてやらんとな」"
+      ]
+    },
+    {
+      "item_id": "item_0077",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "黒龍兵が壊れた脚を使って最後の突進を行う。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒龍兵の半分切れかけた脚部を左足で踏みつける。",
+        "それでも、黒龍兵の推力の軌道を逸らすことに成功する。",
+        "初めて、黒龍兵の動きが止まった。"
+      ]
+    },
+    {
+      "item_id": "item_0078",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "スパルタカスプログラムの発動により辛くも黒龍兵を退けたが",
+        "初めて、黒龍兵の動きが止まった。"
+      ]
+    },
+    {
+      "item_id": "item_0079",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。"
+      ]
+    },
+    {
+      "item_id": "item_0080",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。"
+      ]
+    },
+    {
+      "item_id": "item_0081",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。"
+      ]
+    },
+    {
+      "item_id": "item_0082",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "黒龍部隊の精鋭兵。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒龍部隊の精鋭兵。"
+      ]
+    },
+    {
+      "item_id": "item_0083",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+        "ロゼッタが飛び出す。スクラップ・ブレードを構える。"
+      ]
+    },
+    {
+      "item_id": "item_0084",
+      "item_type": "term",
+      "subtype": "constraint",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "弱い義手は、握った刃の重さだけでも手首が痛む。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "弱い義手は、握った刃の重さだけでも手首が痛む。",
+        "弱い義手は、彼女の動きのほとんどを制限する。",
+        "右義手は、弱い。出力は本来より程遠い。"
+      ]
+    },
+    {
+      "item_id": "item_0085",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "弱い義手は完全に沈黙したまま。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "弱い義手は完全に沈黙したまま。",
+        "弱い義手は、彼女の動きのほとんどを制限する。"
+      ]
+    },
+    {
+      "item_id": "item_0086",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+      ]
+    },
+    {
+      "item_id": "item_0087",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_function",
+      "claim_text": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、"
+      ]
+    },
+    {
+      "item_id": "item_0088",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "黒龍はもう本格的に包囲網を敷いてきてる。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「武器だ。次は逃げ切れねぇ。黒龍はもう本格的に包囲網を敷いてきてる。ここで最低限の戦力にしておかないと……死ぬ」",
+        "「黒龍の索敵網が広がってる。基地の北側に軍用ドローンが集まり始めてる」",
+        "黒龍部隊の巡回が、この区域にも迫っている。"
+      ]
+    },
+    {
+      "item_id": "item_0089",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "“対機械化特化”の異能兵士黒龍特化異能兵。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "“対機械化特化”の異能兵士黒龍特化異能兵。",
+        "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+      ]
+    },
+    {
+      "item_id": "item_0090",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "スパルタカス計画あれは、帝国が大陸を奪うための道具だった",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「スパルタカス計画——。あれは、帝国が大陸を奪うための道具だった」",
+        "スパルタカス計画の目的："
+      ]
+    },
+    {
+      "item_id": "item_0091",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "スパルタカスプログラムの発動により辛くも黒龍兵を退けたが",
+        "スパルタカスプログラムが起動しようとするが、"
+      ]
+    },
+    {
+      "item_id": "item_0092",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "スパルタカス・プログラム：反乱因子稼働開始",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "——スパルタカスプログラム：反乱因子稼働開始。"
+      ]
+    },
+    {
+      "item_id": "item_0093",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。"
+      ]
+    },
+    {
+      "item_id": "item_0094",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "「混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる……"
+      ]
+    },
+    {
+      "item_id": "item_0095",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。"
+      ]
+    },
+    {
+      "item_id": "item_0096",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "深層因子抑制機構（DFI）を連続稼働。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "“深層因子抑制機構（DFI）”を連続稼働。"
+      ]
+    },
+    {
+      "item_id": "item_0097",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "胸に刻まれた赤き皇印",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "胸に刻まれた“赤き皇印”。"
+      ]
+    },
+    {
+      "item_id": "item_0098",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。"
+      ]
+    },
+    {
+      "item_id": "item_0099",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "やがてあいつは“源核”に覚醒した。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「やがてあいつは“源核”に覚醒した。",
+        "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」",
+        "私は《源核》……"
+      ]
+    },
+    {
+      "item_id": "item_0100",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。"
+      ]
+    },
+    {
+      "item_id": "item_0101",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "彼らの胸の“種”が皇帝の源核に共鳴し、",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。",
+        "すべての剣闘士の種を制御できる唯一の個体だ。」"
+      ]
+    },
+    {
+      "item_id": "item_0102",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "そして闇の中から、〈黒衛兵〉たちが歩み出た。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "そして闇の中から、〈黒衛兵〉たちが歩み出た。",
+        "黒衛兵たちが膝をつく。"
+      ]
+    },
+    {
+      "item_id": "item_0103",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "くそっ……オリジンの制御波だ",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「くそっ……オリジンの制御波だ！",
+        "皇帝のオリジンがそれを押さえつけている。"
+      ]
+    },
+    {
+      "item_id": "item_0104",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "“オリジン”が本気で取りに来てる！！",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝のオリジンがそれを押さえつけている。",
+        "スパルタカスプログラムが起動しようとするが、"
+      ]
+    },
+    {
+      "item_id": "item_0105",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "てめぇの身体ん中に仕込まれた“反逆者”だよ。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "てめぇの身体ん中に仕込まれた“反逆者”だよ。"
+      ]
+    },
+    {
+      "item_id": "item_0106",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "“あれ”は……封印級の戦闘モードだ……！",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "“あれ”は……封印級の戦闘モードだ……！」",
+        "「……まずい……ロゼッタ……あれは……"
+      ]
+    },
+    {
+      "item_id": "item_0107",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "帝国皇帝──コード：《皇帝威臨》",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "「帝国皇帝──コード：《皇帝威臨》」"
+      ]
+    },
+    {
+      "item_id": "item_0108",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "千切れた筋肉がナノマシンに引き寄せられ、",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "千切れた筋肉がナノマシンに引き寄せられ、"
+      ]
+    },
+    {
+      "item_id": "item_0109",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「……まずい……ロゼッタ……あれは……",
+        "統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……」"
+      ]
+    },
+    {
+      "item_id": "item_0110",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_constraint",
+      "claim_text": "やはり……覚醒体は違う",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「やはり……“覚醒体”は違う。"
+      ]
+    },
+    {
+      "item_id": "item_0111",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "あれは“覚醒体”を引き出すための過程にすぎん",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "あれは“覚醒体”を引き出すための過程にすぎん」"
+      ]
+    },
+    {
+      "item_id": "item_0112",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "今は私の制御領域に入った",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「だがその肉体……今は私の“制御領域”に入った。」"
+      ]
+    },
+    {
+      "item_id": "item_0113",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_function",
+      "claim_text": "ロゼッタの意識世界が、突然、泥のように沈み込む。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの意識世界が、突然、泥のように沈み込む。"
+      ]
+    },
+    {
+      "item_id": "item_0114",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "皇帝の手が、スパルタカスの“意識核”へと触れた。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の手が、スパルタカスの“意識核”へと触れた。",
+        "皇帝の影の指先が、スパルタカスの“意識核”へ触れる。"
+      ]
+    },
+    {
+      "item_id": "item_0115",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。"
+      ]
+    },
+    {
+      "item_id": "item_0116",
+      "item_type": "term",
+      "subtype": "attribute",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "胸に輝く帝国紋章は、血のような赤。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "胸に輝く帝国紋章は、血のような赤。"
+      ]
+    },
+    {
+      "item_id": "item_0117",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "claim_text": "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。"
+      ]
+    },
+    {
+      "item_id": "item_0118",
+      "item_type": "term",
+      "subtype": "definition",
+      "verification_focus": "verify_term_definition",
+      "claim_text": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「スパルタカスの意識は五つに分かれ、世界へ散った。",
+        "五つに分かれたスパルタカスを、必ず見つけ出すだろう」",
+        "スパルタカスの核も、散り散りになって失われた。"
+      ]
+    },
+    {
+      "item_id": "item_0119",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "ホーゲルは彼女の手を引き、階段を駆け上がる。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "ホーゲルはロゼッタの手を握った。"
+      ]
+    },
+    {
+      "item_id": "item_0120",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」",
+        "「ロゼッタ！　お前は“そっち側”じゃない！　“心を持つもの”だ……迷うな！」"
+      ]
+    },
+    {
+      "item_id": "item_0121",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "「俺は、お前を戦闘兵器に戻したい訳じゃない。ただ、生き延びてほしい。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「ロゼッタ！　お前は“そっち側”じゃない！　“心を持つもの”だ……迷うな！」",
+        "「ロゼッタ！　近接は絶対に不利だ！　あいつは——」",
+        "どれも“自分の選択だ”とホーゲルは言ってくれたが、その確信は揺れていた。"
+      ]
+    },
+    {
+      "item_id": "item_0122",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "「──触るなァ！！　そいつは俺の　“患者”　だ！！」",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「ロゼッタ！　近接は絶対に不利だ！　あいつは——」",
+        "「ロゼッタ！　お前は“そっち側”じゃない！　“心を持つもの”だ……迷うな！」",
+        "「ロゼッタ！　限界だ、戻れ！」"
+      ]
+    },
+    {
+      "item_id": "item_0123",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "彼はロゼッタの前に身を投げ出した。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "ホーゲルはロゼッタの手を握った。",
+        "「ホーゲル逃げて！身体があなたを敵に！」"
+      ]
+    },
+    {
+      "item_id": "item_0124",
+      "item_type": "relation",
+      "subtype": "adversary",
+      "verification_focus": "verify_relation",
+      "claim_text": "お前の中に眠る\"何か\"を帝国は今も狙っている。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "「お前の中に眠る\"何か\"を帝国は今も狙っている。",
+        "俺が蘇らせた理由も……帝国に渡さない為だ」"
+      ]
+    },
+    {
+      "item_id": "item_0125",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。",
+        "敵が体勢を持ち直し、腕部のスタン槍をロゼッタへ向ける。"
+      ]
+    },
+    {
+      "item_id": "item_0126",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+      ]
+    },
+    {
+      "item_id": "item_0127",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "「前、頼んだ！」\n\n「任せて！」\n\nロゼッタが飛び出す。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "「ホーゲル逃げて！身体があなたを敵に！」",
+        "「ロゼッタ！　限界だ、戻れ！」"
+      ]
+    },
+    {
+      "item_id": "item_0128",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "「……行こう、ホーゲル。包囲が来る前に抜ける」",
+      "final_judgement": "unsupported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタは問いかけるようにホーゲルを見た。",
+        "「ホーゲル……私、逃げるだけじゃ嫌なの」",
+        "ホーゲルが叫ぶ"
+      ]
+    },
+    {
+      "item_id": "item_0129",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "「ロゼッタ、無理はするな！」",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "「ロゼッタ！　近接は絶対に不利だ！　あいつは——」"
+      ]
+    },
+    {
+      "item_id": "item_0130",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "「ホーゲル逃げて！身体があなたを敵に！」",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「ホーゲル逃げて！身体があなたを敵に！」",
+        "刀の切っ先が、ホーゲルの方向へわずかに傾く。"
+      ]
+    },
+    {
+      "item_id": "item_0131",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "ホーゲルは駆け寄り、肩を支えた。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの肩に手を置いた。",
+        "ロゼッタは息を吐き、ホーゲルのもとへ駆け寄った。"
+      ]
+    },
+    {
+      "item_id": "item_0132",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "そのためなら……俺は手を貸す",
+      "final_judgement": "unsupported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「ホーゲル……私、逃げるだけじゃ嫌なの」",
+        "ロゼッタは問いかけるようにホーゲルを見た。"
+      ]
+    },
+    {
+      "item_id": "item_0133",
+      "item_type": "relation",
+      "subtype": "adversary",
+      "verification_focus": "verify_relation",
+      "claim_text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+        "ロゼッタは転がりながら距離を取る。"
+      ]
+    },
+    {
+      "item_id": "item_0134",
+      "item_type": "relation",
+      "subtype": "adversary",
+      "verification_focus": "verify_relation",
+      "claim_text": "黒龍部隊の巡回が、この区域にも迫っている。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。",
+        "ロゼッタは瓦礫を跳び越え、ホーゲルの背後に滑り込む。直後、上空を黒龍部隊の装甲艇が通過し、スポットライトが地表を横薙ぎに照らした。",
+        "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+      ]
+    },
+    {
+      "item_id": "item_0135",
+      "item_type": "relation",
+      "subtype": "adversary",
+      "verification_focus": "verify_relation",
+      "claim_text": "「……来なさい、皇帝。」",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「……来なさい、皇帝。」"
+      ]
+    },
+    {
+      "item_id": "item_0136",
+      "item_type": "relation",
+      "subtype": "adversary",
+      "verification_focus": "verify_relation",
+      "claim_text": "赤い光の残像を引いて皇帝へ突進した。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの身体が地面を蹴るでもなく、",
+        "宙で方向転換し、獣のように皇帝の懐へ潜り込む。"
+      ]
+    },
+    {
+      "item_id": "item_0137",
+      "item_type": "relation",
+      "subtype": "authority",
+      "verification_focus": "verify_relation",
+      "claim_text": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」",
+        "「やがてあいつは“源核”に覚醒した。"
+      ]
+    },
+    {
+      "item_id": "item_0138",
+      "item_type": "relation",
+      "subtype": "authority",
+      "verification_focus": "verify_relation",
+      "claim_text": "黒衛兵たちが膝をつく。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。",
+        "黒衛兵たちが皇帝の覚醒に反応し、全員が一斉に立ち上がる。"
+      ]
+    },
+    {
+      "item_id": "item_0139",
+      "item_type": "relation",
+      "subtype": "adversary",
+      "verification_focus": "verify_relation",
+      "claim_text": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。"
+      ]
+    },
+    {
+      "item_id": "item_0140",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "『いいぞ！　そん調子だ、ロゼッタ！",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "『いいぞ！　そん調子だ、ロゼッタ！",
+        "ロゼッタ（の中のスパルタカス）は笑う。"
+      ]
+    },
+    {
+      "item_id": "item_0141",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "claim_text": "オレとお前──二つの心臓でアイツをぶっ倒す！！",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "『ブチかますぞロゼッタ！！",
+        "『いいぞ！　そん調子だ、ロゼッタ！"
+      ]
+    },
+    {
+      "item_id": "item_0142",
+      "item_type": "relation",
+      "subtype": "adversary",
+      "verification_focus": "verify_relation",
+      "claim_text": "対象確認。コード：ロゼッタ。生存。捕獲フェーズに移行",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「対象確認。コード：ロゼッタ。生存。捕獲フェーズに移行」",
+        "“共生”という言葉が、皇帝の異常性を際立たせる。"
+      ]
+    },
+    {
+      "item_id": "item_0143",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが機械棺桶から目覚める",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの義眼が微かに光を宿した。",
+        "ロゼッタの身体が勝手に立ち上がる。",
+        "ロゼッタの胸部コアが脈動を早める。"
+      ]
+    },
+    {
+      "item_id": "item_0144",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタに話しかける",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+        "ロゼッタの背後でホーゲルが震えた声で叫ぶ。"
+      ]
+    },
+    {
+      "item_id": "item_0145",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "旧時代の自律兵器が復活する",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「マズい。復活反応を察知して、旧時代の自律兵器が起きたらしい。"
+      ]
+    },
+    {
+      "item_id": "item_0146",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが目を覚ます",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。",
+        "ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。",
+        "追いついたホーゲルが声をかけるが、ロゼッタにはもう聞こえていない。"
+      ]
+    },
+    {
+      "item_id": "item_0147",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタを連れて逃げる",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+      ]
+    },
+    {
+      "item_id": "item_0148",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが衝撃波を放つ",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+        "ロゼッタの身体が勝手に動き出す。"
+      ]
+    },
+    {
+      "item_id": "item_0149",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+      ]
+    },
+    {
+      "item_id": "item_0150",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタを守るために体当たりをする。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。",
+        "黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。"
+      ]
+    },
+    {
+      "item_id": "item_0151",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが“覚醒の片鱗”を発動させる。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "ロゼッタは初めて　“覚醒の片鱗”　を発動させる。"
+      ]
+    },
+    {
+      "item_id": "item_0152",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタは地面を滑り込むように回避し、壱式の足下に入り込んだ。",
+        "壱式が跳躍し、ロゼッタに向けてブレードを突き出す。",
+        "ロゼッタは刃の軌道を予測し、紙一重で回避した。"
+      ]
+    },
+    {
+      "item_id": "item_0153",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。",
+        "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+      ]
+    },
+    {
+      "item_id": "item_0154",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタはホーゲルを支え、夜の廃都市を走り出した。",
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+      ]
+    },
+    {
+      "item_id": "item_0155",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+        "黒龍兵は静かだった。"
+      ]
+    },
+    {
+      "item_id": "item_0156",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒龍部隊は、廃線地下道そのものを“地形ごと”破壊して追い詰めるつもりだった。",
+        "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+      ]
+    },
+    {
+      "item_id": "item_0157",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。",
+        "２人は下層の小さな部屋へ逃げ込んだ。"
+      ]
+    },
+    {
+      "item_id": "item_0158",
+      "item_type": "event",
+      "subtype": "change",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタの右腕ユニットが再生不能になる",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの右腕が震える。",
+        "覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。"
+      ]
+    },
+    {
+      "item_id": "item_0159",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタに新しい義手を装着する",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。"
+      ]
+    },
+    {
+      "item_id": "item_0160",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタのために武器を作る",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルはロゼッタに即席盾を手渡した。"
+      ]
+    },
+    {
+      "item_id": "item_0161",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+        "ロゼッタは瓦礫を跳び越え、ホーゲルの背後に滑り込む。直後、上空を黒龍部隊の装甲艇が通過し、スポットライトが地表を横薙ぎに照らした。",
+        "黒龍兵は静かだった。"
+      ]
+    },
+    {
+      "item_id": "item_0162",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが撤退する",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタはホーゲルを支え、夜の廃都市を走り出した。",
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+      ]
+    },
+    {
+      "item_id": "item_0163",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "夜の廃都市は、息を潜めた獣のようだった。",
+        "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+        "追撃者の影が崩落孔から飛び降りてきた。"
+      ]
+    },
+    {
+      "item_id": "item_0164",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタの壊れた義手を修理する。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+        "ホーゲルは壊れた義手を切開し、まだ生きている神経接続ケーブルを探った。",
+        "ホーゲルが古い工具箱を閉じ、ロゼッタの隣に座った。"
+      ]
+    },
+    {
+      "item_id": "item_0165",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルはロゼッタに即席盾を手渡した。"
+      ]
+    },
+    {
+      "item_id": "item_0166",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+      ]
+    },
+    {
+      "item_id": "item_0167",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "ロゼッタはホーゲルを支え、夜の廃都市を走り出した。"
+      ]
+    },
+    {
+      "item_id": "item_0168",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが黒龍兵と戦う。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒龍兵は静かだった。",
+        "音を出さず、ただロゼッタの前に立つ。",
+        "黒龍特化異能兵の首が、カク、とロゼッタの方向へ傾いた。"
+      ]
+    },
+    {
+      "item_id": "item_0169",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが黒龍特化異能兵と戦う",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒龍特化異能兵の首が、カク、とロゼッタの方向へ傾いた。",
+        "ロゼッタは初めて　“覚醒の片鱗”　を発動させる。"
+      ]
+    },
+    {
+      "item_id": "item_0170",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "２人は下層の小さな部屋へ逃げ込んだ。"
+      ]
+    },
+    {
+      "item_id": "item_0171",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "帝国が滅びた。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+        "「滅びたよ‥」"
+      ]
+    },
+    {
+      "item_id": "item_0172",
+      "item_type": "event",
+      "subtype": "change",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "剣闘士反乱が制御不能化した。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "第一段階：〈波及〉—剣闘士反乱の制御不能化",
+        "大陸全域に小規模反乱を連鎖的に発生させる。"
+      ]
+    },
+    {
+      "item_id": "item_0173",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "帝国の中枢が崩壊した。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "第四段階：〈自己破壊〉—帝国の中枢崩壊"
+      ]
+    },
+    {
+      "item_id": "item_0174",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタを発見し蘇らせた",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+        "ロゼッタの義眼が微かに光を宿した。",
+        "その時、ロゼッタの胸ユニット内部で、微細な光が明滅した。"
+      ]
+    },
+    {
+      "item_id": "item_0175",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが装甲車に向かう",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+      ]
+    },
+    {
+      "item_id": "item_0176",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "鎧の男が現れる",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "扉を蹴り開け、そこから現れた男が叫ぶ。",
+        "鎧の男が一歩、こちらへ踏み出す。"
+      ]
+    },
+    {
+      "item_id": "item_0177",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタとホーゲルが皇帝と対峙する。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝が黒剣を横に流す。",
+        "ロゼッタの前で皇帝が立ち止まり、静かに呟く。",
+        "皇帝の握る黒手が、ロゼッタの腕を掴む。"
+      ]
+    },
+    {
+      "item_id": "item_0178",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタと皇帝のデュエルが始まる。",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "壱式がロゼッタをロックオンする。",
+        "ロゼッタの身体が勝手に動き出す。",
+        "ロゼッタの本能が覚醒する。"
+      ]
+    },
+    {
+      "item_id": "item_0179",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "黒衛兵がロゼッタと皇帝を囲む。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "そして闇の中から、〈黒衛兵〉たちが歩み出た。",
+        "無言のままロゼッタと皇帝の周囲を囲み、円を描く。"
+      ]
+    },
+    {
+      "item_id": "item_0180",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタのスパルタカス・プログラムが起動する。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "スパルタカスプログラムが起動しようとするが、"
+      ]
+    },
+    {
+      "item_id": "item_0181",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の握る黒手が、ロゼッタの腕を掴む。",
+        "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      ]
+    },
+    {
+      "item_id": "item_0182",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+        "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      ]
+    },
+    {
+      "item_id": "item_0183",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが皇帝に傷を負わせる。",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+        "皇帝が黒剣を横に流す。"
+      ]
+    },
+    {
+      "item_id": "item_0184",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの身体が地面を蹴るでもなく、",
+        "皇帝の握る黒手が、ロゼッタの腕を掴む。"
+      ]
+    },
+    {
+      "item_id": "item_0185",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "皇帝が初めての痛みを感じる",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝にとっては“初めての痛み”だった。",
+        "赤い爪痕が皇帝に刻まれてた。"
+      ]
+    },
+    {
+      "item_id": "item_0186",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "皇帝がコード《皇帝威臨》を起動する",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「帝国皇帝──コード：《皇帝威臨》」",
+        "スパルタカスプログラムが起動しようとするが、"
+      ]
+    },
+    {
+      "item_id": "item_0187",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが皇帝に挑む",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の握る黒手が、ロゼッタの腕を掴む。",
+        "ロゼッタは瞠目する。",
+        "皇帝が、剣闘士——？"
+      ]
+    },
+    {
+      "item_id": "item_0188",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが吹き飛ばされる",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      ]
+    },
+    {
+      "item_id": "item_0189",
+      "item_type": "event",
+      "subtype": "change",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタの身体が再生する",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの身体に再び赤光が走る。"
+      ]
+    },
+    {
+      "item_id": "item_0190",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが皇帝に蹴撃を放つ",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+        "ロゼッタの身体が地面を蹴るでもなく、",
+        "宙で方向転換し、獣のように皇帝の懐へ潜り込む。"
+      ]
+    },
+    {
+      "item_id": "item_0191",
+      "item_type": "event",
+      "subtype": "change",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "皇帝が覇王形態に変化する",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の身体表面に走るラインが逆流し、深紅から“光を吸い込む黒”へと反転。",
+        "皇帝が再び剣を構える。"
+      ]
+    },
+    {
+      "item_id": "item_0192",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが皇帝に突撃する",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "宙で方向転換し、獣のように皇帝の懐へ潜り込む。",
+        "再び皇帝へと飛びかかる。",
+        "ロゼッタの身体が地面を蹴るでもなく、"
+      ]
+    },
+    {
+      "item_id": "item_0193",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+        "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      ]
+    },
+    {
+      "item_id": "item_0194",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "皇帝がスパルタカスを制御できないことを明かす",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "戦いを支え、動きを導き、彼女の全身を“戦闘の鬼”へと変貌させていた魂は……皇帝との精神領域戦の末、砕かれ、５つに分裂して世界へ四散した。",
+        "そして皇帝は“器”を狩りにきた。",
+        "「皇帝はな、種の浸食率が100％を超えても精神を侵されなかった。むしろ……共生したんだ。誰より美しく、誰より強く。」"
+      ]
+    },
+    {
+      "item_id": "item_0195",
+      "item_type": "event",
+      "subtype": "change",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの身体は硬直したまま、声すら出せない。",
+        "ロゼッタの身体が勝手に動き出す。"
+      ]
+    },
+    {
+      "item_id": "item_0196",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "スパルタカスが皇帝の影と戦う。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の影は、スパルタカスを地面に叩きつけた。",
+        "スパルタカスが最後の力を振り絞り、皇帝の影を押し返す。",
+        "皇帝の影が、スパルタカスの腕を素手で掴んだ。"
+      ]
+    },
+    {
+      "item_id": "item_0197",
+      "item_type": "event",
+      "subtype": "change",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "スパルタカスの意識核が五方向へ裂ける。",
+      "final_judgement": "supported",
+      "claim_confidence": 1,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "瞬間、スパルタカスの意識核が五方向へ裂けた。"
+      ]
+    },
+    {
+      "item_id": "item_0198",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "皇帝がロゼッタを連れて行こうとする。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの前で皇帝が立ち止まり、静かに呟く。",
+        "立ち上がろうとするロゼッタの前に、皇帝が影のように迫る。"
+      ]
+    },
+    {
+      "item_id": "item_0199",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタを守るために現れる。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "ホーゲルはロゼッタの背を押す。"
+      ]
+    },
+    {
+      "item_id": "item_0200",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ホーゲルがロゼッタを守ろうとする",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。"
+      ]
+    },
+    {
+      "item_id": "item_0201",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "皇帝がホーゲルを攻撃する",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝のオリジンがそれを押さえつけている。",
+        "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。"
+      ]
+    },
+    {
+      "item_id": "item_0202",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "claim_text": "ロゼッタが帝国軍に捕獲される",
+      "final_judgement": "unsupported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉",
+        "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった"
+      ]
+    },
+    {
+      "item_id": "item_0203",
+      "item_type": "unresolved",
+      "subtype": "identity_gap",
+      "verification_focus": "verify_unresolved_status",
+      "claim_text": "赤髪の少女",
+      "final_judgement": "unsupported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。"
+      ]
+    },
+    {
+      "item_id": "item_0204",
+      "item_type": "unresolved",
+      "subtype": "world_gap",
+      "verification_focus": "verify_unresolved_status",
+      "claim_text": "静域の室",
+      "final_judgement": "unsupported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "廃都圏地下第七区画に封印施設“静域の室”を設置。"
+      ]
+    },
+    {
+      "item_id": "item_0205",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "claim_text": "人類は宇宙へと進出し、進化した。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 3,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "人類が宇宙へと歩み出したのは、進化の必然だった。",
+        "文明が最も進化した果てに辿り着いた、",
+        "人類は自らを「地球の子」と呼ぶことをやめた。"
+      ]
+    },
+    {
+      "item_id": "item_0206",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "claim_text": "人類は星の環境に合わせて変質することを恐れなくなった。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "星の環境に合わせて、己を変質させることを恐れなくなった。",
+        "彼らは進化した。",
+        "遺伝子を編み替え、肉体を鍛え、精神を拡張し――"
+      ]
+    },
+    {
+      "item_id": "item_0207",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "claim_text": "機械化剣闘士は命を失わない闘争の器として造られた。",
+      "final_judgement": "supported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "“命を失わない闘争の器”として造られた戦士たち。",
+        "そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた"
+      ]
+    },
+    {
+      "item_id": "item_0208",
+      "item_type": "world_constraint",
+      "subtype": "mechanism",
+      "verification_focus": "verify_world_mechanism",
+      "claim_text": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」"
+      ]
+    },
+    {
+      "item_id": "item_0209",
+      "item_type": "world_constraint",
+      "subtype": "condition",
+      "verification_focus": "verify_world_condition",
+      "claim_text": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。"
+      ]
+    },
+    {
+      "item_id": "item_0210",
+      "item_type": "world_constraint",
+      "subtype": "condition",
+      "verification_focus": "verify_world_condition",
+      "claim_text": "ロゼッタは人工心臓を持っている。",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタが飛び出す。スクラップ・ブレードを構える。",
+        "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。"
+      ]
+    },
+    {
+      "item_id": "item_0211",
+      "item_type": "world_constraint",
+      "subtype": "condition",
+      "verification_focus": "verify_world_condition",
+      "claim_text": "旧区画は旧ネットワークから外れている。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「来にくい、が正確だな。そもそもこの区画は旧ネットワークから外れてる。廃棄された古い都市インフラの盲点だ。奴らの検索パターンじゃ辿り着けん」",
+        "「ここにいれば、黒龍部隊は来ない？」"
+      ]
+    },
+    {
+      "item_id": "item_0212",
+      "item_type": "world_constraint",
+      "subtype": "mechanism",
+      "verification_focus": "verify_world_mechanism",
+      "claim_text": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+      ]
+    },
+    {
+      "item_id": "item_0213",
+      "item_type": "world_constraint",
+      "subtype": "condition",
+      "verification_focus": "verify_world_condition",
+      "claim_text": "廃都市南部に旧式自走砲基地跡が存在する。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "廃都市南部にある旧式自走砲基地跡は、コンクリートの装甲壁にひびが走り、天井の穴から月光が漏れていた。",
+        "「南の廃自走砲基地跡。まだギリ逃げ道が残ってる！」"
+      ]
+    },
+    {
+      "item_id": "item_0214",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "claim_text": "剣闘士は“興行”のため国境を越えて移動することもある。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "剣闘士は“興行”のため国境を越えて移動することもある"
+      ]
+    },
+    {
+      "item_id": "item_0215",
+      "item_type": "world_constraint",
+      "subtype": "condition",
+      "verification_focus": "verify_world_condition",
+      "claim_text": "ロゼッタは誰かの指示に従って生きてきた。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "お前は……ずっと、誰かの指示に従って生きてきた。",
+        "ロゼッタは黙ってうなずいた。"
+      ]
+    },
+    {
+      "item_id": "item_0216",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "claim_text": "帝国は大陸を統一した。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "帝国は反乱を“敵国煽動工作”と偽装したまま、大陸を統一した。",
+        "大陸は帝国の旗色へと染まっていった。",
+        "そして帝国の軍が介入し、“支援”と称して各地を制圧した。"
+      ]
+    },
+    {
+      "item_id": "item_0217",
+      "item_type": "world_constraint",
+      "subtype": "condition",
+      "verification_focus": "verify_world_condition",
+      "claim_text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 1,
+      "selected_evidence_texts": [
+        "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+        "帝国は崩壊していった。"
+      ]
+    },
+    {
+      "item_id": "item_0218",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "claim_text": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。"
+      ]
+    },
+    {
+      "item_id": "item_0219",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "claim_text": "皇帝はかつて闘技場で最強の剣闘士だった。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で",
+        "皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。"
+      ]
+    },
+    {
+      "item_id": "item_0220",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "claim_text": "黒衛兵は言葉を話さない。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "黒衛兵は決して言葉を話さない。"
+      ]
+    },
+    {
+      "item_id": "item_0221",
+      "item_type": "world_constraint",
+      "subtype": "mechanism",
+      "verification_focus": "verify_world_mechanism",
+      "claim_text": "ロゼッタの身体にはスパルタカスの声が仕込まれている。",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 2,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "それはロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。",
+        "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。"
+      ]
+    },
+    {
+      "item_id": "item_0222",
+      "item_type": "world_constraint",
+      "subtype": "condition",
+      "verification_focus": "verify_world_condition",
+      "claim_text": "皇帝は痛覚を感じることができる",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝にとっては“初めての痛み”だった。",
+        "赤い爪痕が皇帝に刻まれてた。"
+      ]
+    },
+    {
+      "item_id": "item_0223",
+      "item_type": "world_constraint",
+      "subtype": "mechanism",
+      "verification_focus": "verify_world_mechanism",
+      "claim_text": "皇帝の存在は圧として周囲に影響を与える",
+      "final_judgement": "partially_supported",
+      "claim_confidence": 4,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "彼の存在は、声より先に“圧”として襲う。",
+        "視界が狭まるほど濃密な重圧。",
+        "敵意ではなく、“支配する側”が生まれながらに纏っている、本能的な格の差。"
+      ]
+    },
+    {
+      "item_id": "item_0224",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "claim_text": "皇帝の命令は絶対の律法である。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。"
+      ]
+    },
+    {
+      "item_id": "item_0225",
+      "item_type": "world_constraint",
+      "subtype": "mechanism",
+      "verification_focus": "verify_world_mechanism",
+      "claim_text": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+      "final_judgement": "supported",
+      "claim_confidence": 5,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "selected_evidence_texts": [
+        "「スパルタカスの意識は五つに分かれ、世界へ散った。",
+        "五つに分かれたスパルタカスを、必ず見つけ出すだろう」"
+      ]
+    }
+  ]
+}

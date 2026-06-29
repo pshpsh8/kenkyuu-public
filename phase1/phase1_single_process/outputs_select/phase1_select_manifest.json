@@ -1,0 +1,1814 @@
+{
+  "summary": {
+    "num_files": 226,
+    "success": 226,
+    "failed": 0,
+    "judgement_counter": {
+      "supported": 143,
+      "partially_supported": 56,
+      "unsupported": 27
+    }
+  },
+  "items": [
+    {
+      "item_id": "item_0001",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0001.json"
+    },
+    {
+      "item_id": "item_0002",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0002.json"
+    },
+    {
+      "item_id": "item_0003",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0003.json"
+    },
+    {
+      "item_id": "item_0004",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0004.json"
+    },
+    {
+      "item_id": "item_0005",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0005.json"
+    },
+    {
+      "item_id": "item_0006",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0006.json"
+    },
+    {
+      "item_id": "item_0007",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0007.json"
+    },
+    {
+      "item_id": "item_0008",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0008.json"
+    },
+    {
+      "item_id": "item_0009",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0009.json"
+    },
+    {
+      "item_id": "item_0010",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0010.json"
+    },
+    {
+      "item_id": "item_0011",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0011.json"
+    },
+    {
+      "item_id": "item_0012",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0012.json"
+    },
+    {
+      "item_id": "item_0013",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0013.json"
+    },
+    {
+      "item_id": "item_0014",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0014.json"
+    },
+    {
+      "item_id": "item_0015",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0015.json"
+    },
+    {
+      "item_id": "item_0016",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0016.json"
+    },
+    {
+      "item_id": "item_0017",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0017.json"
+    },
+    {
+      "item_id": "item_0018",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0018.json"
+    },
+    {
+      "item_id": "item_0019",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0019.json"
+    },
+    {
+      "item_id": "item_0020",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0020.json"
+    },
+    {
+      "item_id": "item_0021",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0021.json"
+    },
+    {
+      "item_id": "item_0022",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0022.json"
+    },
+    {
+      "item_id": "item_0023",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0023.json"
+    },
+    {
+      "item_id": "item_0024",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0024.json"
+    },
+    {
+      "item_id": "item_0025",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0025.json"
+    },
+    {
+      "item_id": "item_0026",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0026.json"
+    },
+    {
+      "item_id": "item_0027",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0027.json"
+    },
+    {
+      "item_id": "item_0028",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0028.json"
+    },
+    {
+      "item_id": "item_0029",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0029.json"
+    },
+    {
+      "item_id": "item_0030",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0030.json"
+    },
+    {
+      "item_id": "item_0031",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0031.json"
+    },
+    {
+      "item_id": "item_0032",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0032.json"
+    },
+    {
+      "item_id": "item_0033",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0033.json"
+    },
+    {
+      "item_id": "item_0034",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0034.json"
+    },
+    {
+      "item_id": "item_0035",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0035.json"
+    },
+    {
+      "item_id": "item_0036",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0036.json"
+    },
+    {
+      "item_id": "item_0037",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0037.json"
+    },
+    {
+      "item_id": "item_0038",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0038.json"
+    },
+    {
+      "item_id": "item_0039",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0039.json"
+    },
+    {
+      "item_id": "item_0040",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0040.json"
+    },
+    {
+      "item_id": "item_0041",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0041.json"
+    },
+    {
+      "item_id": "item_0042",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0042.json"
+    },
+    {
+      "item_id": "item_0043",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0043.json"
+    },
+    {
+      "item_id": "item_0044",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0044.json"
+    },
+    {
+      "item_id": "item_0045",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0045.json"
+    },
+    {
+      "item_id": "item_0046",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0046.json"
+    },
+    {
+      "item_id": "item_0047",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0047.json"
+    },
+    {
+      "item_id": "item_0048",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0048.json"
+    },
+    {
+      "item_id": "item_0049",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0049.json"
+    },
+    {
+      "item_id": "item_0050",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0050.json"
+    },
+    {
+      "item_id": "item_0051",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0051.json"
+    },
+    {
+      "item_id": "item_0052",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0052.json"
+    },
+    {
+      "item_id": "item_0053",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0053.json"
+    },
+    {
+      "item_id": "item_0054",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0054.json"
+    },
+    {
+      "item_id": "item_0055",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0055.json"
+    },
+    {
+      "item_id": "item_0056",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0056.json"
+    },
+    {
+      "item_id": "item_0057",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0057.json"
+    },
+    {
+      "item_id": "item_0058",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0058.json"
+    },
+    {
+      "item_id": "item_0059",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0059.json"
+    },
+    {
+      "item_id": "item_0060",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0060.json"
+    },
+    {
+      "item_id": "item_0061",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0061.json"
+    },
+    {
+      "item_id": "item_0062",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0062.json"
+    },
+    {
+      "item_id": "item_0063",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0063.json"
+    },
+    {
+      "item_id": "item_0064",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0064.json"
+    },
+    {
+      "item_id": "item_0065",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0065.json"
+    },
+    {
+      "item_id": "item_0066",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0066.json"
+    },
+    {
+      "item_id": "item_0067",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0067.json"
+    },
+    {
+      "item_id": "item_0068",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0068.json"
+    },
+    {
+      "item_id": "item_0069",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0069.json"
+    },
+    {
+      "item_id": "item_0070",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0070.json"
+    },
+    {
+      "item_id": "item_0071",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0071.json"
+    },
+    {
+      "item_id": "item_0072",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0072.json"
+    },
+    {
+      "item_id": "item_0073",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0073.json"
+    },
+    {
+      "item_id": "item_0074",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0074.json"
+    },
+    {
+      "item_id": "item_0075",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0075.json"
+    },
+    {
+      "item_id": "item_0076",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0076.json"
+    },
+    {
+      "item_id": "item_0077",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0077.json"
+    },
+    {
+      "item_id": "item_0078",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0078.json"
+    },
+    {
+      "item_id": "item_0079",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0079.json"
+    },
+    {
+      "item_id": "item_0080",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0080.json"
+    },
+    {
+      "item_id": "item_0081",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0081.json"
+    },
+    {
+      "item_id": "item_0082",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0082.json"
+    },
+    {
+      "item_id": "item_0083",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0083.json"
+    },
+    {
+      "item_id": "item_0084",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0084.json"
+    },
+    {
+      "item_id": "item_0085",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0085.json"
+    },
+    {
+      "item_id": "item_0086",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0086.json"
+    },
+    {
+      "item_id": "item_0087",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0087.json"
+    },
+    {
+      "item_id": "item_0088",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0088.json"
+    },
+    {
+      "item_id": "item_0089",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0089.json"
+    },
+    {
+      "item_id": "item_0090",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0090.json"
+    },
+    {
+      "item_id": "item_0091",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0091.json"
+    },
+    {
+      "item_id": "item_0092",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0092.json"
+    },
+    {
+      "item_id": "item_0093",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0093.json"
+    },
+    {
+      "item_id": "item_0094",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0094.json"
+    },
+    {
+      "item_id": "item_0095",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0095.json"
+    },
+    {
+      "item_id": "item_0096",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0096.json"
+    },
+    {
+      "item_id": "item_0097",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0097.json"
+    },
+    {
+      "item_id": "item_0098",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0098.json"
+    },
+    {
+      "item_id": "item_0099",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0099.json"
+    },
+    {
+      "item_id": "item_0100",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0100.json"
+    },
+    {
+      "item_id": "item_0101",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0101.json"
+    },
+    {
+      "item_id": "item_0102",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0102.json"
+    },
+    {
+      "item_id": "item_0103",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0103.json"
+    },
+    {
+      "item_id": "item_0104",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0104.json"
+    },
+    {
+      "item_id": "item_0105",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0105.json"
+    },
+    {
+      "item_id": "item_0106",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0106.json"
+    },
+    {
+      "item_id": "item_0107",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0107.json"
+    },
+    {
+      "item_id": "item_0108",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0108.json"
+    },
+    {
+      "item_id": "item_0109",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0109.json"
+    },
+    {
+      "item_id": "item_0110",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0110.json"
+    },
+    {
+      "item_id": "item_0111",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0111.json"
+    },
+    {
+      "item_id": "item_0112",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0112.json"
+    },
+    {
+      "item_id": "item_0113",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0113.json"
+    },
+    {
+      "item_id": "item_0114",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0114.json"
+    },
+    {
+      "item_id": "item_0115",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0115.json"
+    },
+    {
+      "item_id": "item_0116",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0116.json"
+    },
+    {
+      "item_id": "item_0117",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0117.json"
+    },
+    {
+      "item_id": "item_0118",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0118.json"
+    },
+    {
+      "item_id": "item_0119",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0119.json"
+    },
+    {
+      "item_id": "item_0120",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0120.json"
+    },
+    {
+      "item_id": "item_0121",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0121.json"
+    },
+    {
+      "item_id": "item_0122",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0122.json"
+    },
+    {
+      "item_id": "item_0123",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0123.json"
+    },
+    {
+      "item_id": "item_0124",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0124.json"
+    },
+    {
+      "item_id": "item_0125",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0125.json"
+    },
+    {
+      "item_id": "item_0126",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0126.json"
+    },
+    {
+      "item_id": "item_0127",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0127.json"
+    },
+    {
+      "item_id": "item_0128",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0128.json"
+    },
+    {
+      "item_id": "item_0129",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0129.json"
+    },
+    {
+      "item_id": "item_0130",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0130.json"
+    },
+    {
+      "item_id": "item_0131",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0131.json"
+    },
+    {
+      "item_id": "item_0132",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0132.json"
+    },
+    {
+      "item_id": "item_0133",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0133.json"
+    },
+    {
+      "item_id": "item_0134",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0134.json"
+    },
+    {
+      "item_id": "item_0135",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0135.json"
+    },
+    {
+      "item_id": "item_0136",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0136.json"
+    },
+    {
+      "item_id": "item_0137",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0137.json"
+    },
+    {
+      "item_id": "item_0138",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0138.json"
+    },
+    {
+      "item_id": "item_0139",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0139.json"
+    },
+    {
+      "item_id": "item_0140",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0140.json"
+    },
+    {
+      "item_id": "item_0141",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0141.json"
+    },
+    {
+      "item_id": "item_0142",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0142.json"
+    },
+    {
+      "item_id": "item_0143",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0143.json"
+    },
+    {
+      "item_id": "item_0144",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0144.json"
+    },
+    {
+      "item_id": "item_0145",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0145.json"
+    },
+    {
+      "item_id": "item_0146",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0146.json"
+    },
+    {
+      "item_id": "item_0147",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0147.json"
+    },
+    {
+      "item_id": "item_0148",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0148.json"
+    },
+    {
+      "item_id": "item_0149",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0149.json"
+    },
+    {
+      "item_id": "item_0150",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0150.json"
+    },
+    {
+      "item_id": "item_0151",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0151.json"
+    },
+    {
+      "item_id": "item_0152",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0152.json"
+    },
+    {
+      "item_id": "item_0153",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0153.json"
+    },
+    {
+      "item_id": "item_0154",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0154.json"
+    },
+    {
+      "item_id": "item_0155",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0155.json"
+    },
+    {
+      "item_id": "item_0156",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0156.json"
+    },
+    {
+      "item_id": "item_0157",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0157.json"
+    },
+    {
+      "item_id": "item_0158",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0158.json"
+    },
+    {
+      "item_id": "item_0159",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0159.json"
+    },
+    {
+      "item_id": "item_0160",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0160.json"
+    },
+    {
+      "item_id": "item_0161",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0161.json"
+    },
+    {
+      "item_id": "item_0162",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0162.json"
+    },
+    {
+      "item_id": "item_0163",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0163.json"
+    },
+    {
+      "item_id": "item_0164",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0164.json"
+    },
+    {
+      "item_id": "item_0165",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0165.json"
+    },
+    {
+      "item_id": "item_0166",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0166.json"
+    },
+    {
+      "item_id": "item_0167",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0167.json"
+    },
+    {
+      "item_id": "item_0168",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0168.json"
+    },
+    {
+      "item_id": "item_0169",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0169.json"
+    },
+    {
+      "item_id": "item_0170",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0170.json"
+    },
+    {
+      "item_id": "item_0171",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0171.json"
+    },
+    {
+      "item_id": "item_0172",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0172.json"
+    },
+    {
+      "item_id": "item_0173",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0173.json"
+    },
+    {
+      "item_id": "item_0174",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0174.json"
+    },
+    {
+      "item_id": "item_0175",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0175.json"
+    },
+    {
+      "item_id": "item_0176",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0176.json"
+    },
+    {
+      "item_id": "item_0177",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0177.json"
+    },
+    {
+      "item_id": "item_0178",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0178.json"
+    },
+    {
+      "item_id": "item_0179",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0179.json"
+    },
+    {
+      "item_id": "item_0180",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0180.json"
+    },
+    {
+      "item_id": "item_0181",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0181.json"
+    },
+    {
+      "item_id": "item_0182",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0182.json"
+    },
+    {
+      "item_id": "item_0183",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0183.json"
+    },
+    {
+      "item_id": "item_0184",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0184.json"
+    },
+    {
+      "item_id": "item_0185",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0185.json"
+    },
+    {
+      "item_id": "item_0186",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0186.json"
+    },
+    {
+      "item_id": "item_0187",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0187.json"
+    },
+    {
+      "item_id": "item_0188",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0188.json"
+    },
+    {
+      "item_id": "item_0189",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0189.json"
+    },
+    {
+      "item_id": "item_0190",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0190.json"
+    },
+    {
+      "item_id": "item_0191",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0191.json"
+    },
+    {
+      "item_id": "item_0192",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0192.json"
+    },
+    {
+      "item_id": "item_0193",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0193.json"
+    },
+    {
+      "item_id": "item_0194",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0194.json"
+    },
+    {
+      "item_id": "item_0195",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0195.json"
+    },
+    {
+      "item_id": "item_0196",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0196.json"
+    },
+    {
+      "item_id": "item_0197",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0197.json"
+    },
+    {
+      "item_id": "item_0198",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0198.json"
+    },
+    {
+      "item_id": "item_0199",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0199.json"
+    },
+    {
+      "item_id": "item_0200",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0200.json"
+    },
+    {
+      "item_id": "item_0201",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0201.json"
+    },
+    {
+      "item_id": "item_0202",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0202.json"
+    },
+    {
+      "item_id": "item_0203",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0203.json"
+    },
+    {
+      "item_id": "item_0204",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0204.json"
+    },
+    {
+      "item_id": "item_0205",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0205.json"
+    },
+    {
+      "item_id": "item_0206",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0206.json"
+    },
+    {
+      "item_id": "item_0207",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0207.json"
+    },
+    {
+      "item_id": "item_0208",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0208.json"
+    },
+    {
+      "item_id": "item_0209",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0209.json"
+    },
+    {
+      "item_id": "item_0210",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "unsupported",
+      "source_file": "phase1_extract_item_0210.json"
+    },
+    {
+      "item_id": "item_0211",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0211.json"
+    },
+    {
+      "item_id": "item_0212",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0212.json"
+    },
+    {
+      "item_id": "item_0213",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0213.json"
+    },
+    {
+      "item_id": "item_0214",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0214.json"
+    },
+    {
+      "item_id": "item_0215",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0215.json"
+    },
+    {
+      "item_id": "item_0216",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0216.json"
+    },
+    {
+      "item_id": "item_0217",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0217.json"
+    },
+    {
+      "item_id": "item_0218",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0218.json"
+    },
+    {
+      "item_id": "item_0219",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0219.json"
+    },
+    {
+      "item_id": "item_0220",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0220.json"
+    },
+    {
+      "item_id": "item_0221",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0221.json"
+    },
+    {
+      "item_id": "item_0222",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0222.json"
+    },
+    {
+      "item_id": "item_0223",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "final_judgement": "partially_supported",
+      "source_file": "phase1_extract_item_0223.json"
+    },
+    {
+      "item_id": "item_0224",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0224.json"
+    },
+    {
+      "item_id": "item_0225",
+      "status": "success",
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "final_judgement": "supported",
+      "source_file": "phase1_extract_item_0225.json"
+    }
+  ]
+}

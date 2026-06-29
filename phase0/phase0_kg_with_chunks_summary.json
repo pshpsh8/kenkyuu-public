@@ -1,0 +1,49 @@
+{
+  "name": "phase0_kg_with_chunks",
+  "source_kg_file": "D:\\VS code\\code\\kenkyuu\\phase0\\phase0_kg.json",
+  "source_chunks_file": "D:\\VS code\\code\\kenkyuu\\phase0\\phase0_paragraph_chunks.json",
+  "description": "Phase0 KG enriched with paragraph chunk nodes and mention / describe edges. Chunk nodes are connected to Character / Organization / Concept nodes through mentions edges, and to Event nodes through describes edges when event names or evidence text match chunk text.",
+  "mention_target_types": [
+    "Character",
+    "Concept",
+    "Organization"
+  ],
+  "event_relation": "describes",
+  "summary": {
+    "base_node_count": 157,
+    "base_edge_count": 357,
+    "chunk_node_count": 1506,
+    "mention_edge_count": 1334,
+    "describe_edge_count": 0,
+    "final_node_count": 1663,
+    "final_edge_count": 1691,
+    "final_node_type_counts": {
+      "World": 1,
+      "Character": 5,
+      "Organization": 8,
+      "Concept": 60,
+      "Event": 60,
+      "WorldRule": 23,
+      "Chunk": 1506
+    },
+    "final_edge_relation_counts": {
+      "contains": 96,
+      "has_event": 60,
+      "participates_in": 105,
+      "next_event": 59,
+      "ally": 4,
+      "adversary": 8,
+      "authority": 1,
+      "target": 1,
+      "constrained_by": 23,
+      "mentions": 1334
+    },
+    "mention_edge_counts_by_target_type": {
+      "Concept": 448,
+      "Character": 799,
+      "Organization": 87
+    },
+    "event_describe_match_stats": {},
+    "added_edge_count": 1334
+  }
+}

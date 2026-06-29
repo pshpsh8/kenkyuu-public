@@ -1,0 +1,579 @@
+{
+  "phase": "phase2-unresolved-1-2-extract",
+  "source_stage": "phase2-unresolved-1-1-retrieve",
+  "unresolved_id": "unresolved_005",
+  "unresolved_text": "静域の室",
+  "source_retrieve_file": "phase2_unresolved_retrieve_unresolved_005.json",
+  "retrieval_method": "vector_plus_kg_for_unresolved",
+  "query_text": "静域の室 廃都圏地下第七区画に封印施設“静域の室”を設置。",
+  "query_info": {
+    "claim_text": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+    "subject": "静域の室",
+    "predicate": "",
+    "object": "",
+    "item_type": "unresolved",
+    "subtype": "story_bible_unresolved",
+    "verification_focus": "retrieve_unresolved_context",
+    "focus_hints": [],
+    "event_hints": [],
+    "query_parts": [
+      "静域の室",
+      "廃都圏地下第七区画に封印施設“静域の室”を設置。"
+    ]
+  },
+  "story_bible_evidence": [
+    {
+      "chunk_id": "chunk_00018",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "text": "廃都圏地下第七区画に封印施設“静域の室”を設置。"
+    }
+  ],
+  "story_bible_evidence_text": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+  "story_bible_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00018",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "text": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+      "context_score": 14,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "静域の室",
+        "廃都圏地下第七区画に封印施設",
+        "を設置",
+        "封印",
+        "施設",
+        "設置"
+      ]
+    }
+  ],
+  "retrieved_context_results": [
+    {
+      "rank": 1,
+      "chunk_id": "pchunk_000881",
+      "raw_chunk_id": "pchunk_000881",
+      "normalized_chunk_id": "pchunk_000881",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "paragraph_index": null,
+      "text": "廃都圏地下第七区画に封印施設“静域の室”を設置。\n所在は機密扱いとし、記録上は“実験区画崩落に伴う消失”として偽装。",
+      "context_units": [
+        {
+          "text": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+          "context_score": 13,
+          "context_labels": [
+            "unresolved_text_match",
+            "evidence_keyword_match",
+            "context_hint_match",
+            "top1_retrieved_chunk"
+          ],
+          "match_words": [
+            "静域の室",
+            "廃都圏地下第七区画に封印施設",
+            "を設置",
+            "封印",
+            "施設",
+            "設置"
+          ]
+        },
+        {
+          "text": "所在は機密扱いとし、記録上は“実験区画崩落に伴う消失”として偽装。",
+          "context_score": 2,
+          "context_labels": [
+            "top1_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 13,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 21.302944388389587,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 1,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 2,
+      "chunk_id": "pchunk_000884",
+      "raw_chunk_id": "pchunk_000884",
+      "normalized_chunk_id": "pchunk_000884",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "paragraph_index": null,
+      "text": "封印後 11 日目より、帝国内部で因子保持兵の暴走事例が発生。\nしかしロゼッタとの同調は検出されず、封印の効果は“限定的安定”を示した。",
+      "context_units": [
+        {
+          "text": "しかしロゼッタとの同調は検出されず、封印の効果は“限定的安定”を示した。",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match",
+            "top3_retrieved_chunk"
+          ],
+          "match_words": [
+            "封印"
+          ]
+        },
+        {
+          "text": "封印後 11 日目より、帝国内部で因子保持兵の暴走事例が発生。",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match",
+            "top3_retrieved_chunk"
+          ],
+          "match_words": [
+            "封印"
+          ]
+        }
+      ],
+      "best_context_score": 2,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.921464264392853,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 2,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 3,
+      "chunk_id": "pchunk_000856",
+      "raw_chunk_id": "pchunk_000856",
+      "normalized_chunk_id": "pchunk_000856",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "paragraph_index": null,
+      "text": "**【帝国中央研究院・極秘文書】\n〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉",
+      "context_units": [
+        {
+          "text": "〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match",
+            "top3_retrieved_chunk"
+          ],
+          "match_words": [
+            "封印"
+          ]
+        },
+        {
+          "text": "**【帝国中央研究院・極秘文書】",
+          "context_score": 1,
+          "context_labels": [
+            "top3_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 2,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.92118066549301,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 3,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 7,
+      "chunk_id": "pchunk_000890",
+      "raw_chunk_id": "pchunk_000890",
+      "normalized_chunk_id": "pchunk_000890",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "paragraph_index": null,
+      "text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+      "context_units": [
+        {
+          "text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match"
+          ],
+          "match_words": [
+            "封印",
+            "禁忌"
+          ]
+        }
+      ],
+      "best_context_score": 2,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.915534734725952,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 7,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 4,
+      "chunk_id": "pchunk_001267",
+      "raw_chunk_id": "pchunk_001267",
+      "normalized_chunk_id": "pchunk_001267",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉓　皇帝から覇王へ",
+      "paragraph_index": null,
+      "text": "皇帝の胸の紋章が深紅に点灯し、\n生体エンジンの脈動が廃都市全体に“圧”として流れ込んだ。",
+      "context_units": [
+        {
+          "text": "生体エンジンの脈動が廃都市全体に“圧”として流れ込んだ。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "皇帝の胸の紋章が深紅に点灯し、",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.918363392353058,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 4,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 5,
+      "chunk_id": "pchunk_000879",
+      "raw_chunk_id": "pchunk_000879",
+      "normalized_chunk_id": "pchunk_000879",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "paragraph_index": null,
+      "text": "因子の活動域を封殺するため、\n“深層因子抑制機構（DFI）”を連続稼働。\n対象個体は外部因子保持者との同調をほぼ喪失。",
+      "context_units": [
+        {
+          "text": "対象個体は外部因子保持者との同調をほぼ喪失。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "“深層因子抑制機構（DFI）”を連続稼働。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "因子の活動域を封殺するため、",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.91773122549057,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 5,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 6,
+      "chunk_id": "pchunk_001348",
+      "raw_chunk_id": "pchunk_001348",
+      "normalized_chunk_id": "pchunk_001348",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉔　どんなにあがいても、生きろ",
+      "paragraph_index": null,
+      "text": "皇帝の手が、スパルタカスの“意識核”へと触れた。",
+      "context_units": [
+        {
+          "text": "皇帝の手が、スパルタカスの“意識核”へと触れた。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.91741406917572,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 6,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 8,
+      "chunk_id": "pchunk_000836",
+      "raw_chunk_id": "pchunk_000836",
+      "normalized_chunk_id": "pchunk_000836",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑮　極秘：帝国崩壊報告書",
+      "paragraph_index": null,
+      "text": "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。\n皇帝、所在不明。”",
+      "context_units": [
+        {
+          "text": "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "皇帝、所在不明。”",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.913948237895966,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 8,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    }
+  ],
+  "selected_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00018",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "text": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+      "context_score": 14,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "静域の室",
+        "廃都圏地下第七区画に封印施設",
+        "を設置",
+        "封印",
+        "施設",
+        "設置"
+      ]
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 1,
+      "chunk_id": "pchunk_000881",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "text": "所在は機密扱いとし、記録上は“実験区画崩落に伴う消失”として偽装。",
+      "context_score": 2,
+      "context_labels": [
+        "top1_retrieved_chunk"
+      ],
+      "match_words": [],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 2,
+      "chunk_id": "pchunk_000884",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "text": "しかしロゼッタとの同調は検出されず、封印の効果は“限定的安定”を示した。",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match",
+        "top3_retrieved_chunk"
+      ],
+      "match_words": [
+        "封印"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 2,
+      "chunk_id": "pchunk_000884",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "text": "封印後 11 日目より、帝国内部で因子保持兵の暴走事例が発生。",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match",
+        "top3_retrieved_chunk"
+      ],
+      "match_words": [
+        "封印"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 3,
+      "chunk_id": "pchunk_000856",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "text": "〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match",
+        "top3_retrieved_chunk"
+      ],
+      "match_words": [
+        "封印"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 7,
+      "chunk_id": "pchunk_000890",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+      "text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match"
+      ],
+      "match_words": [
+        "封印",
+        "禁忌"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    }
+  ],
+  "retrieval_status": {
+    "has_vector_hit": true,
+    "has_kg_hit": false,
+    "kg_matched_nodes": 0,
+    "kg_neighbor_edges": 0,
+    "kg_related_chunks": 0,
+    "both_vector_and_kg_hits": 0,
+    "merged_candidates": 8
+  },
+  "extract_note": {
+    "purpose": "Extract useful context units for Phase3 prose generation. This step does not judge whether the unresolved mention is solved.",
+    "main_inputs": [
+      "story_bible_evidence",
+      "retrieved_topk"
+    ],
+    "not_claim_verification": true
+  },
+  "counts": {
+    "story_bible_context_units": 1,
+    "retrieved_context_results": 8,
+    "selected_context_units": 6
+  },
+  "status": "success"
+}

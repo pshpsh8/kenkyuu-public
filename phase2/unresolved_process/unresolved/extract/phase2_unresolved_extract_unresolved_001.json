@@ -1,0 +1,621 @@
+{
+  "phase": "phase2-unresolved-1-2-extract",
+  "source_stage": "phase2-unresolved-1-1-retrieve",
+  "unresolved_id": "unresolved_001",
+  "unresolved_text": "あるもの",
+  "source_retrieve_file": "phase2_unresolved_retrieve_unresolved_001.json",
+  "retrieval_method": "vector_plus_kg_for_unresolved",
+  "query_text": "あるもの 廃都市を一人の男が　”あるもの”　を探してさまよっていた",
+  "query_info": {
+    "claim_text": "廃都市を一人の男が　”あるもの”　を探してさまよっていた",
+    "subject": "あるもの",
+    "predicate": "",
+    "object": "",
+    "item_type": "unresolved",
+    "subtype": "story_bible_unresolved",
+    "verification_focus": "retrieve_unresolved_context",
+    "focus_hints": [],
+    "event_hints": [],
+    "query_parts": [
+      "あるもの",
+      "廃都市を一人の男が　”あるもの”　を探してさまよっていた"
+    ]
+  },
+  "story_bible_evidence": [
+    {
+      "chunk_id": "chunk_00002",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "序章　崩壊都市に咲く深紅",
+      "text": "廃都市を一人の男が　”あるもの”　を探してさまよっていた"
+    }
+  ],
+  "story_bible_evidence_text": "廃都市を一人の男が　”あるもの”　を探してさまよっていた",
+  "story_bible_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00002",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "序章　崩壊都市に咲く深紅",
+      "text": "廃都市を一人の男が　”あるもの”　を探してさまよっていた",
+      "context_score": 12,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "あるもの",
+        "廃都市を一人の男が",
+        "を探してさまよっていた",
+        "探して"
+      ]
+    }
+  ],
+  "retrieved_context_results": [
+    {
+      "rank": 1,
+      "chunk_id": "pchunk_000025",
+      "raw_chunk_id": "pchunk_000025",
+      "normalized_chunk_id": "pchunk_000025",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "かつて大陸全体が熱狂した　”剣闘士”　ある事件においてそれは人々の記憶から消えていった\n存在自体が伝説になったころ、廃都市を一人の男が　”あるもの”　を探してさまよっていた\n果たして彼の目的は？　伝説の存在と言われた　”剣闘士”　が今蘇る",
+      "context_units": [
+        {
+          "text": "存在自体が伝説になったころ、廃都市を一人の男が　”あるもの”　を探してさまよっていた",
+          "context_score": 11,
+          "context_labels": [
+            "unresolved_text_match",
+            "evidence_keyword_match",
+            "context_hint_match",
+            "top1_retrieved_chunk"
+          ],
+          "match_words": [
+            "あるもの",
+            "廃都市を一人の男が",
+            "を探してさまよっていた",
+            "探して"
+          ]
+        },
+        {
+          "text": "かつて大陸全体が熱狂した　”剣闘士”　ある事件においてそれは人々の記憶から消えていった",
+          "context_score": 3,
+          "context_labels": [
+            "context_hint_match",
+            "top1_retrieved_chunk"
+          ],
+          "match_words": [
+            "記憶"
+          ]
+        },
+        {
+          "text": "果たして彼の目的は？　伝説の存在と言われた　”剣闘士”　が今蘇る",
+          "context_score": 2,
+          "context_labels": [
+            "top1_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 11,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 21.28157111644745,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 1,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 2,
+      "chunk_id": "pchunk_000074",
+      "raw_chunk_id": "pchunk_000074",
+      "normalized_chunk_id": "pchunk_000074",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "廃都市の奥で、古い機械の唸りが目覚める。\nまるでロゼッタという“紅”を嗅ぎつけた獣のように。",
+      "context_units": [
+        {
+          "text": "廃都市の奥で、古い機械の唸りが目覚める。",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match",
+            "top3_retrieved_chunk"
+          ],
+          "match_words": [
+            "目覚める"
+          ]
+        },
+        {
+          "text": "まるでロゼッタという“紅”を嗅ぎつけた獣のように。",
+          "context_score": 1,
+          "context_labels": [
+            "top3_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 2,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.922937273979187,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 2,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 4,
+      "chunk_id": "pchunk_000029",
+      "raw_chunk_id": "pchunk_000029",
+      "normalized_chunk_id": "pchunk_000029",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "古代文明の遺産であり　“禁忌の棺桶”。\nこの崩れた都市の奥で、長い眠りについていたそれが――今日、息を吹き返す。",
+      "context_units": [
+        {
+          "text": "古代文明の遺産であり　“禁忌の棺桶”。",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match"
+          ],
+          "match_words": [
+            "禁忌",
+            "棺桶"
+          ]
+        }
+      ],
+      "best_context_score": 2,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.919100403785706,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 4,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 3,
+      "chunk_id": "pchunk_000908",
+      "raw_chunk_id": "pchunk_000908",
+      "normalized_chunk_id": "pchunk_000908",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑰　絶対者",
+      "paragraph_index": null,
+      "text": "次の瞬間、廃ビルの影から“それ”が姿を現した。",
+      "context_units": [
+        {
+          "text": "次の瞬間、廃ビルの影から“それ”が姿を現した。",
+          "context_score": 1,
+          "context_labels": [
+            "top3_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 1,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.919496059417725,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 3,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 7,
+      "chunk_id": "pchunk_000166",
+      "raw_chunk_id": "pchunk_000166",
+      "normalized_chunk_id": "pchunk_000166",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "ロゼッタの記憶の断片は、まだすべて繋がってはいなかった。\nしかし、その向こうで“真実”がこちらをじっと見つめている。",
+      "context_units": [
+        {
+          "text": "しかし、その向こうで“真実”がこちらをじっと見つめている。",
+          "context_score": 1,
+          "context_labels": [
+            "context_hint_match"
+          ],
+          "match_words": [
+            "真実"
+          ]
+        },
+        {
+          "text": "ロゼッタの記憶の断片は、まだすべて繋がってはいなかった。",
+          "context_score": 1,
+          "context_labels": [
+            "context_hint_match"
+          ],
+          "match_words": [
+            "記憶"
+          ]
+        }
+      ],
+      "best_context_score": 1,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.91656196117401,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 7,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 5,
+      "chunk_id": "pchunk_000320",
+      "raw_chunk_id": "pchunk_000320",
+      "normalized_chunk_id": "pchunk_000320",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー④　心を持つもの",
+      "paragraph_index": null,
+      "text": "二人は再び闇の奥へ駆け出した。\n廃線地下道は、果てしない迷路のように続いていく。\nその先で何が待ち受けているのか、誰も知らない。",
+      "context_units": [
+        {
+          "text": "廃線地下道は、果てしない迷路のように続いていく。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "その先で何が待ち受けているのか、誰も知らない。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "二人は再び闇の奥へ駆け出した。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.918364882469177,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 5,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 6,
+      "chunk_id": "pchunk_000122",
+      "raw_chunk_id": "pchunk_000122",
+      "normalized_chunk_id": "pchunk_000122",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "階段を駆け上がり、廃ビルの別区画に滑り込んだ瞬間——\nロゼッタの視界に、突如として“ノイズ”が走った。",
+      "context_units": [
+        {
+          "text": "階段を駆け上がり、廃ビルの別区画に滑り込んだ瞬間——",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "ロゼッタの視界に、突如として“ノイズ”が走った。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.91674280166626,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 6,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 8,
+      "chunk_id": "pchunk_001492",
+      "raw_chunk_id": "pchunk_001492",
+      "normalized_chunk_id": "pchunk_001492",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー最終話　運命の歯車",
+      "paragraph_index": null,
+      "text": "２つの影が廃都市の向こうに消えていった",
+      "context_units": [
+        {
+          "text": "２つの影が廃都市の向こうに消えていった",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.91574227809906,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 8,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    }
+  ],
+  "selected_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00002",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "序章　崩壊都市に咲く深紅",
+      "text": "廃都市を一人の男が　”あるもの”　を探してさまよっていた",
+      "context_score": 12,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "あるもの",
+        "廃都市を一人の男が",
+        "を探してさまよっていた",
+        "探して"
+      ]
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 1,
+      "chunk_id": "pchunk_000025",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "text": "存在自体が伝説になったころ、廃都市を一人の男が　”あるもの”　を探してさまよっていた",
+      "context_score": 11,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "top1_retrieved_chunk"
+      ],
+      "match_words": [
+        "あるもの",
+        "廃都市を一人の男が",
+        "を探してさまよっていた",
+        "探して"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 1,
+      "chunk_id": "pchunk_000025",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "text": "かつて大陸全体が熱狂した　”剣闘士”　ある事件においてそれは人々の記憶から消えていった",
+      "context_score": 3,
+      "context_labels": [
+        "context_hint_match",
+        "top1_retrieved_chunk"
+      ],
+      "match_words": [
+        "記憶"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 1,
+      "chunk_id": "pchunk_000025",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "text": "果たして彼の目的は？　伝説の存在と言われた　”剣闘士”　が今蘇る",
+      "context_score": 2,
+      "context_labels": [
+        "top1_retrieved_chunk"
+      ],
+      "match_words": [],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 2,
+      "chunk_id": "pchunk_000074",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "text": "廃都市の奥で、古い機械の唸りが目覚める。",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match",
+        "top3_retrieved_chunk"
+      ],
+      "match_words": [
+        "目覚める"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 4,
+      "chunk_id": "pchunk_000029",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "text": "古代文明の遺産であり　“禁忌の棺桶”。",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match"
+      ],
+      "match_words": [
+        "禁忌",
+        "棺桶"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 7,
+      "chunk_id": "pchunk_000166",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "text": "しかし、その向こうで“真実”がこちらをじっと見つめている。",
+      "context_score": 1,
+      "context_labels": [
+        "context_hint_match"
+      ],
+      "match_words": [
+        "真実"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 7,
+      "chunk_id": "pchunk_000166",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "text": "ロゼッタの記憶の断片は、まだすべて繋がってはいなかった。",
+      "context_score": 1,
+      "context_labels": [
+        "context_hint_match"
+      ],
+      "match_words": [
+        "記憶"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    }
+  ],
+  "retrieval_status": {
+    "has_vector_hit": true,
+    "has_kg_hit": false,
+    "kg_matched_nodes": 0,
+    "kg_neighbor_edges": 0,
+    "kg_related_chunks": 0,
+    "both_vector_and_kg_hits": 0,
+    "merged_candidates": 8
+  },
+  "extract_note": {
+    "purpose": "Extract useful context units for Phase3 prose generation. This step does not judge whether the unresolved mention is solved.",
+    "main_inputs": [
+      "story_bible_evidence",
+      "retrieved_topk"
+    ],
+    "not_claim_verification": true
+  },
+  "counts": {
+    "story_bible_context_units": 1,
+    "retrieved_context_results": 8,
+    "selected_context_units": 8
+  },
+  "status": "success"
+}

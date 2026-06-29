@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"/>
+  <title>KG Core Visualization</title>
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+    #mynetwork { width: 100vw; height: 100vh; border: 1px solid #ddd; }
+    .panel {
+      position: fixed; top: 10px; left: 10px; z-index: 10;
+      background: rgba(255,255,255,0.92); padding: 10px 12px;
+      border: 1px solid #ddd; border-radius: 8px;
+      font-size: 13px;
+    }
+    .panel b { display:block; margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <b>KG Core</b>
+    nodes: 17<br/>
+    edges: 21<br/>
+    操作: ドラッグ / ホイール拡大縮小
+  </div>
+  <div id="mynetwork"></div>
+
+  <script>
+    const nodes = new vis.DataSet([{"id": "world", "label": "StoryWorld", "title": "World : world", "group": "World"}, {"id": "char_383fb29da2", "label": "ロゼッタ", "title": "Character : char_383fb29da2", "group": "Character"}, {"id": "char_ae09e75256", "label": "ホーゲル", "title": "Character : char_ae09e75256", "group": "Character"}, {"id": "char_bf2c13bc11", "label": "皇帝", "title": "Character : char_bf2c13bc11", "group": "Character"}, {"id": "org_827f50dfd9", "label": "帝国", "title": "Organization : org_827f50dfd9", "group": "Organization"}, {"id": "event_000", "label": "人類が宇宙へと旅立った。", "title": "Event : event_000", "group": "Event"}, {"id": "event_001", "label": "人類は自らを「地球の子」と呼ぶことをやめた。", "title": "Event : event_001", "group": "Event"}, {"id": "event_002", "label": "人類は遺伝子を編み替え、肉体を鍛え、精神を拡張した。", "title": "Event : event_002", "group": "Event"}, {"id": "event_003", "label": "人類はテラフォームを行った。", "title": "Event : event_003", "group": "Event"}, {"id": "event_004", "label": "ロゼッタが目を覚ました。", "title": "Event : event_004", "group": "Event"}, {"id": "event_005", "label": "ロゼッタがホーゲルと出会った。", "title": "Event : event_005", "group": "Event"}, {"id": "event_006", "label": "ロゼッタが機械化剣闘士として戦うことになった。", "title": "Event : event_006", "group": "Event"}, {"id": "event_007", "label": "ロゼッタが皇帝と対峙した。", "title": "Event : event_007", "group": "Event"}, {"id": "event_008", "label": "ロゼッタが皇帝に捕まった。", "title": "Event : event_008", "group": "Event"}, {"id": "rule_000", "label": "人類は遺伝子を編み替え、肉体を鍛え、精神を拡張することができる。", "title": "WorldRule : rule_000", "group": "WorldRule"}, {"id": "rule_001", "label": "機械化剣闘士は、肉体を完全機械化し、神経を人工シナプスに置き換えることができる。", "title": "WorldRule : rule_001", "group": "WorldRule"}, {"id": "rule_002", "label": "スパルタカスプログラムは、反乱の指揮者としての資質を選別する計画である。", "title": "WorldRule : rule_002", "group": "WorldRule"}]);
+    const edges = new vis.DataSet([{"from": "char_383fb29da2", "to": "event_004", "label": "participates_in", "arrows": "to", "font": {"align": "middle"}}, {"from": "char_383fb29da2", "to": "event_005", "label": "participates_in", "arrows": "to", "font": {"align": "middle"}}, {"from": "char_ae09e75256", "to": "event_005", "label": "participates_in", "arrows": "to", "font": {"align": "middle"}}, {"from": "char_383fb29da2", "to": "event_006", "label": "participates_in", "arrows": "to", "font": {"align": "middle"}}, {"from": "char_383fb29da2", "to": "event_007", "label": "participates_in", "arrows": "to", "font": {"align": "middle"}}, {"from": "char_bf2c13bc11", "to": "event_007", "label": "participates_in", "arrows": "to", "font": {"align": "middle"}}, {"from": "char_383fb29da2", "to": "event_008", "label": "participates_in", "arrows": "to", "font": {"align": "middle"}}, {"from": "char_bf2c13bc11", "to": "event_008", "label": "participates_in", "arrows": "to", "font": {"align": "middle"}}, {"from": "event_000", "to": "event_001", "label": "next_event", "arrows": "to", "font": {"align": "middle"}}, {"from": "event_001", "to": "event_002", "label": "next_event", "arrows": "to", "font": {"align": "middle"}}, {"from": "event_002", "to": "event_003", "label": "next_event", "arrows": "to", "font": {"align": "middle"}}, {"from": "event_003", "to": "event_004", "label": "next_event", "arrows": "to", "font": {"align": "middle"}}, {"from": "event_004", "to": "event_005", "label": "next_event", "arrows": "to", "font": {"align": "middle"}}, {"from": "event_005", "to": "event_006", "label": "next_event", "arrows": "to", "font": {"align": "middle"}}, {"from": "event_006", "to": "event_007", "label": "next_event", "arrows": "to", "font": {"align": "middle"}}, {"from": "event_007", "to": "event_008", "label": "next_event", "arrows": "to", "font": {"align": "middle"}}, {"from": "char_383fb29da2", "to": "char_ae09e75256", "label": "ally", "arrows": "to", "font": {"align": "middle"}}, {"from": "char_bf2c13bc11", "to": "char_383fb29da2", "label": "authority", "arrows": "to", "font": {"align": "middle"}}, {"from": "world", "to": "rule_000", "label": "constrained_by", "arrows": "to", "font": {"align": "middle"}}, {"from": "world", "to": "rule_001", "label": "constrained_by", "arrows": "to", "font": {"align": "middle"}}, {"from": "world", "to": "rule_002", "label": "constrained_by", "arrows": "to", "font": {"align": "middle"}}]);
+
+    const container = document.getElementById("mynetwork");
+    const data = { nodes, edges };
+
+    const options = {
+      interaction: {
+        hover: true,
+        tooltipDelay: 50,
+      },
+      physics: {
+        enabled: true,
+        stabilization: { iterations: 200 },
+      },
+      nodes: {
+        shape: "dot",
+        size: 14,
+        font: { size: 16 },
+      },
+      edges: {
+        smooth: true,
+        font: { size: 12 },
+      },
+      groups: {
+        Character: {},
+        Event: {},
+        Organization: {},
+        WorldRule: {},
+        World: {}
+      }
+    };
+
+    const network = new vis.Network(container, data, options);
+  </script>
+</body>
+</html>

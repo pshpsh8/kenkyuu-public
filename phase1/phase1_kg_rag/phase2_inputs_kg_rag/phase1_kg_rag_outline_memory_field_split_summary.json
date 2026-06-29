@@ -1,0 +1,65 @@
+{
+  "phase": "phase1-kg-rag-outline-memory-field-split-summary",
+  "source_stage": "phase1-kg-rag-evidence-based-memory-for-outline",
+  "input_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_kg_rag\\outputs_evidence_based_memory\\phase1_kg_rag_evidence_based_memory_for_outline.json",
+  "total_required_memory": 205,
+  "strong_memory": 147,
+  "weak_memory": 58,
+  "records_without_selected_evidence_texts": 0,
+  "records_without_evidence_chunks": 0,
+  "total_evidence_chunks": 334,
+  "required_fields": [
+    "memory_id",
+    "item_type",
+    "memory_strength",
+    "outline_usage",
+    "memory_text",
+    "selected_evidence_texts",
+    "evidence_chunks"
+  ],
+  "note": "Required memory keeps only prompt-ready fields for Phase2 outline generation. Evidence summary, confidence, source identifiers, retrieval method, full selected evidence, KG match reasons, and other trace/debug information are stored in the non-required file.",
+  "item_type_breakdown": {
+    "character": {
+      "total": 38,
+      "strong": 36,
+      "weak": 2
+    },
+    "organization": {
+      "total": 13,
+      "strong": 12,
+      "weak": 1
+    },
+    "term": {
+      "total": 66,
+      "strong": 62,
+      "weak": 4
+    },
+    "relation": {
+      "total": 22,
+      "strong": 12,
+      "weak": 10
+    },
+    "event": {
+      "total": 47,
+      "strong": 10,
+      "weak": 37
+    },
+    "unresolved": {
+      "total": 0,
+      "strong": 0,
+      "weak": 0
+    },
+    "world_constraint": {
+      "total": 19,
+      "strong": 15,
+      "weak": 4
+    },
+    "other": {
+      "total": 0,
+      "strong": 0,
+      "weak": 0
+    }
+  },
+  "output_required_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_kg_rag\\phase2_inputs_kg_rag\\phase1_kg_rag_outline_memory_required.json",
+  "output_non_required_path": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_kg_rag\\phase2_inputs_kg_rag\\phase1_kg_rag_outline_memory_non_required.json"
+}

@@ -1,0 +1,28 @@
+{
+  "phase": "phase3",
+  "task": "prompt_building",
+  "condition": "C",
+  "run_id": "run_001",
+  "config_path": "phase3\\config\\phase3_config_C.json",
+  "story_state_path": "D:\\VS code\\code\\kenkyuu pshpsh8\\phase3\\outputs\\C\\run_001\\story_state\\story_state_after_ch_01.json",
+  "story_state_type": "story_state_after_ch_01",
+  "built_prompts": [
+    {
+      "chapter_id": "ch_02",
+      "outline_unit_id": "ch_02",
+      "chapter_index": 2,
+      "prompt_path": "D:\\VS code\\code\\kenkyuu pshpsh8\\phase3\\prompts\\chapter_prompts\\ch_02_prompt.txt",
+      "prompt_length_chars": 58871,
+      "story_state_type": "story_state_after_ch_01",
+      "final_chapter_title_before_generation": null
+    }
+  ],
+  "notes": [
+    "This script only builds prompts. It does not call the LLM.",
+    "For real sequential generation, build ch_01 prompt first, generate ch_01, update story_state, then build ch_02 prompt.",
+    "This prompt uses compressed representations of Story Bible, memory, and unresolved context.",
+    "Compression is for prompt readability, not for deleting source material from the Phase3 packages.",
+    "Weak memory remains detail-only and must not drive main events.",
+    "Unresolved context remains optional and must not be forced or resolved without support."
+  ]
+}

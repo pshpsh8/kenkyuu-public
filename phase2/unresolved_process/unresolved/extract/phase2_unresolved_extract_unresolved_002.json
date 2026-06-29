@@ -1,0 +1,598 @@
+{
+  "phase": "phase2-unresolved-1-2-extract",
+  "source_stage": "phase2-unresolved-1-1-retrieve",
+  "unresolved_id": "unresolved_002",
+  "unresolved_text": "赤髪の少女",
+  "source_retrieve_file": "phase2_unresolved_retrieve_unresolved_002.json",
+  "retrieval_method": "vector_plus_kg_for_unresolved",
+  "query_text": "赤髪の少女 まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+  "query_info": {
+    "claim_text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+    "subject": "赤髪の少女",
+    "predicate": "",
+    "object": "",
+    "item_type": "unresolved",
+    "subtype": "story_bible_unresolved",
+    "verification_focus": "retrieve_unresolved_context",
+    "focus_hints": [],
+    "event_hints": [],
+    "query_parts": [
+      "赤髪の少女",
+      "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。"
+    ]
+  },
+  "story_bible_evidence": [
+    {
+      "chunk_id": "chunk_00003",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章　廃都市からの逃走",
+      "text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。"
+    }
+  ],
+  "story_bible_evidence_text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+  "story_bible_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00003",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章　廃都市からの逃走",
+      "text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+      "context_score": 13,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "赤髪の少女",
+        "を識別して追跡しているかのように光が収束する",
+        "識別",
+        "追跡",
+        "収束"
+      ]
+    }
+  ],
+  "retrieved_context_results": [
+    {
+      "rank": 1,
+      "chunk_id": "pchunk_000115",
+      "raw_chunk_id": "pchunk_000115",
+      "normalized_chunk_id": "pchunk_000115",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+      "context_units": [
+        {
+          "text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+          "context_score": 12,
+          "context_labels": [
+            "unresolved_text_match",
+            "evidence_keyword_match",
+            "context_hint_match",
+            "top1_retrieved_chunk"
+          ],
+          "match_words": [
+            "赤髪の少女",
+            "を識別して追跡しているかのように光が収束する",
+            "識別",
+            "追跡",
+            "収束"
+          ]
+        }
+      ],
+      "best_context_score": 12,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 21.32789757490158,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 1,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 2,
+      "chunk_id": "pchunk_001247",
+      "raw_chunk_id": "pchunk_001247",
+      "normalized_chunk_id": "pchunk_001247",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉓　皇帝から覇王へ",
+      "paragraph_index": null,
+      "text": "まるで長く放置していた“封印された箱”を開けるような声だった。\n皇帝の身体表面に走るラインが逆流し、深紅から“光を吸い込む黒”へと反転。\n脊髄に沿って幾何学装甲が展開し、まるで闇が装甲を纏うように形状が膨張する",
+      "context_units": [
+        {
+          "text": "まるで長く放置していた“封印された箱”を開けるような声だった。",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match",
+            "top3_retrieved_chunk"
+          ],
+          "match_words": [
+            "封印"
+          ]
+        },
+        {
+          "text": "皇帝の身体表面に走るラインが逆流し、深紅から“光を吸い込む黒”へと反転。",
+          "context_score": 1,
+          "context_labels": [
+            "top3_retrieved_chunk"
+          ],
+          "match_words": []
+        },
+        {
+          "text": "脊髄に沿って幾何学装甲が展開し、まるで闇が装甲を纏うように形状が膨張する",
+          "context_score": 1,
+          "context_labels": [
+            "top3_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 2,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.967170624732972,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 2,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 3,
+      "chunk_id": "pchunk_000074",
+      "raw_chunk_id": "pchunk_000074",
+      "normalized_chunk_id": "pchunk_000074",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "廃都市の奥で、古い機械の唸りが目覚める。\nまるでロゼッタという“紅”を嗅ぎつけた獣のように。",
+      "context_units": [
+        {
+          "text": "廃都市の奥で、古い機械の唸りが目覚める。",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match",
+            "top3_retrieved_chunk"
+          ],
+          "match_words": [
+            "目覚める"
+          ]
+        },
+        {
+          "text": "まるでロゼッタという“紅”を嗅ぎつけた獣のように。",
+          "context_score": 1,
+          "context_labels": [
+            "top3_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 2,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.958192138671876,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 3,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 7,
+      "chunk_id": "pchunk_000312",
+      "raw_chunk_id": "pchunk_000312",
+      "normalized_chunk_id": "pchunk_000312",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー④　心を持つもの",
+      "paragraph_index": null,
+      "text": "追撃者の影が崩落孔から飛び降りてきた。\n赤い単眼レンズを持つ黒い強化兵。\nその姿を見た瞬間、ロゼッタの内部記憶が再びフラッシュする。",
+      "context_units": [
+        {
+          "text": "その姿を見た瞬間、ロゼッタの内部記憶が再びフラッシュする。",
+          "context_score": 1,
+          "context_labels": [
+            "context_hint_match"
+          ],
+          "match_words": [
+            "記憶"
+          ]
+        },
+        {
+          "text": "追撃者の影が崩落孔から飛び降りてきた。",
+          "context_score": 1,
+          "context_labels": [
+            "context_hint_match"
+          ],
+          "match_words": [
+            "降りてきた"
+          ]
+        },
+        {
+          "text": "赤い単眼レンズを持つ黒い強化兵。",
+          "context_score": 1,
+          "context_labels": [
+            "context_hint_match"
+          ],
+          "match_words": [
+            "黒い"
+          ]
+        }
+      ],
+      "best_context_score": 1,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.942932963371277,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 7,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 4,
+      "chunk_id": "pchunk_001225",
+      "raw_chunk_id": "pchunk_001225",
+      "normalized_chunk_id": "pchunk_001225",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉒　皇帝の威光",
+      "paragraph_index": null,
+      "text": "黒剣が、まるで闇夜の爪のように地面を走り、\n一瞬でロゼッタの足を薙ぎ払う。",
+      "context_units": [
+        {
+          "text": "黒剣が、まるで闇夜の爪のように地面を走り、",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "一瞬でロゼッタの足を薙ぎ払う。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.956760256290437,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 4,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 5,
+      "chunk_id": "pchunk_001203",
+      "raw_chunk_id": "pchunk_001203",
+      "normalized_chunk_id": "pchunk_001203",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉒　皇帝の威光",
+      "paragraph_index": null,
+      "text": "空気は振動し、廃都市の割れたガラスが微かに泣き声のような音を立てる。\n光は皇帝の輪郭に触れた途端、吸い込まれたように鈍く沈みこみ、まるで彼の“影”がこの場所のすべてを優先的に支配しているかのようだった。",
+      "context_units": [
+        {
+          "text": "光は皇帝の輪郭に触れた途端、吸い込まれたように鈍く沈みこみ、まるで彼の“影”がこの場所のすべてを優先的に支配しているかのようだった。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "空気は振動し、廃都市の割れたガラスが微かに泣き声のような音を立てる。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.954427807331086,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 5,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 6,
+      "chunk_id": "pchunk_000673",
+      "raw_chunk_id": "pchunk_000673",
+      "normalized_chunk_id": "pchunk_000673",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑫　スパルタカス・プログラム",
+      "paragraph_index": null,
+      "text": "首を断ち切られながらも黒龍兵が、まだ動いている。\nまるで動いている限り闘う”剣闘士”のように\n胴体部分の手・傷ついた脚は動き、\n断たれた頭部は赤い光点だけがまるで怒りのように輝いていた。",
+      "context_units": [
+        {
+          "text": "断たれた頭部は赤い光点だけがまるで怒りのように輝いていた。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "首を断ち切られながらも黒龍兵が、まだ動いている。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "まるで動いている限り闘う”剣闘士”のように",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.952650933265687,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 6,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 8,
+      "chunk_id": "pchunk_000610",
+      "raw_chunk_id": "pchunk_000610",
+      "normalized_chunk_id": "pchunk_000610",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑪　激突",
+      "paragraph_index": null,
+      "text": "黒龍特化異能兵の首が、カク、とロゼッタの方向へ傾いた。\n赤い光点、彼女の胸部を正確に狙い続ける。",
+      "context_units": [
+        {
+          "text": "黒龍特化異能兵の首が、カク、とロゼッタの方向へ傾いた。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "赤い光点、彼女の胸部を正確に狙い続ける。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.93804383277893,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 8,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    }
+  ],
+  "selected_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00003",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章　廃都市からの逃走",
+      "text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+      "context_score": 13,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "赤髪の少女",
+        "を識別して追跡しているかのように光が収束する",
+        "識別",
+        "追跡",
+        "収束"
+      ]
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 2,
+      "chunk_id": "pchunk_001247",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉓　皇帝から覇王へ",
+      "text": "まるで長く放置していた“封印された箱”を開けるような声だった。",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match",
+        "top3_retrieved_chunk"
+      ],
+      "match_words": [
+        "封印"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 3,
+      "chunk_id": "pchunk_000074",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "text": "廃都市の奥で、古い機械の唸りが目覚める。",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match",
+        "top3_retrieved_chunk"
+      ],
+      "match_words": [
+        "目覚める"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 7,
+      "chunk_id": "pchunk_000312",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー④　心を持つもの",
+      "text": "その姿を見た瞬間、ロゼッタの内部記憶が再びフラッシュする。",
+      "context_score": 1,
+      "context_labels": [
+        "context_hint_match"
+      ],
+      "match_words": [
+        "記憶"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 7,
+      "chunk_id": "pchunk_000312",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー④　心を持つもの",
+      "text": "追撃者の影が崩落孔から飛び降りてきた。",
+      "context_score": 1,
+      "context_labels": [
+        "context_hint_match"
+      ],
+      "match_words": [
+        "降りてきた"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 7,
+      "chunk_id": "pchunk_000312",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー④　心を持つもの",
+      "text": "赤い単眼レンズを持つ黒い強化兵。",
+      "context_score": 1,
+      "context_labels": [
+        "context_hint_match"
+      ],
+      "match_words": [
+        "黒い"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    }
+  ],
+  "retrieval_status": {
+    "has_vector_hit": true,
+    "has_kg_hit": false,
+    "kg_matched_nodes": 0,
+    "kg_neighbor_edges": 0,
+    "kg_related_chunks": 0,
+    "both_vector_and_kg_hits": 0,
+    "merged_candidates": 8
+  },
+  "extract_note": {
+    "purpose": "Extract useful context units for Phase3 prose generation. This step does not judge whether the unresolved mention is solved.",
+    "main_inputs": [
+      "story_bible_evidence",
+      "retrieved_topk"
+    ],
+    "not_claim_verification": true
+  },
+  "counts": {
+    "story_bible_context_units": 1,
+    "retrieved_context_results": 8,
+    "selected_context_units": 6
+  },
+  "status": "success"
+}

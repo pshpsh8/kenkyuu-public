@@ -1,0 +1,1937 @@
+{
+  "unresolved_id": "unresolved_004",
+  "unresolved_text": "《ジャンク・ダーツ》",
+  "item_id": "unresolved_004",
+  "item_type": "unresolved",
+  "subtype": "story_bible_unresolved",
+  "verification_focus": "retrieve_unresolved_context",
+  "story_bible_evidence": [
+    {
+      "chunk_id": "chunk_00010",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー⑧　死線",
+      "text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。"
+    }
+  ],
+  "story_bible_evidence_text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。",
+  "original_item": {
+    "mention": "《ジャンク・ダーツ》",
+    "evidence": [
+      {
+        "chunk_id": "chunk_00010",
+        "chapter": "第１章　廃都市脱出編",
+        "title": "第１章ー⑧　死線",
+        "text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。"
+      }
+    ]
+  },
+  "query_text": "《ジャンク・ダーツ》 ロゼッタが《ジャンク・ダーツ》を投げ込む。",
+  "query_info": {
+    "claim_text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。",
+    "subject": "《ジャンク・ダーツ》",
+    "predicate": "",
+    "object": "",
+    "item_type": "unresolved",
+    "subtype": "story_bible_unresolved",
+    "verification_focus": "retrieve_unresolved_context",
+    "focus_hints": [],
+    "event_hints": [],
+    "query_parts": [
+      "《ジャンク・ダーツ》",
+      "ロゼッタが《ジャンク・ダーツ》を投げ込む。"
+    ]
+  },
+  "retrieval_method": "vector_plus_kg_for_unresolved",
+  "evidence_attachment_note": {
+    "purpose": "Attach relevant source text for unresolved mentions. This step does not judge whether the unresolved mention is solved.",
+    "use_in_next_step": "The next extract step should mainly use story_bible_evidence and retrieved_topk.",
+    "kg_match_required": false
+  },
+  "vector_candidates": [
+    {
+      "faiss_index": 434,
+      "vector_rank": 1,
+      "score_raw": 0.9802331328392029,
+      "score_bonus": 0.3400000000000001,
+      "score_final": 1.320233132839203,
+      "vector_score_final": 1.320233132839203,
+      "chunk_id": "pchunk_000435",
+      "raw_chunk_id": "pchunk_000435",
+      "normalized_chunk_id": "pchunk_000435",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "faiss_index": 403,
+      "vector_rank": 2,
+      "score_raw": 0.9248916506767273,
+      "score_bonus": 0.28,
+      "score_final": 1.2048916506767273,
+      "vector_score_final": 1.2048916506767273,
+      "chunk_id": "pchunk_000404",
+      "raw_chunk_id": "pchunk_000404",
+      "normalized_chunk_id": "pchunk_000404",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑦　“生きる”ための刃",
+      "paragraph_index": null,
+      "text": "「最後は《ジャンク・ダーツ》だ」",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "faiss_index": 435,
+      "vector_rank": 3,
+      "score_raw": 0.9105616211891174,
+      "score_bonus": 0.28,
+      "score_final": 1.1905616211891175,
+      "vector_score_final": 1.1905616211891175,
+      "chunk_id": "pchunk_000436",
+      "raw_chunk_id": "pchunk_000436",
+      "normalized_chunk_id": "pchunk_000436",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "《ジャンク・ダーツ》は見事に赤外線センサーに当たり、わずかに敵のセンサーが乱れた。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "faiss_index": 438,
+      "vector_rank": 4,
+      "score_raw": 0.919141411781311,
+      "score_bonus": 0.03,
+      "score_final": 0.9491414117813111,
+      "vector_score_final": 0.9491414117813111,
+      "chunk_id": "pchunk_000439",
+      "raw_chunk_id": "pchunk_000439",
+      "normalized_chunk_id": "pchunk_000439",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "ロゼッタが飛び出す。スクラップ・ブレードを構える。\n義手が重い――だが、足はまだ速い。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "faiss_index": 432,
+      "vector_rank": 5,
+      "score_raw": 0.9234263896942139,
+      "score_bonus": 0.0,
+      "score_final": 0.9234263896942139,
+      "vector_score_final": 0.9234263896942139,
+      "chunk_id": "pchunk_000433",
+      "raw_chunk_id": "pchunk_000433",
+      "normalized_chunk_id": "pchunk_000433",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "高架下へ《ドラグネット》が降りてきた瞬間、",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "faiss_index": 805,
+      "vector_rank": 6,
+      "score_raw": 0.9209040403366089,
+      "score_bonus": 0.0,
+      "score_final": 0.9209040403366089,
+      "vector_score_final": 0.9209040403366089,
+      "chunk_id": "pchunk_000806",
+      "raw_chunk_id": "pchunk_000806",
+      "normalized_chunk_id": "pchunk_000806",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑮　極秘：帝国崩壊報告書",
+      "paragraph_index": null,
+      "text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。\nロゼッタの義眼が微かに光を宿した。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "faiss_index": 174,
+      "vector_rank": 7,
+      "score_raw": 0.9183756709098816,
+      "score_bonus": 0.0,
+      "score_final": 0.9183756709098816,
+      "vector_score_final": 0.9183756709098816,
+      "chunk_id": "pchunk_000175",
+      "raw_chunk_id": "pchunk_000175",
+      "normalized_chunk_id": "pchunk_000175",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー②　黒竜部隊の初戦闘",
+      "paragraph_index": null,
+      "text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "faiss_index": 314,
+      "vector_rank": 8,
+      "score_raw": 0.9153422713279724,
+      "score_bonus": 0.0,
+      "score_final": 0.9153422713279724,
+      "vector_score_final": 0.9153422713279724,
+      "chunk_id": "pchunk_000315",
+      "raw_chunk_id": "pchunk_000315",
+      "normalized_chunk_id": "pchunk_000315",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー④　心を持つもの",
+      "paragraph_index": null,
+      "text": "ロゼッタの呟きは、黒龍兵の無機質な振動音にかき消された。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    }
+  ],
+  "vector_candidate_pool_size": 24,
+  "kg_matched_nodes": [
+    {
+      "node_id": "term_24764e42c3",
+      "node_type": "Concept",
+      "name": "ジャンク・ダーツ",
+      "description": "物語内の固有概念・用語",
+      "source_category": "terms",
+      "source_index": 26,
+      "match_score": 1.5499999999999998,
+      "match_reason": "exact_subject_match:《ジャンク・ダーツ》"
+    },
+    {
+      "node_id": "char_383fb29da2",
+      "node_type": "Character",
+      "name": "ロゼッタ",
+      "description": "物語に登場する人物",
+      "source_category": "characters",
+      "source_index": 0,
+      "match_score": 1.05,
+      "match_reason": "node_name_in_claim:ロゼッタ"
+    },
+    {
+      "node_id": "event_d850ba2159",
+      "node_type": "Event",
+      "name": "ロゼッタが機械棺桶から目覚める",
+      "description": "ロゼッタが機械棺桶から目覚める",
+      "source_category": "events",
+      "source_index": 0,
+      "match_score": 0.7999999999999999,
+      "match_reason": "long_item_term_in_node_text:ロゼッタが"
+    },
+    {
+      "node_id": "event_64c5bb2f7a",
+      "node_type": "Event",
+      "name": "ロゼッタが目を覚ます",
+      "description": "ロゼッタが目を覚ます",
+      "source_category": "events",
+      "source_index": 3,
+      "match_score": 0.7999999999999999,
+      "match_reason": "long_item_term_in_node_text:ロゼッタが"
+    },
+    {
+      "node_id": "event_31dba9ab75",
+      "node_type": "Event",
+      "name": "ロゼッタが衝撃波を放つ",
+      "description": "ロゼッタが衝撃波を放つ",
+      "source_category": "events",
+      "source_index": 5,
+      "match_score": 0.7999999999999999,
+      "match_reason": "long_item_term_in_node_text:ロゼッタが"
+    },
+    {
+      "node_id": "event_4c3395fa8f",
+      "node_type": "Event",
+      "name": "ロゼッタが“覚醒の片鱗”を発動させる。",
+      "description": "ロゼッタが“覚醒の片鱗”を発動させる。",
+      "source_category": "events",
+      "source_index": 8,
+      "match_score": 0.7999999999999999,
+      "match_reason": "long_item_term_in_node_text:ロゼッタが"
+    }
+  ],
+  "kg_neighbor_edges": [
+    {
+      "edge_id": "edge_000156",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_d850ba2159",
+      "target_type": "Event",
+      "target_name": "ロゼッタが機械棺桶から目覚める",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000158",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_57fc5e9a9e",
+      "target_type": "Event",
+      "target_name": "ホーゲルがロゼッタに話しかける",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000159",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_64c5bb2f7a",
+      "target_type": "Event",
+      "target_name": "ロゼッタが目を覚ます",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000161",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_6d1d701601",
+      "target_type": "Event",
+      "target_name": "ホーゲルがロゼッタを連れて逃げる",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000162",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_31dba9ab75",
+      "target_type": "Event",
+      "target_name": "ロゼッタが衝撃波を放つ",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000163",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_e10e3742f8",
+      "target_type": "Event",
+      "target_name": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000166",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_1f00178bce",
+      "target_type": "Event",
+      "target_name": "ホーゲルがロゼッタを守るために体当たりをする。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000168",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_4c3395fa8f",
+      "target_type": "Event",
+      "target_name": "ロゼッタが“覚醒の片鱗”を発動させる。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000169",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_3354e32946",
+      "target_type": "Event",
+      "target_name": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000171",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_56d2affc5f",
+      "target_type": "Event",
+      "target_name": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000173",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_864cd6cd20",
+      "target_type": "Event",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000176",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_169d10636d",
+      "target_type": "Event",
+      "target_name": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000178",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_a512c13624",
+      "target_type": "Event",
+      "target_name": "ロゼッタの右腕ユニットが再生不能になる",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000179",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_1232140ae6",
+      "target_type": "Event",
+      "target_name": "ホーゲルがロゼッタに新しい義手を装着する",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000182",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_d57c6561ff",
+      "target_type": "Event",
+      "target_name": "ホーゲルがロゼッタのために武器を作る",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000183",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_0b568f1b2d",
+      "target_type": "Event",
+      "target_name": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000186",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_1dbf6a08d4",
+      "target_type": "Event",
+      "target_name": "ロゼッタとホーゲルが撤退する",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000188",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_433d983036",
+      "target_type": "Event",
+      "target_name": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000190",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_3894ac0c87",
+      "target_type": "Event",
+      "target_name": "ホーゲルがロゼッタの壊れた義手を修理する。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000192",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_12535927fe",
+      "target_type": "Event",
+      "target_name": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000194",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_5df06f9a37",
+      "target_type": "Event",
+      "target_name": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000196",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_59756a58e6",
+      "target_type": "Event",
+      "target_name": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000198",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_80cc314181",
+      "target_type": "Event",
+      "target_name": "ロゼッタが黒龍兵と戦う。",
+      "matched_node_id": "char_383fb29da2"
+    },
+    {
+      "edge_id": "edge_000200",
+      "edge_type": "participates_in",
+      "source": "char_383fb29da2",
+      "source_type": "Character",
+      "source_name": "ロゼッタ",
+      "target": "event_eeb04338cb",
+      "target_type": "Event",
+      "target_name": "ロゼッタが黒龍特化異能兵と戦う",
+      "matched_node_id": "char_383fb29da2"
+    }
+  ],
+  "kg_related_chunks": [
+    {
+      "chunk_id": "pchunk_000435",
+      "raw_chunk_id": "chunk_pchunk_000435",
+      "normalized_chunk_id": "pchunk_000435",
+      "kg_chunk_node_id": "chunk_pchunk_000435",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。",
+      "source_path": null,
+      "kg_rank": 1,
+      "kg_score": 3.55,
+      "kg_lexical_overlap": 1.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "term_24764e42c3",
+          "target_node_type": "Concept",
+          "target_node_name": "ジャンク・ダーツ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000678",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 3.55,
+          "lexical_overlap": 1.0
+        },
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000679",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 3.05,
+          "lexical_overlap": 1.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000404",
+      "raw_chunk_id": "chunk_pchunk_000404",
+      "normalized_chunk_id": "pchunk_000404",
+      "kg_chunk_node_id": "chunk_pchunk_000404",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑦　“生きる”ための刃",
+      "paragraph_index": null,
+      "text": "「最後は《ジャンク・ダーツ》だ」",
+      "source_path": null,
+      "kg_rank": 2,
+      "kg_score": 2.8833333333333333,
+      "kg_lexical_overlap": 0.3333333333333333,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "term_24764e42c3",
+          "target_node_type": "Concept",
+          "target_node_name": "ジャンク・ダーツ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000650",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.8833333333333333,
+          "lexical_overlap": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000436",
+      "raw_chunk_id": "chunk_pchunk_000436",
+      "normalized_chunk_id": "pchunk_000436",
+      "kg_chunk_node_id": "chunk_pchunk_000436",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "《ジャンク・ダーツ》は見事に赤外線センサーに当たり、わずかに敵のセンサーが乱れた。",
+      "source_path": null,
+      "kg_rank": 3,
+      "kg_score": 2.8833333333333333,
+      "kg_lexical_overlap": 0.3333333333333333,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "term_24764e42c3",
+          "target_node_type": "Concept",
+          "target_node_name": "ジャンク・ダーツ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000680",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.8833333333333333,
+          "lexical_overlap": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000034",
+      "raw_chunk_id": "chunk_pchunk_000034",
+      "normalized_chunk_id": "pchunk_000034",
+      "kg_chunk_node_id": "chunk_pchunk_000034",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。\n冷たい空気が胸に流れ込み、眠りの世界から意識が浮上してゆく。",
+      "source_path": null,
+      "kg_rank": 4,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000365",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000036",
+      "raw_chunk_id": "chunk_pchunk_000036",
+      "normalized_chunk_id": "pchunk_000036",
+      "kg_chunk_node_id": "chunk_pchunk_000036",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ロゼッタは瞼を震わせ、暗闇の天井を見つめる。\n思考は混濁し、世界の輪郭はぼやけている。",
+      "source_path": null,
+      "kg_rank": 5,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000366",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000039",
+      "raw_chunk_id": "chunk_pchunk_000039",
+      "normalized_chunk_id": "pchunk_000039",
+      "kg_chunk_node_id": "chunk_pchunk_000039",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "> 「生きろ、ロゼッタ。……自由を。」",
+      "source_path": null,
+      "kg_rank": 6,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000367",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000042",
+      "raw_chunk_id": "chunk_pchunk_000042",
+      "normalized_chunk_id": "pchunk_000042",
+      "kg_chunk_node_id": "chunk_pchunk_000042",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "声がした。\nロゼッタは反射的に起き上がる――義肢が過敏に反応し、金属片を弾き飛ばした。",
+      "source_path": null,
+      "kg_rank": 7,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000368",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000045",
+      "raw_chunk_id": "chunk_pchunk_000045",
+      "normalized_chunk_id": "pchunk_000045",
+      "kg_chunk_node_id": "chunk_pchunk_000045",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ロゼッタは喉を震わせる。",
+      "source_path": null,
+      "kg_rank": 8,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000370",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000047",
+      "raw_chunk_id": "chunk_pchunk_000047",
+      "normalized_chunk_id": "pchunk_000047",
+      "kg_chunk_node_id": "chunk_pchunk_000047",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ロゼッタは警戒するように後退した。\nだが義肢のバランスに慣れておらず、足元の金属片を踏んで音を立ててしまう。",
+      "source_path": null,
+      "kg_rank": 9,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000371",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000050",
+      "raw_chunk_id": "chunk_pchunk_000050",
+      "normalized_chunk_id": "pchunk_000050",
+      "kg_chunk_node_id": "chunk_pchunk_000050",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "その言葉に、ロゼッタは息を呑んだ。\n胸の奥にずきりとした痛みが走り、断片的な映像が閃く。",
+      "source_path": null,
+      "kg_rank": 10,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000373",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000055",
+      "raw_chunk_id": "chunk_pchunk_000055",
+      "normalized_chunk_id": "pchunk_000055",
+      "kg_chunk_node_id": "chunk_pchunk_000055",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ロゼッタは右手――機械の指を見つめる。\n赤毛を照らす青い光が、心なしか血管のように揺れていた。",
+      "source_path": null,
+      "kg_rank": 11,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000374",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000057",
+      "raw_chunk_id": "chunk_pchunk_000057",
+      "normalized_chunk_id": "pchunk_000057",
+      "kg_chunk_node_id": "chunk_pchunk_000057",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ホーグルはゆっくりとロゼッタへ手を差し出した。",
+      "source_path": null,
+      "kg_rank": 12,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000375",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000059",
+      "raw_chunk_id": "chunk_pchunk_000059",
+      "normalized_chunk_id": "pchunk_000059",
+      "kg_chunk_node_id": "chunk_pchunk_000059",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ロゼッタはその手を見つめる。\n人間の温度と、機械の冷たさが交錯する瞬間。",
+      "source_path": null,
+      "kg_rank": 13,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000379",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000062",
+      "raw_chunk_id": "chunk_pchunk_000062",
+      "normalized_chunk_id": "pchunk_000062",
+      "kg_chunk_node_id": "chunk_pchunk_000062",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ロゼッタは顔を伏せたまま、かすかに頷いた。",
+      "source_path": null,
+      "kg_rank": 14,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000380",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000070",
+      "raw_chunk_id": "chunk_pchunk_000070",
+      "normalized_chunk_id": "pchunk_000070",
+      "kg_chunk_node_id": "chunk_pchunk_000070",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "「マズい。復活反応を察知して、旧時代の自律兵器が起きたらしい。\n動けるか、ロゼッタ！」",
+      "source_path": null,
+      "kg_rank": 15,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000381",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000071",
+      "raw_chunk_id": "chunk_pchunk_000071",
+      "normalized_chunk_id": "pchunk_000071",
+      "kg_chunk_node_id": "chunk_pchunk_000071",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ロゼッタは義肢を握りしめた。\n冷たい金属の指が、だが驚くほど自然に動く。",
+      "source_path": null,
+      "kg_rank": 16,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000383",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000074",
+      "raw_chunk_id": "chunk_pchunk_000074",
+      "normalized_chunk_id": "pchunk_000074",
+      "kg_chunk_node_id": "chunk_pchunk_000074",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "廃都市の奥で、古い機械の唸りが目覚める。\nまるでロゼッタという“紅”を嗅ぎつけた獣のように。",
+      "source_path": null,
+      "kg_rank": 17,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000384",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000079",
+      "raw_chunk_id": "chunk_pchunk_000079",
+      "normalized_chunk_id": "pchunk_000079",
+      "kg_chunk_node_id": "chunk_pchunk_000079",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "ロゼッタが目を覚ましてから数分。\n彼女はまだ自分の身体の変化に慣れていなかった。四肢に走る微細な振動、視界の端で勝手に調整される焦点、胸奥で金属が鳴らす規則的な脈動。\n——これはもう、人間の鼓動ではない。",
+      "source_path": null,
+      "kg_rank": 18,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000385",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000082",
+      "raw_chunk_id": "chunk_pchunk_000082",
+      "normalized_chunk_id": "pchunk_000082",
+      "kg_chunk_node_id": "chunk_pchunk_000082",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "「——行くぞ、ロゼッタ」",
+      "source_path": null,
+      "kg_rank": 19,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000386",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000084",
+      "raw_chunk_id": "chunk_pchunk_000084",
+      "normalized_chunk_id": "pchunk_000084",
+      "kg_chunk_node_id": "chunk_pchunk_000084",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "ロゼッタはよろめきながら半歩踏み出す。\nその瞬間、身体が羽のように軽く跳ねた。",
+      "source_path": null,
+      "kg_rank": 20,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000389",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000090",
+      "raw_chunk_id": "chunk_pchunk_000090",
+      "normalized_chunk_id": "pchunk_000090",
+      "kg_chunk_node_id": "chunk_pchunk_000090",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "ロゼッタの本能が警鐘を鳴らした。",
+      "source_path": null,
+      "kg_rank": 21,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000391",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000097",
+      "raw_chunk_id": "chunk_pchunk_000097",
+      "normalized_chunk_id": "pchunk_000097",
+      "kg_chunk_node_id": "chunk_pchunk_000097",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "ロゼッタの瞳が揺れる。",
+      "source_path": null,
+      "kg_rank": 22,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000396",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000101",
+      "raw_chunk_id": "chunk_pchunk_000101",
+      "normalized_chunk_id": "pchunk_000101",
+      "kg_chunk_node_id": "chunk_pchunk_000101",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "ホーゲルはロゼッタの背を押す。\nロゼッタは廊下を駆ける。床の破片を踏みしめて疾走したが、身体の反応は想像より遥かに速く、鋭かった。",
+      "source_path": null,
+      "kg_rank": 23,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000397",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    },
+    {
+      "chunk_id": "pchunk_000104",
+      "raw_chunk_id": "chunk_pchunk_000104",
+      "normalized_chunk_id": "pchunk_000104",
+      "kg_chunk_node_id": "chunk_pchunk_000104",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "恐怖と反射が重なり、ロゼッタは右腕を後ろに振る。",
+      "source_path": null,
+      "kg_rank": 24,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000399",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ]
+    }
+  ],
+  "merged_candidates": [
+    {
+      "faiss_index": 434,
+      "vector_rank": 1,
+      "score_raw": 0.9802331328392029,
+      "score_bonus": 0.3400000000000001,
+      "score_final": 34.8702331328392,
+      "vector_score_final": 1.320233132839203,
+      "chunk_id": "pchunk_000435",
+      "raw_chunk_id": "pchunk_000435",
+      "normalized_chunk_id": "pchunk_000435",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector",
+        "kg"
+      ],
+      "candidate_origin": "vector_plus_kg",
+      "kg_score": 3.55,
+      "kg_rank": 1,
+      "kg_match_reasons": [
+        {
+          "target_node_id": "term_24764e42c3",
+          "target_node_type": "Concept",
+          "target_node_name": "ジャンク・ダーツ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000678",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 3.55,
+          "lexical_overlap": 1.0
+        },
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000679",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 3.05,
+          "lexical_overlap": 1.0
+        }
+      ],
+      "kg_lexical_overlap": 1.0,
+      "merge_priority": 3.0,
+      "score_merged": 34.8702331328392,
+      "kg_chunk_node_id": "chunk_pchunk_000435",
+      "merged_rank": 1
+    },
+    {
+      "faiss_index": 403,
+      "vector_rank": 2,
+      "score_raw": 0.9248916506767273,
+      "score_bonus": 0.28,
+      "score_final": 34.08822498401006,
+      "vector_score_final": 1.2048916506767273,
+      "chunk_id": "pchunk_000404",
+      "raw_chunk_id": "pchunk_000404",
+      "normalized_chunk_id": "pchunk_000404",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑦　“生きる”ための刃",
+      "paragraph_index": null,
+      "text": "「最後は《ジャンク・ダーツ》だ」",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector",
+        "kg"
+      ],
+      "candidate_origin": "vector_plus_kg",
+      "kg_score": 2.8833333333333333,
+      "kg_rank": 2,
+      "kg_match_reasons": [
+        {
+          "target_node_id": "term_24764e42c3",
+          "target_node_type": "Concept",
+          "target_node_name": "ジャンク・ダーツ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000650",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.8833333333333333,
+          "lexical_overlap": 0.3333333333333333
+        }
+      ],
+      "kg_lexical_overlap": 0.3333333333333333,
+      "merge_priority": 3.0,
+      "score_merged": 34.08822498401006,
+      "kg_chunk_node_id": "chunk_pchunk_000404",
+      "merged_rank": 2
+    },
+    {
+      "faiss_index": 435,
+      "vector_rank": 3,
+      "score_raw": 0.9105616211891174,
+      "score_bonus": 0.28,
+      "score_final": 34.07389495452245,
+      "vector_score_final": 1.1905616211891175,
+      "chunk_id": "pchunk_000436",
+      "raw_chunk_id": "pchunk_000436",
+      "normalized_chunk_id": "pchunk_000436",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "《ジャンク・ダーツ》は見事に赤外線センサーに当たり、わずかに敵のセンサーが乱れた。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector",
+        "kg"
+      ],
+      "candidate_origin": "vector_plus_kg",
+      "kg_score": 2.8833333333333333,
+      "kg_rank": 3,
+      "kg_match_reasons": [
+        {
+          "target_node_id": "term_24764e42c3",
+          "target_node_type": "Concept",
+          "target_node_name": "ジャンク・ダーツ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000680",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.8833333333333333,
+          "lexical_overlap": 0.3333333333333333
+        }
+      ],
+      "kg_lexical_overlap": 0.3333333333333333,
+      "merge_priority": 3.0,
+      "score_merged": 34.07389495452245,
+      "kg_chunk_node_id": "chunk_pchunk_000436",
+      "merged_rank": 3
+    },
+    {
+      "faiss_index": 438,
+      "vector_rank": 4,
+      "score_raw": 0.919141411781311,
+      "score_bonus": 0.03,
+      "score_final": 20.949141411781312,
+      "vector_score_final": 0.9491414117813111,
+      "chunk_id": "pchunk_000439",
+      "raw_chunk_id": "pchunk_000439",
+      "normalized_chunk_id": "pchunk_000439",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "ロゼッタが飛び出す。スクラップ・ブレードを構える。\n義手が重い――だが、足はまだ速い。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "kg_score": 0.0,
+      "kg_rank": null,
+      "kg_match_reasons": [],
+      "kg_lexical_overlap": 0.0,
+      "merge_priority": 2.0,
+      "score_merged": 20.949141411781312,
+      "merged_rank": 4
+    },
+    {
+      "faiss_index": 432,
+      "vector_rank": 5,
+      "score_raw": 0.9234263896942139,
+      "score_bonus": 0.0,
+      "score_final": 20.923426389694214,
+      "vector_score_final": 0.9234263896942139,
+      "chunk_id": "pchunk_000433",
+      "raw_chunk_id": "pchunk_000433",
+      "normalized_chunk_id": "pchunk_000433",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "高架下へ《ドラグネット》が降りてきた瞬間、",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "kg_score": 0.0,
+      "kg_rank": null,
+      "kg_match_reasons": [],
+      "kg_lexical_overlap": 0.0,
+      "merge_priority": 2.0,
+      "score_merged": 20.923426389694214,
+      "merged_rank": 5
+    },
+    {
+      "chunk_id": "pchunk_000034",
+      "raw_chunk_id": "chunk_pchunk_000034",
+      "normalized_chunk_id": "pchunk_000034",
+      "kg_chunk_node_id": "chunk_pchunk_000034",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。\n冷たい空気が胸に流れ込み、眠りの世界から意識が浮上してゆく。",
+      "source_path": null,
+      "kg_rank": 4,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000365",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ],
+      "faiss_index": null,
+      "vector_rank": null,
+      "score_raw": null,
+      "score_bonus": null,
+      "vector_score_final": 0.0,
+      "merge_priority": 1.5,
+      "score_merged": 17.05,
+      "score_final": 17.05,
+      "merged_rank": 6
+    },
+    {
+      "chunk_id": "pchunk_000036",
+      "raw_chunk_id": "chunk_pchunk_000036",
+      "normalized_chunk_id": "pchunk_000036",
+      "kg_chunk_node_id": "chunk_pchunk_000036",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ロゼッタは瞼を震わせ、暗闇の天井を見つめる。\n思考は混濁し、世界の輪郭はぼやけている。",
+      "source_path": null,
+      "kg_rank": 5,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000366",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ],
+      "faiss_index": null,
+      "vector_rank": null,
+      "score_raw": null,
+      "score_bonus": null,
+      "vector_score_final": 0.0,
+      "merge_priority": 1.5,
+      "score_merged": 17.05,
+      "score_final": 17.05,
+      "merged_rank": 7
+    },
+    {
+      "chunk_id": "pchunk_000039",
+      "raw_chunk_id": "chunk_pchunk_000039",
+      "normalized_chunk_id": "pchunk_000039",
+      "kg_chunk_node_id": "chunk_pchunk_000039",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "> 「生きろ、ロゼッタ。……自由を。」",
+      "source_path": null,
+      "kg_rank": 6,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000367",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ],
+      "faiss_index": null,
+      "vector_rank": null,
+      "score_raw": null,
+      "score_bonus": null,
+      "vector_score_final": 0.0,
+      "merge_priority": 1.5,
+      "score_merged": 17.05,
+      "score_final": 17.05,
+      "merged_rank": 8
+    }
+  ],
+  "retrieved_topk": [
+    {
+      "faiss_index": 434,
+      "vector_rank": 1,
+      "score_raw": 0.9802331328392029,
+      "score_bonus": 0.3400000000000001,
+      "score_final": 34.8702331328392,
+      "vector_score_final": 1.320233132839203,
+      "chunk_id": "pchunk_000435",
+      "raw_chunk_id": "pchunk_000435",
+      "normalized_chunk_id": "pchunk_000435",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector",
+        "kg"
+      ],
+      "candidate_origin": "vector_plus_kg",
+      "kg_score": 3.55,
+      "kg_rank": 1,
+      "kg_match_reasons": [
+        {
+          "target_node_id": "term_24764e42c3",
+          "target_node_type": "Concept",
+          "target_node_name": "ジャンク・ダーツ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000678",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 3.55,
+          "lexical_overlap": 1.0
+        },
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000679",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 3.05,
+          "lexical_overlap": 1.0
+        }
+      ],
+      "kg_lexical_overlap": 1.0,
+      "merge_priority": 3.0,
+      "score_merged": 34.8702331328392,
+      "kg_chunk_node_id": "chunk_pchunk_000435",
+      "merged_rank": 1
+    },
+    {
+      "faiss_index": 403,
+      "vector_rank": 2,
+      "score_raw": 0.9248916506767273,
+      "score_bonus": 0.28,
+      "score_final": 34.08822498401006,
+      "vector_score_final": 1.2048916506767273,
+      "chunk_id": "pchunk_000404",
+      "raw_chunk_id": "pchunk_000404",
+      "normalized_chunk_id": "pchunk_000404",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑦　“生きる”ための刃",
+      "paragraph_index": null,
+      "text": "「最後は《ジャンク・ダーツ》だ」",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector",
+        "kg"
+      ],
+      "candidate_origin": "vector_plus_kg",
+      "kg_score": 2.8833333333333333,
+      "kg_rank": 2,
+      "kg_match_reasons": [
+        {
+          "target_node_id": "term_24764e42c3",
+          "target_node_type": "Concept",
+          "target_node_name": "ジャンク・ダーツ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000650",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.8833333333333333,
+          "lexical_overlap": 0.3333333333333333
+        }
+      ],
+      "kg_lexical_overlap": 0.3333333333333333,
+      "merge_priority": 3.0,
+      "score_merged": 34.08822498401006,
+      "kg_chunk_node_id": "chunk_pchunk_000404",
+      "merged_rank": 2
+    },
+    {
+      "faiss_index": 435,
+      "vector_rank": 3,
+      "score_raw": 0.9105616211891174,
+      "score_bonus": 0.28,
+      "score_final": 34.07389495452245,
+      "vector_score_final": 1.1905616211891175,
+      "chunk_id": "pchunk_000436",
+      "raw_chunk_id": "pchunk_000436",
+      "normalized_chunk_id": "pchunk_000436",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "《ジャンク・ダーツ》は見事に赤外線センサーに当たり、わずかに敵のセンサーが乱れた。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector",
+        "kg"
+      ],
+      "candidate_origin": "vector_plus_kg",
+      "kg_score": 2.8833333333333333,
+      "kg_rank": 3,
+      "kg_match_reasons": [
+        {
+          "target_node_id": "term_24764e42c3",
+          "target_node_type": "Concept",
+          "target_node_name": "ジャンク・ダーツ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000680",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.8833333333333333,
+          "lexical_overlap": 0.3333333333333333
+        }
+      ],
+      "kg_lexical_overlap": 0.3333333333333333,
+      "merge_priority": 3.0,
+      "score_merged": 34.07389495452245,
+      "kg_chunk_node_id": "chunk_pchunk_000436",
+      "merged_rank": 3
+    },
+    {
+      "faiss_index": 438,
+      "vector_rank": 4,
+      "score_raw": 0.919141411781311,
+      "score_bonus": 0.03,
+      "score_final": 20.949141411781312,
+      "vector_score_final": 0.9491414117813111,
+      "chunk_id": "pchunk_000439",
+      "raw_chunk_id": "pchunk_000439",
+      "normalized_chunk_id": "pchunk_000439",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "ロゼッタが飛び出す。スクラップ・ブレードを構える。\n義手が重い――だが、足はまだ速い。",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "kg_score": 0.0,
+      "kg_rank": null,
+      "kg_match_reasons": [],
+      "kg_lexical_overlap": 0.0,
+      "merge_priority": 2.0,
+      "score_merged": 20.949141411781312,
+      "merged_rank": 4
+    },
+    {
+      "faiss_index": 432,
+      "vector_rank": 5,
+      "score_raw": 0.9234263896942139,
+      "score_bonus": 0.0,
+      "score_final": 20.923426389694214,
+      "vector_score_final": 0.9234263896942139,
+      "chunk_id": "pchunk_000433",
+      "raw_chunk_id": "pchunk_000433",
+      "normalized_chunk_id": "pchunk_000433",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "高架下へ《ドラグネット》が降りてきた瞬間、",
+      "source_path": null,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "kg_score": 0.0,
+      "kg_rank": null,
+      "kg_match_reasons": [],
+      "kg_lexical_overlap": 0.0,
+      "merge_priority": 2.0,
+      "score_merged": 20.923426389694214,
+      "merged_rank": 5
+    },
+    {
+      "chunk_id": "pchunk_000034",
+      "raw_chunk_id": "chunk_pchunk_000034",
+      "normalized_chunk_id": "pchunk_000034",
+      "kg_chunk_node_id": "chunk_pchunk_000034",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。\n冷たい空気が胸に流れ込み、眠りの世界から意識が浮上してゆく。",
+      "source_path": null,
+      "kg_rank": 4,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000365",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ],
+      "faiss_index": null,
+      "vector_rank": null,
+      "score_raw": null,
+      "score_bonus": null,
+      "vector_score_final": 0.0,
+      "merge_priority": 1.5,
+      "score_merged": 17.05,
+      "score_final": 17.05,
+      "merged_rank": 6
+    },
+    {
+      "chunk_id": "pchunk_000036",
+      "raw_chunk_id": "chunk_pchunk_000036",
+      "normalized_chunk_id": "pchunk_000036",
+      "kg_chunk_node_id": "chunk_pchunk_000036",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "ロゼッタは瞼を震わせ、暗闇の天井を見つめる。\n思考は混濁し、世界の輪郭はぼやけている。",
+      "source_path": null,
+      "kg_rank": 5,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000366",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ],
+      "faiss_index": null,
+      "vector_rank": null,
+      "score_raw": null,
+      "score_bonus": null,
+      "vector_score_final": 0.0,
+      "merge_priority": 1.5,
+      "score_merged": 17.05,
+      "score_final": 17.05,
+      "merged_rank": 7
+    },
+    {
+      "chunk_id": "pchunk_000039",
+      "raw_chunk_id": "chunk_pchunk_000039",
+      "normalized_chunk_id": "pchunk_000039",
+      "kg_chunk_node_id": "chunk_pchunk_000039",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "序章　崩壊都市に咲く深紅",
+      "paragraph_index": null,
+      "text": "> 「生きろ、ロゼッタ。……自由を。」",
+      "source_path": null,
+      "kg_rank": 6,
+      "kg_score": 2.05,
+      "kg_lexical_overlap": 0.0,
+      "retrieval_sources": [
+        "kg"
+      ],
+      "candidate_origin": "kg",
+      "kg_match_reasons": [
+        {
+          "target_node_id": "char_383fb29da2",
+          "target_node_type": "Character",
+          "target_node_name": "ロゼッタ",
+          "relation_scope": "matched_node",
+          "mention_edge_id": "edge_000367",
+          "mention_direction": "chunk_to_target",
+          "kg_score": 2.05,
+          "lexical_overlap": 0.0
+        }
+      ],
+      "faiss_index": null,
+      "vector_rank": null,
+      "score_raw": null,
+      "score_bonus": null,
+      "vector_score_final": 0.0,
+      "merge_priority": 1.5,
+      "score_merged": 17.05,
+      "score_final": 17.05,
+      "merged_rank": 8
+    }
+  ],
+  "topk": 8,
+  "kg_rag_stats": {
+    "vector_candidates": 8,
+    "vector_candidate_pool_size": 24,
+    "kg_matched_nodes": 6,
+    "kg_neighbor_edges": 24,
+    "kg_related_chunks": 24,
+    "merged_candidates": 8,
+    "both_vector_and_kg_hits": 3
+  }
+}

@@ -1,0 +1,1824 @@
+{
+  "phase": "phase1-kg-rag-excluded-memory-unsupported",
+  "source_stage": "phase1-kg-rag-verified-memory-set",
+  "count": 20,
+  "items": [
+    {
+      "memory_id": "kg_rag_mem_0054",
+      "source_item_id": "item_0054",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "term",
+      "subtype": "function",
+      "verification_focus": "verify_term_function",
+      "memory_text": "剣闘士としての戦闘適応強化……",
+      "claim_text": "剣闘士としての戦闘適応強化……",
+      "subject": "剣闘士",
+      "predicate": "",
+      "object": "",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 1,
+      "selected_evidence_texts": [
+        "『剣闘士としての戦闘適応強化……"
+      ],
+      "evidence_summary": "『剣闘士としての戦闘適応強化……",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "『剣闘士としての戦闘適応強化……",
+          "reason": "claim と同一表現を含むが、その機能を明確に否定しており、むしろ別の目的が本質だと示しているため、直接支持ではなく反証寄りの関連証拠である。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 1,
+          "source_paragraph": "『剣闘士としての戦闘適応強化……\nではない。\n“反乱の指揮者”としての資質を選別し、\n“支配構造へ反逆する個体”を人工的に創出する計画』",
+          "retrieval_sources": [
+            "vector",
+            "kg"
+          ],
+          "candidate_origin": "vector_plus_kg",
+          "merge_priority": 3.0,
+          "vector_rank": 1,
+          "kg_rank": 3,
+          "kg_score": 3.05,
+          "kg_lexical_overlap": 0.5,
+          "kg_match_reasons": [
+            {
+              "target_node_id": "term_f35da86d29",
+              "target_node_type": "Concept",
+              "target_node_name": "剣闘士",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_000919",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 3.05,
+              "lexical_overlap": 0.5
+            }
+          ]
+        }
+      ],
+      "support_labels_used": [
+        "subject_match"
+      ],
+      "retrieval_origins_used": [
+        "vector_plus_kg",
+        "kg+vector"
+      ],
+      "selection_summary": "候補の中では cand_1 が claim_text と最も近く、「剣闘士としての戦闘適応強化」という語句自体を含んでいる。ただしその段落は直後に「ではない」と否定し、計画の本質が別にあることを述べているため、機能として肯定的に支持しているとは言いにくい。",
+      "final_reasoning": "claim は term の機能として「剣闘士としての戦闘適応強化」を述べているが、最も近い証拠 cand_1 はその内容を「ではない」と否定している。その他の候補も剣闘士一般や戦闘能力に触れるだけで、この機能そのものを示していない。したがって、claim の核心を支える本文証拠は不足している。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0054.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0127",
+      "source_item_id": "item_0127",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "relation",
+      "subtype": "ally",
+      "verification_focus": "verify_relation",
+      "memory_text": "「前、頼んだ！」\n\n「任せて！」\n\nロゼッタが飛び出す。",
+      "claim_text": "「前、頼んだ！」\n\n「任せて！」\n\nロゼッタが飛び出す。",
+      "subject": "ロゼッタ",
+      "predicate": "",
+      "object": "ホーゲル",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 2,
+      "selected_evidence_texts": [
+        "「ホーゲル……私、逃げるだけじゃ嫌なの」",
+        "「ロゼッタ、肩の力を抜け。今は戦場じゃない」"
+      ],
+      "evidence_summary": "「ホーゲル……私、逃げるだけじゃ嫌なの」 / 「ロゼッタ、肩の力を抜け。今は戦場じゃない」",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "「ホーゲル……私、逃げるだけじゃ嫌なの」",
+          "reason": "ロゼッタがホーゲルに直接語りかけており、両者の接点は示すが、協力・連携・味方関係そのものは示していない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 1,
+          "source_paragraph": "「ホーゲル……私、逃げるだけじゃ嫌なの」\nロゼッタは拳を握りしめる。",
+          "retrieval_sources": [
+            "vector",
+            "kg"
+          ],
+          "candidate_origin": "vector_plus_kg",
+          "merge_priority": 3.0,
+          "vector_rank": 3,
+          "kg_rank": 21,
+          "kg_score": 2.75,
+          "kg_lexical_overlap": 0.2,
+          "kg_match_reasons": [
+            {
+              "target_node_id": "char_383fb29da2",
+              "target_node_type": "Character",
+              "target_node_name": "ロゼッタ",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_000580",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.75,
+              "lexical_overlap": 0.2
+            },
+            {
+              "target_node_id": "char_ae09e75256",
+              "target_node_type": "Character",
+              "target_node_name": "ホーゲル",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_000581",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.6500000000000004,
+              "lexical_overlap": 0.2
+            }
+          ]
+        },
+        {
+          "candidate_id": "cand_6",
+          "text": "「ロゼッタ、肩の力を抜け。今は戦場じゃない」",
+          "reason": "誰かがロゼッタを気遣う発話で、一定の近しい関係はうかがえるが、相手がホーゲルか不明であり、ally 関係の直接証拠にはならない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 5,
+          "source_paragraph": "「ロゼッタ、肩の力を抜け。今は戦場じゃない」\n「……分かってる。でも、体が勝手に反応するの」",
+          "retrieval_sources": [
+            "vector",
+            "kg"
+          ],
+          "candidate_origin": "vector_plus_kg",
+          "merge_priority": 3.0,
+          "vector_rank": 21,
+          "kg_rank": 20,
+          "kg_score": 2.75,
+          "kg_lexical_overlap": 0.2,
+          "kg_match_reasons": [
+            {
+              "target_node_id": "char_383fb29da2",
+              "target_node_type": "Character",
+              "target_node_name": "ロゼッタ",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_000565",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.75,
+              "lexical_overlap": 0.2
+            }
+          ]
+        }
+      ],
+      "support_labels_used": [
+        "object_match",
+        "subject_match"
+      ],
+      "retrieval_origins_used": [
+        "vector_plus_kg",
+        "kg+vector"
+      ],
+      "selection_summary": "候補にはロゼッタとホーゲルが同じ場面で言及されるものや、ロゼッタへの呼びかけはあるが、請求文の核心である「ホーゲルがロゼッタに前を任せ、ロゼッタが応じて飛び出す」という協力関係を直接示す証拠は見当たらない。関係性としては会話相手である可能性はあるが、ally 関係の立証には不足している。",
+      "final_reasoning": "claim はロゼッタとホーゲルの連携・味方関係を示す場面を述べているが、候補本文にはその核心動作や役割分担を直接示す記述がない。ホーゲルとロゼッタの会話らしき断片はあるものの、単なる呼びかけや感情表明にとどまり、ally 関係の立証としては不十分である。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0127.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0138",
+      "source_item_id": "item_0138",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "relation",
+      "subtype": "authority",
+      "verification_focus": "verify_relation",
+      "memory_text": "黒衛兵たちが膝をつく。",
+      "claim_text": "黒衛兵たちが膝をつく。",
+      "subject": "皇帝",
+      "predicate": "",
+      "object": "黒衛兵",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 1,
+      "selected_evidence_texts": [
+        "黒衛兵たちが皇帝の覚醒に反応し、全員が一斉に立ち上がる。",
+        "無言のままロゼッタと皇帝の周囲を囲み、円を描く。"
+      ],
+      "evidence_summary": "黒衛兵たちが皇帝の覚醒に反応し、全員が一斉に立ち上がる。 / 無言のままロゼッタと皇帝の周囲を囲み、円を描く。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "黒衛兵たちが皇帝の覚醒に反応し、全員が一斉に立ち上がる。",
+          "reason": "皇帝に対する黒衛兵の反応は示すが、claim の核心である『膝をつく』ではなく、むしろ別動作のため直接支持にならない。",
+          "unit_score": 4,
+          "best_support_score": 4,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match",
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 1,
+          "source_paragraph": "黒衛兵たちが皇帝の覚醒に反応し、全員が一斉に立ち上がる。\n円陣が狭まり、闘技場は完全に閉じられた。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 2,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_3",
+          "text": "無言のままロゼッタと皇帝の周囲を囲み、円を描く。",
+          "reason": "皇帝と黒衛兵の位置関係は示されるが、服従・敬礼として膝をつく関係性までは本文に書かれていない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "そして闇の中から、〈黒衛兵〉たちが歩み出た。\nひとり、またひとり。\n無言のままロゼッタと皇帝の周囲を囲み、円を描く。",
+          "retrieval_sources": [
+            "vector",
+            "kg"
+          ],
+          "candidate_origin": "vector_plus_kg",
+          "merge_priority": 3.0,
+          "vector_rank": 1,
+          "kg_rank": 7,
+          "kg_score": 2.8833333333333333,
+          "kg_lexical_overlap": 0.3333333333333333,
+          "kg_match_reasons": [
+            {
+              "target_node_id": "char_bf2c13bc11",
+              "target_node_type": "Character",
+              "target_node_name": "皇帝",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_001211",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.8833333333333333,
+              "lexical_overlap": 0.3333333333333333
+            },
+            {
+              "target_node_id": "org_ca599ccdbf",
+              "target_node_type": "Organization",
+              "target_node_name": "黒衛兵",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_001209",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.7833333333333337,
+              "lexical_overlap": 0.3333333333333333
+            },
+            {
+              "target_node_id": "term_ca599ccdbf",
+              "target_node_type": "Concept",
+              "target_node_name": "黒衛兵",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_001210",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.7833333333333337,
+              "lexical_overlap": 0.3333333333333333
+            },
+            {
+              "target_node_id": "char_383fb29da2",
+              "target_node_type": "Character",
+              "target_node_name": "ロゼッタ",
+              "relation_scope": "neighbor_node",
+              "mention_edge_id": "edge_001208",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 0.8833333333333333,
+              "lexical_overlap": 0.3333333333333333
+            }
+          ]
+        }
+      ],
+      "support_labels_used": [
+        "subject_match",
+        "object_match"
+      ],
+      "retrieval_origins_used": [
+        "vector",
+        "vector_plus_kg",
+        "kg+vector"
+      ],
+      "selection_summary": "候補には皇帝と黒衛兵の同時登場や、黒衛兵が皇帝の周囲を囲む描写はあるが、「膝をつく」という核心動作を直接示す文は見当たらない。むしろ黒衛兵が立ち上がる、歩み出る、囲むといった別の動作が示されている。",
+      "final_reasoning": "この claim の核心は、黒衛兵が皇帝に対して膝をつくという具体的な服従動作にある。しかし候補本文には、黒衛兵が立ち上がる、歩み出る、囲むといった描写しかなく、膝をつく事実は確認できない。皇帝と黒衛兵の関連はあるものの、主張された関係性そのものを直接支える証拠が不足している。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0138.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0148",
+      "source_item_id": "item_0148",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "ロゼッタが衝撃波を放つ",
+      "claim_text": "ロゼッタが衝撃波を放つ",
+      "subject": "ロゼッタ",
+      "predicate": "衝撃波を放つ",
+      "object": "",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      ],
+      "evidence_summary": "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_2",
+          "text": "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+          "reason": "衝撃や揺れに近い描写はあるが、ロゼッタ自身が衝撃波を放ったのではなく、むしろ影響を受けて吹き飛ばされているため、claim の核心とは逆方向の内容である。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "皇帝の影は、スパルタカスを地面に叩きつけた。\n精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 1,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群はいずれもロゼッタの存在や被害、記憶反応などを示すだけで、「ロゼッタが衝撃波を放つ」という出来事そのものを述べていません。衝撃波の発生主体としてロゼッタが描かれた直接証拠は見当たりません。",
+      "final_reasoning": "claim の核心は「ロゼッタが衝撃波を放つ」という能動的な出来事の発生です。しかし候補文には、ロゼッタが呼びかけられる、吹き飛ばされる、記憶がフラッシュする、光が消えるといった描写しかなく、衝撃波を放つ行為は示されていません。したがって本文ベースではこの claim を支持できず、unsupported と判断します。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0148.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0158",
+      "source_item_id": "item_0158",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "change",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "ロゼッタの右腕ユニットが再生不能になる",
+      "claim_text": "ロゼッタの右腕ユニットが再生不能になる",
+      "subject": "ロゼッタの右腕ユニット",
+      "predicate": "再生不能になる",
+      "object": "",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの右腕が震える。",
+        "覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。",
+        "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+      ],
+      "evidence_summary": "ロゼッタの右腕が震える。 / 覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。 / 黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_3",
+          "text": "ロゼッタの右腕が震える。",
+          "reason": "右腕そのものに言及しているため最も近い関連証拠だが、再生不能になるという変化は示していない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 3,
+          "source_paragraph": "ロゼッタの右腕が震える。\n覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 3,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_4",
+          "text": "覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。",
+          "reason": "右腕周辺の機能異常や制御不全を示唆するが、右腕ユニットの破損や再生不能性には直接つながらない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 3,
+          "source_paragraph": "ロゼッタの右腕が震える。\n覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 3,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_2",
+          "text": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+          "reason": "ロゼッタ全身の状態変化を示すが、右腕ユニット限定の再生不能化という核心には届かない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 2,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群にはロゼッタの身体や右腕の挙動、機能制御、全身の光の消失に関する記述はあるが、「右腕ユニットが再生不能になる」という出来事そのものを直接示す文は見当たらない。右腕に関する最も近い記述も震えや制御不全であり、不可逆的な損傷や再生不能性までは示していない。",
+      "final_reasoning": "claim の核心は「ロゼッタの右腕ユニット」が「再生不能になる」という具体的な出来事の発生である。しかし候補文は右腕の震え、制御不全、全身状態の変化を述べるのみで、右腕ユニットの損壊や再生不能化を直接記述していない。したがって、この claim を支持する証拠としては不十分であり unsupported と判定する。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0158.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0159",
+      "source_item_id": "item_0159",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "ホーゲルがロゼッタに新しい義手を装着する",
+      "claim_text": "ホーゲルがロゼッタに新しい義手を装着する",
+      "subject": "ホーゲル",
+      "predicate": "ロゼッタに新しい義手を装着する",
+      "object": "ロゼッタ",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。"
+      ],
+      "evidence_summary": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_3",
+          "text": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+          "reason": "ホーゲル・ロゼッタ・義手が同時に登場し、義手に関する行為として最も近いが、確認しただけであり、新しい義手の装着までは示していない。",
+          "unit_score": 4,
+          "best_support_score": 4,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match",
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 2,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match",
+        "object_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補にはホーゲルとロゼッタ、そしてロゼッタの義手に言及する文はあるが、「新しい義手を装着する」という出来事そのものを述べた証拠は見当たらない。最も近いのは壊れた義手を確認したという記述で、修理や交換の前段階を示すにとどまる。",
+      "final_reasoning": "claim の核心は「ホーゲルがロゼッタに新しい義手を装着する」という具体的な出来事の発生である。提示された候補は、報告書を見せる、壊れた義手を確認する、ログを見るなど周辺状況しか示しておらず、装着行為や新しい義手の存在を直接支持していない。そのため、この claim は unsupported と判定する。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0159.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0163",
+      "source_item_id": "item_0163",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "claim_text": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+      "subject": "ロゼッタとホーゲル",
+      "predicate": "身を隠す",
+      "object": "廃都市南部の旧式自走砲基地跡",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+        "夜の廃都市は、息を潜めた獣のようだった。",
+        "追撃者の影が崩落孔から飛び降りてきた。"
+      ],
+      "evidence_summary": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。 / 夜の廃都市は、息を潜めた獣のようだった。 / 追撃者の影が崩落孔から飛び降りてきた。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+          "reason": "ロゼッタとホーゲルが同じ場面にいることは示すが、隠れていることや旧式自走砲基地跡という場所は示していない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 1,
+          "source_paragraph": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。\nロゼッタの義眼が微かに光を宿した。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 1,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_6",
+          "text": "夜の廃都市は、息を潜めた獣のようだった。",
+          "reason": "舞台が廃都市であることはうかがえるが、南部・旧式自走砲基地跡・身を隠すという核心要素には届かない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 3,
+          "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n夜の廃都市は、息を潜めた獣のようだった。\n高架道路の骨組みだけが残った影の下、\nロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 3,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_3",
+          "text": "追撃者の影が崩落孔から飛び降りてきた。",
+          "reason": "追跡や緊迫した状況は示唆するが、当人たちが基地跡に身を隠したという出来事を直接述べていない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "追撃者の影が崩落孔から飛び降りてきた。\n赤い単眼レンズを持つ黒い強化兵。\nその姿を見た瞬間、ロゼッタの内部記憶が再びフラッシュする。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 2,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群にはロゼッタとホーゲルが一緒に行動している場面や、廃都市で追撃者に遭遇している場面はあるが、「廃都市南部の旧式自走砲基地跡」に「身を隠す」という出来事そのものを述べた証拠は見当たらない。場所・行為の両方が欠けており、核心は支持されていない。",
+      "final_reasoning": "claim の核心は、ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠すという具体的な出来事の発生である。提示された候補は二人の共在や廃都市での状況を示すにとどまり、隠れる行為も特定の場所も本文上で確認できない。そのため、この claim は unsupported と判定する。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0163.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0178",
+      "source_item_id": "item_0178",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "ロゼッタと皇帝のデュエルが始まる。",
+      "claim_text": "ロゼッタと皇帝のデュエルが始まる。",
+      "subject": "ロゼッタと皇帝のデュエル",
+      "predicate": "始まる",
+      "object": "",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "壱式がロゼッタをロックオンする。",
+        "ロゼッタの身体が勝手に動き出す。",
+        "ロゼッタの本能が覚醒する。"
+      ],
+      "evidence_summary": "壱式がロゼッタをロックオンする。 / ロゼッタの身体が勝手に動き出す。 / ロゼッタの本能が覚醒する。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "壱式がロゼッタをロックオンする。",
+          "reason": "戦闘的な緊張や対立の兆候は示すが、皇帝とのデュエル開始そのものは示していない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "壱式がロゼッタをロックオンする。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 2,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_2",
+          "text": "ロゼッタの身体が勝手に動き出す。",
+          "reason": "ロゼッタ側の行動開始を示す可能性はあるが、デュエルの開始や相手が皇帝であることは本文から確認できない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 3,
+          "source_paragraph": "ロゼッタの身体が勝手に動き出す。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 3,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_4",
+          "text": "ロゼッタの本能が覚醒する。",
+          "reason": "戦闘準備のような文脈には近いが、デュエルという出来事の発生を直接支える証拠ではない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 5,
+          "source_paragraph": "ロゼッタの本能が覚醒する。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 5,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群にはロゼッタの覚醒や身体の反応、壱式によるロックオンなど、戦闘前後を連想させる描写はあるが、「ロゼッタと皇帝のデュエルが始まる」と直接述べる証拠は見当たらない。デュエルの当事者として皇帝が関与し、開始したことを示す本文が不足している。",
+      "final_reasoning": "claim の核心は「ロゼッタと皇帝のデュエル」という出来事が実際に始まることだが、候補文にはその開始場面も、相手が皇帝であることも明示されていない。関連しそうな描写はあるものの、いずれも状況的・間接的であり、出来事の発生を直接裏づけるには不十分である。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0178.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0181",
+      "source_item_id": "item_0181",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "claim_text": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+      "subject": "皇帝",
+      "predicate": "攻撃し、ロゼッタが防御する",
+      "object": "ロゼッタ",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の握る黒手が、ロゼッタの腕を掴む。",
+        "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      ],
+      "evidence_summary": "皇帝の握る黒手が、ロゼッタの腕を掴む。 / 精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_2",
+          "text": "皇帝の握る黒手が、ロゼッタの腕を掴む。",
+          "reason": "皇帝からロゼッタへの直接的な身体接触は示しており、対立場面の一部としては関連するが、攻撃とまでは断定しにくく、防御描写もない。",
+          "unit_score": 4,
+          "best_support_score": 4,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match",
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "皇帝の握る黒手が、ロゼッタの腕を掴む。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 5,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_6",
+          "text": "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+          "reason": "ロゼッタが何らかの影響を受けていることは示すが、皇帝がロゼッタを狙って攻撃したことは直接書かれておらず、防御も示されていない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 4,
+          "source_paragraph": "皇帝の影は、スパルタカスを地面に叩きつけた。\n精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 2,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match",
+        "object_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補には皇帝とロゼッタの接触や、ロゼッタが被害を受ける描写はあるが、皇帝がロゼッタを明確に攻撃し、さらにロゼッタが防御したという一連の出来事を直接示す証拠は見当たらない。特に「防御する」部分を支える本文がない。",
+      "final_reasoning": "claim の核心は「皇帝がロゼッタを攻撃し、ロゼッタが防御する」という対立行為の発生である。しかし候補文は、皇帝がロゼッタの腕を掴むことやロゼッタが吹き飛ばされることを示すのみで、攻撃の明示やロゼッタの防御行動を直接裏づけていない。したがって核心部分を支える証拠が不足しており、unsupported と判断する。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0181.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0183",
+      "source_item_id": "item_0183",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "ロゼッタが皇帝に傷を負わせる。",
+      "claim_text": "ロゼッタが皇帝に傷を負わせる。",
+      "subject": "ロゼッタ",
+      "predicate": "傷を負わせる",
+      "object": "皇帝",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+        "皇帝が黒剣を横に流す。"
+      ],
+      "evidence_summary": "ロゼッタの斬撃は逸らされた──だがそこで終わらない。 / 皇帝が黒剣を横に流す。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_6",
+          "text": "ロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+          "reason": "ロゼッタが皇帝に攻撃を試みたことは示すが、傷を負わせたとは書かれておらず、むしろ攻撃が逸らされたことが明示されているため、反対方向の関連証拠として重要。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 4,
+          "source_paragraph": "皇帝が黒剣を横に流す。\nロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 3,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_5",
+          "text": "皇帝が黒剣を横に流す。",
+          "reason": "cand_6 と合わせると、皇帝がロゼッタの攻撃を防いだ流れが読み取れ、負傷発生の直接証拠にはならない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 4,
+          "source_paragraph": "皇帝が黒剣を横に流す。\nロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 3,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match",
+        "object_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群にはロゼッタと皇帝の交戦場面は含まれるが、ロゼッタが皇帝に実際に傷を負わせたことを直接述べる文は見当たらない。せいぜいロゼッタが斬撃を放ったこと、しかしそれが逸らされたことが示されるのみで、claim の核心は支持されていない。",
+      "final_reasoning": "claim の核心は『ロゼッタが皇帝に傷を負わせる』という出来事の発生だが、候補文にはその結果が書かれていない。むしろロゼッタの斬撃は逸らされたとあり、皇帝が傷ついたことを支持しない。したがって、この claim は本文証拠に基づいては unsupported と判定する。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0183.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0186",
+      "source_item_id": "item_0186",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "皇帝がコード《皇帝威臨》を起動する",
+      "claim_text": "皇帝がコード《皇帝威臨》を起動する",
+      "subject": "皇帝",
+      "predicate": "起動する",
+      "object": "コード《皇帝威臨》",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 1,
+      "selected_evidence_texts": [
+        "スパルタカスプログラムが起動しようとするが、",
+        "「帝国皇帝──コード：《皇帝威臨》」"
+      ],
+      "evidence_summary": "スパルタカスプログラムが起動しようとするが、 / 「帝国皇帝──コード：《皇帝威臨》」",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "スパルタカスプログラムが起動しようとするが、",
+          "reason": "「起動」に関する記述ではあるが、起動しようとしているのはコード《皇帝威臨》ではなくスパルタカスプログラムであり、主語も皇帝ではない。",
+          "unit_score": 10,
+          "best_support_score": 10,
+          "direct_support": false,
+          "support_labels": [
+            "event_predicate_match",
+            "event_pattern"
+          ],
+          "focus_match_words": [
+            "起動",
+            "起動しよう"
+          ],
+          "result_rank": 1,
+          "source_paragraph": "スパルタカスプログラムが起動しようとするが、\n皇帝のオリジンがそれを押さえつけている。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 1,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_3",
+          "text": "「帝国皇帝──コード：《皇帝威臨》」",
+          "reason": "コード《皇帝威臨》の存在や名称との対応は示すが、皇帝がそれを起動する出来事自体は示していない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "「帝国皇帝──コード：《皇帝威臨》」",
+          "retrieval_sources": [
+            "vector",
+            "kg"
+          ],
+          "candidate_origin": "vector_plus_kg",
+          "merge_priority": 3.0,
+          "vector_rank": 2,
+          "kg_rank": 1,
+          "kg_score": 2.8833333333333333,
+          "kg_lexical_overlap": 0.3333333333333333,
+          "kg_match_reasons": [
+            {
+              "target_node_id": "char_bf2c13bc11",
+              "target_node_type": "Character",
+              "target_node_name": "皇帝",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_001399",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.8833333333333333,
+              "lexical_overlap": 0.3333333333333333
+            },
+            {
+              "target_node_id": "term_efd16567fc",
+              "target_node_type": "Concept",
+              "target_node_name": "帝国皇帝──コード：《皇帝威臨》",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_001398",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.1333333333333333,
+              "lexical_overlap": 0.3333333333333333
+            }
+          ]
+        }
+      ],
+      "support_labels_used": [
+        "event_predicate_match",
+        "event_pattern",
+        "subject_match"
+      ],
+      "retrieval_origins_used": [
+        "vector",
+        "vector_plus_kg",
+        "kg+vector"
+      ],
+      "selection_summary": "候補には「起動」という語や「コード《皇帝威臨》」への言及はあるが、皇帝がそのコード《皇帝威臨》を起動したと直接述べる本文は見当たらない。最も近いのは別のプログラムの起動未遂と、《皇帝威臨》というコード名の存在を示す断片であり、核心動作の一致には至っていない。",
+      "final_reasoning": "claim の核心は「皇帝が」「コード《皇帝威臨》を」「起動する」という出来事の発生である。提示候補には起動に関する別件の記述とコード名の言及はあるが、この三要素を直接結びつける本文がないため、出来事の発生は支持できない。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0186.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0187",
+      "source_item_id": "item_0187",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "conflict",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "ロゼッタが皇帝に挑む",
+      "claim_text": "ロゼッタが皇帝に挑む",
+      "subject": "ロゼッタ",
+      "predicate": "挑む",
+      "object": "皇帝",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 3,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝の握る黒手が、ロゼッタの腕を掴む。",
+        "ロゼッタは瞠目する。",
+        "皇帝が、剣闘士——？"
+      ],
+      "evidence_summary": "皇帝の握る黒手が、ロゼッタの腕を掴む。 / ロゼッタは瞠目する。 / 皇帝が、剣闘士——？",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "皇帝の握る黒手が、ロゼッタの腕を掴む。",
+          "reason": "ロゼッタと皇帝の直接的な接触がある場面で、対立状況の可能性は示すが、ロゼッタが皇帝に挑んだこと自体は述べていない。",
+          "unit_score": 4,
+          "best_support_score": 4,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match",
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 1,
+          "source_paragraph": "皇帝の握る黒手が、ロゼッタの腕を掴む。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 2,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_2",
+          "text": "ロゼッタは瞠目する。",
+          "reason": "ロゼッタの反応は示されるが、驚愕であって挑戦・対決行動の証拠にはならない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "ロゼッタは瞠目する。\n皇帝が、剣闘士——？",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 1,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_3",
+          "text": "皇帝が、剣闘士——？",
+          "reason": "皇帝に関する認識を示すのみで、ロゼッタが皇帝へ挑む出来事の発生は支えていない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "ロゼッタは瞠目する。\n皇帝が、剣闘士——？",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 1,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match",
+        "object_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群にはロゼッタと皇帝が同一場面にいることを示す記述はあるが、ロゼッタが皇帝に「挑む」という核心動作を直接示す文は見当たらない。皇帝がロゼッタの腕を掴む描写や、ロゼッタが皇帝に驚く反応はあるものの、対決を仕掛ける主体的行動までは確認できない。",
+      "final_reasoning": "claim の核心は「ロゼッタが皇帝に挑む」という対決行為の発生だが、候補文にはその主体的行動が直接書かれていない。確認できるのは接触や驚き、皇帝への言及にとどまり、挑戦・対抗・攻撃などの明示的な出来事証拠が不足している。そのため最終判定は unsupported とする。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0187.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0190",
+      "source_item_id": "item_0190",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "ロゼッタが皇帝に蹴撃を放つ",
+      "claim_text": "ロゼッタが皇帝に蹴撃を放つ",
+      "subject": "ロゼッタ",
+      "predicate": "蹴撃を放つ",
+      "object": "皇帝",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "ロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+        "宙で方向転換し、獣のように皇帝の懐へ潜り込む。"
+      ],
+      "evidence_summary": "ロゼッタの斬撃は逸らされた──だがそこで終わらない。 / 宙で方向転換し、獣のように皇帝の懐へ潜り込む。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_4",
+          "text": "ロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+          "reason": "ロゼッタが攻撃を継続していることは示すが、攻撃の種類は斬撃であり、蹴撃そのものの証拠ではない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 3,
+          "source_paragraph": "皇帝が黒剣を横に流す。\nロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 1,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_6",
+          "text": "宙で方向転換し、獣のように皇帝の懐へ潜り込む。",
+          "reason": "ロゼッタが皇帝へ接近したことは示すが、蹴撃を放ったとは書かれていない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 4,
+          "source_paragraph": "ロゼッタの身体が地面を蹴るでもなく、\n宙で方向転換し、獣のように皇帝の懐へ潜り込む。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 2,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match",
+        "object_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群にはロゼッタと皇帝の近接戦闘を示す記述はあるが、「ロゼッタが皇帝に蹴撃を放つ」という核心動作を直接述べた文は見当たらない。ロゼッタの斬撃や接近、皇帝側の動作は確認できるが、蹴りの発生は支持されていない。",
+      "final_reasoning": "本文候補は、ロゼッタが皇帝と交戦し、斬撃や接近を行っている場面を示している。しかし claim の核心である「皇帝に蹴撃を放つ」という出来事そのものを直接示す記述はない。キーワード上の近さはあるものの、動作の種類が一致しないため unsupported と判断する。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0190.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0194",
+      "source_item_id": "item_0194",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "皇帝がスパルタカスを制御できないことを明かす",
+      "claim_text": "皇帝がスパルタカスを制御できないことを明かす",
+      "subject": "皇帝",
+      "predicate": "明かす",
+      "object": "スパルタカスを制御できないこと",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 0,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [],
+      "evidence_summary": "",
+      "selected_evidence": [],
+      "support_labels_used": [],
+      "retrieval_origins_used": [],
+      "selection_summary": "候補群には皇帝やスパルタカス周辺の設定はあるが、「皇帝がスパルタカスを制御できないことを明かす」という出来事そのものを直接示す記述は見当たらない。皇帝の異常性や過去、スパルタカスの核の喪失には触れているが、制御不能の告白にはつながっていない。",
+      "final_reasoning": "event の検証では、皇帝が実際に『スパルタカスを制御できない』と明かした場面、またはそれと同等の直接記述が必要である。提示候補は皇帝の背景や共生状態、スパルタカスの核の散逸などを述べるのみで、制御不能の告白という核心動作を支えていない。そのため本 claim は unsupported と判定する。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0194.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0201",
+      "source_item_id": "item_0201",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "action",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "皇帝がホーゲルを攻撃する",
+      "claim_text": "皇帝がホーゲルを攻撃する",
+      "subject": "皇帝",
+      "predicate": "攻撃する",
+      "object": "ホーゲル",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "皇帝のオリジンがそれを押さえつけている。",
+        "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。"
+      ],
+      "evidence_summary": "皇帝のオリジンがそれを押さえつけている。 / ホーゲルが錆びた端末でレーダーを確認しながら低く言う。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "皇帝のオリジンがそれを押さえつけている。",
+          "reason": "皇帝側の能動的行為は示すが、対象がホーゲルではなく、攻撃とも明示されていないため核心支持にはならない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 1,
+          "source_paragraph": "スパルタカスプログラムが起動しようとするが、\n皇帝のオリジンがそれを押さえつけている。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 1,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_4",
+          "text": "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。",
+          "reason": "ホーゲルの登場は確認できるが、皇帝との相互作用や攻撃の発生は示されていない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "object_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 4,
+          "source_paragraph": "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 4,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match",
+        "object_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群には「皇帝」と「ホーゲル」が個別に登場する記述はあるが、皇帝がホーゲルを攻撃するという出来事そのものを示す本文は見当たらない。皇帝の行動としては別対象を押さえつける描写や接近描写があるのみで、ホーゲルへの攻撃には結びつかない。",
+      "final_reasoning": "claim の核心は「皇帝が」「ホーゲルを」「攻撃する」という出来事の発生である。しかし候補本文には、皇帝の行為とホーゲルの存在が別々に示されるだけで、両者を結ぶ攻撃行為は記述されていない。したがって、この claim を直接または十分に支持する証拠は不足している。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0201.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0202",
+      "source_item_id": "item_0202",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "event",
+      "subtype": "occurrence",
+      "verification_focus": "verify_event_occurrence",
+      "memory_text": "ロゼッタが帝国軍に捕獲される",
+      "claim_text": "ロゼッタが帝国軍に捕獲される",
+      "subject": "ロゼッタ",
+      "predicate": "捕獲される",
+      "object": "帝国軍",
+      "final_judgement": "unsupported",
+      "claim_confidence": 4,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉",
+        "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった"
+      ],
+      "evidence_summary": "〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉 / 封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_6",
+          "text": "〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉",
+          "reason": "ロゼッタに対して帝国側の何らかの処置が行われた可能性を示すが、捕獲や帝国軍による拘束を直接述べていないため、関連止まりの証拠。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 5,
+          "source_paragraph": "**【帝国中央研究院・極秘文書】\n〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 4,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        },
+        {
+          "candidate_id": "cand_5",
+          "text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+          "reason": "ロゼッタが封印された事実はうかがえるが、捕獲の出来事や実行主体が帝国軍であることは示されていない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 4,
+          "source_paragraph": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 3,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群にはロゼッタへの言及や、帝国関連文書・封印処置報告への言及はあるが、「帝国軍に捕獲される」という出来事そのものを直接述べた文は見当たらない。封印や帝国との関係は示唆されるものの、捕獲の発生主体・行為は本文上で確認できない。",
+      "final_reasoning": "claim の核心は「ロゼッタが帝国軍に捕獲される」という出来事の発生である。しかし候補本文には、ロゼッタへの言及や封印処置の記録はあっても、帝国軍がロゼッタを捕獲したと直接示す記述がない。封印と捕獲は同一とは限らず、主体も帝国軍と明記されていないため、現状では unsupported と判断する。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0202.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0203",
+      "source_item_id": "item_0203",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "unresolved",
+      "subtype": "identity_gap",
+      "verification_focus": "verify_unresolved_status",
+      "memory_text": "赤髪の少女",
+      "claim_text": "赤髪の少女",
+      "subject": "赤髪の少女",
+      "predicate": "",
+      "object": "",
+      "final_judgement": "unsupported",
+      "claim_confidence": 4,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。"
+      ],
+      "evidence_summary": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+          "reason": "「赤髪の少女」という対象の存在自体には触れているが、identity_gap としての未解決性、すなわち正体不明・誰なのか不明であることは示していないため、関連証拠にとどまる。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 1,
+          "source_paragraph": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 1,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群の中で「赤髪の少女」に直接触れているのは1件のみで、その文も少女の正体や未解決性を示すものではなく、追跡対象として言及しているにとどまる。その他の候補は claim の核心と無関係である。",
+      "final_reasoning": "この claim は unresolved / identity_gap であり、「赤髪の少女」の正体が未解明であることを本文が示している必要がある。しかし提示候補には、少女が追跡対象らしいことを示す文はあっても、誰なのか不明である、正体が伏せられている、探索対象になっているといった未解決性の直接証拠がない。したがって claim の核心は支持されない。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0203.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0204",
+      "source_item_id": "item_0204",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "unresolved",
+      "subtype": "world_gap",
+      "verification_focus": "verify_unresolved_status",
+      "memory_text": "静域の室",
+      "claim_text": "静域の室",
+      "subject": "静域の室",
+      "predicate": "",
+      "object": "",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "廃都圏地下第七区画に封印施設“静域の室”を設置。"
+      ],
+      "evidence_summary": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_1",
+          "text": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+          "reason": "「静域の室」という対象の存在と、封印施設として設置された事実は示しているため、対象同定には有効。ただし未解決要素や世界の空白として扱う根拠までは示していない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 1,
+          "source_paragraph": "廃都圏地下第七区画に封印施設“静域の室”を設置。\n所在は機密扱いとし、記録上は“実験区画崩落に伴う消失”として偽装。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 1,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補の中で「静域の室」に直接触れているのは、地下第七区画に封印施設として設置されたという記述のみです。しかし unresolved/world_gap として重要な未解明性・不明性・探索対象であることは本文から確認できません。",
+      "final_reasoning": "この claim は unresolved の検証であり、単に「静域の室」が存在するだけでなく、その正体・所在・機能などが未解明であることを示す証拠が必要です。提示候補では「静域の室」が封印施設として設置されたことしか確認できず、未解決性そのものは立証されていません。したがって claim の核心は支持不足です。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0204.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0207",
+      "source_item_id": "item_0207",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "world_constraint",
+      "subtype": "rule",
+      "verification_focus": "verify_world_rule",
+      "memory_text": "機械化剣闘士は命を失わない闘争の器として造られた。",
+      "claim_text": "機械化剣闘士は命を失わない闘争の器として造られた。",
+      "subject": "機械化剣闘士",
+      "predicate": "造られた",
+      "object": "命を失わない闘争の器として",
+      "final_judgement": "unsupported",
+      "claim_confidence": 1,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 2,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 2,
+      "selected_evidence_texts": [
+        "そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた",
+        "彼の戦法──反応速度、洞察、反乱者としての“生存戦術”を模倣し、"
+      ],
+      "evidence_summary": "そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた / 彼の戦法──反応速度、洞察、反乱者としての“生存戦術”を模倣し、",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_2",
+          "text": "そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた",
+          "reason": "機械化剣闘士が闘技場で戦う存在であることは示すが、製造目的や『命を失わない』性質には触れていないため、関連はあるが核心支持には至らない。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 1,
+          "source_paragraph": "各惑星に、巨大な闘技場が建てられた。\n古代地球のコロッセオを模して造られた石と光の円環。\n星の大気を震わせる無数の歓声。\nそこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた\nリングに降る照明は、まるで神々の目のように剣闘士を照らし出す。",
+          "retrieval_sources": [
+            "vector",
+            "kg"
+          ],
+          "candidate_origin": "vector_plus_kg",
+          "merge_priority": 3.0,
+          "vector_rank": 1,
+          "kg_rank": 2,
+          "kg_score": 2.55,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": [
+            {
+              "target_node_id": "term_97c2949137",
+              "target_node_type": "Concept",
+              "target_node_name": "機械化剣闘士",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_000361",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.55,
+              "lexical_overlap": 0.0
+            },
+            {
+              "target_node_id": "term_f35da86d29",
+              "target_node_type": "Concept",
+              "target_node_name": "剣闘士",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_000362",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.05,
+              "lexical_overlap": 0.0
+            }
+          ]
+        },
+        {
+          "candidate_id": "cand_5",
+          "text": "彼の戦法──反応速度、洞察、反乱者としての“生存戦術”を模倣し、",
+          "reason": "闘争や生存に関する設計思想を連想させるが、対象は機械兵士の脳へのアルゴリズム刻印であり、機械化剣闘士が『命を失わない闘争の器として造られた』という規則を直接示していない。",
+          "unit_score": 0,
+          "best_support_score": 0,
+          "direct_support": false,
+          "support_labels": [],
+          "focus_match_words": [],
+          "result_rank": 2,
+          "source_paragraph": "その名は、はるか古代、奴隷剣闘士たちの抵抗戦で名を馳せた伝説の剣闘士\n「スパルタカス」にちなむ。\n彼の戦法──反応速度、洞察、反乱者としての“生存戦術”を模倣し、\n機械兵士の脳に直接刻み込む禁断の闘争アルゴリズム。",
+          "retrieval_sources": [
+            "vector",
+            "kg"
+          ],
+          "candidate_origin": "vector_plus_kg",
+          "merge_priority": 3.0,
+          "vector_rank": 3,
+          "kg_rank": 13,
+          "kg_score": 2.05,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": [
+            {
+              "target_node_id": "term_f35da86d29",
+              "target_node_type": "Concept",
+              "target_node_name": "剣闘士",
+              "relation_scope": "matched_node",
+              "mention_edge_id": "edge_000848",
+              "mention_direction": "chunk_to_target",
+              "kg_score": 2.05,
+              "lexical_overlap": 0.0
+            }
+          ]
+        }
+      ],
+      "support_labels_used": [
+        "subject_match"
+      ],
+      "retrieval_origins_used": [
+        "vector_plus_kg",
+        "kg+vector"
+      ],
+      "selection_summary": "候補群には機械化剣闘士が闘技場に立つことや、闘争アルゴリズム・生存戦術に関する記述はあるが、「命を失わない」「闘争の器として造られた」という世界規則を直接述べる証拠は見当たらない。造られた対象も闘技場であり、機械化剣闘士そのものの設計目的を示していない。",
+      "final_reasoning": "この claim の核心は、機械化剣闘士の存在目的が『命を失わない闘争の器』であるという世界設定上のルールにある。提示された候補は、闘技場・観客の熱狂・闘争アルゴリズムなど周辺情報にとどまり、機械化剣闘士の不死性や製造目的を本文で直接述べていない。そのため、関連性はあるものの、最終判定は unsupported が妥当である。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0207.json"
+    },
+    {
+      "memory_id": "kg_rag_mem_0210",
+      "source_item_id": "item_0210",
+      "source_stage": "phase1-kg-rag-verified-items",
+      "retrieval_method": "vector_plus_kg_v3",
+      "item_type": "world_constraint",
+      "subtype": "condition",
+      "verification_focus": "verify_world_condition",
+      "memory_text": "ロゼッタは人工心臓を持っている。",
+      "claim_text": "ロゼッタは人工心臓を持っている。",
+      "subject": "ロゼッタ",
+      "predicate": "持っている",
+      "object": "人工心臓",
+      "final_judgement": "unsupported",
+      "claim_confidence": 5,
+      "memory_strength": "excluded",
+      "memory_policy": "excluded",
+      "usage_policy": "do_not_use_for_generation",
+      "review_required": true,
+      "num_support_candidates": 6,
+      "num_selected_evidence": 1,
+      "num_direct_support_evidence": 0,
+      "num_vector_plus_kg_evidence": 0,
+      "selected_evidence_texts": [
+        "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。"
+      ],
+      "evidence_summary": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+      "selected_evidence": [
+        {
+          "candidate_id": "cand_6",
+          "text": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+          "reason": "ロゼッタに義手があることは示しており、身体の一部が人工物である可能性はうかがえるが、心臓については全く述べていないため間接的な関連にとどまる。",
+          "unit_score": 2,
+          "best_support_score": 2,
+          "direct_support": false,
+          "support_labels": [
+            "subject_match"
+          ],
+          "focus_match_words": [],
+          "result_rank": 5,
+          "source_paragraph": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+          "retrieval_sources": [
+            "vector"
+          ],
+          "candidate_origin": "vector",
+          "merge_priority": 2.0,
+          "vector_rank": 5,
+          "kg_rank": null,
+          "kg_score": 0.0,
+          "kg_lexical_overlap": 0.0,
+          "kg_match_reasons": []
+        }
+      ],
+      "support_labels_used": [
+        "subject_match"
+      ],
+      "retrieval_origins_used": [
+        "vector"
+      ],
+      "selection_summary": "候補群にはロゼッタの身体状態や義手に関する描写はあるが、人工心臓の存在を直接示す本文は見当たらない。人工的な身体改造を示唆する要素は一部あるものの、claim の核心である「人工心臓を持っている」までは支えられていない。",
+      "final_reasoning": "support candidates の本文には、ロゼッタの拘束、身体の異常、義手の存在などは書かれているが、「人工心臓」を持つことを示す直接証拠はない。義手の存在から身体改造一般を推測することはできても、心臓という特定器官までは飛躍が大きい。そのためこの claim は unsupported と判定する。",
+      "status": "success",
+      "source_file": "phase1_kg_rag_select_item_0210.json"
+    }
+  ]
+}

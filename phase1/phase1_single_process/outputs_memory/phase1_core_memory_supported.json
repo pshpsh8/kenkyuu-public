@@ -1,0 +1,5633 @@
+[
+  {
+    "memory_id": "mem_000001",
+    "source_item_id": "item_0001",
+    "item_type": "character",
+    "claim": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+    "memory_text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+        "reason": "claim と同一の文であり、主体「ロゼッタ」と状態変化「呼吸を始めた」を直接明示しているため。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match",
+          "focus_hint_match"
+        ],
+        "focus_match_words": [
+          "呼吸を始めた",
+          "始めた"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。\n冷たい空気が胸に流れ込み、眠りの世界から意識が浮上してゆく。"
+      }
+    ],
+    "evidence_summary": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000003",
+    "source_item_id": "item_0003",
+    "item_type": "character",
+    "claim": "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。",
+    "memory_text": "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。",
+        "reason": "claim_text とほぼ完全一致で、主体・場所・状態・動作の核心を直接支えている。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "横たわっていた"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\nホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。\n内部ユニットの冷却がようやく安定し、頭の中の警告表示も徐々に消えていく。"
+      }
+    ],
+    "evidence_summary": "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000004",
+    "source_item_id": "item_0004",
+    "item_type": "character",
+    "claim": "ロゼッタ、お前の右腕はもう武器にはならん",
+    "memory_text": "ロゼッタ、お前の右腕はもう武器にはならん",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「ロゼッタ、お前の右腕はもう武器にはならん。",
+        "reason": "claim の文言そのものが含まれており、ロゼッタの右腕が武器にならないという身体状態を直接示しているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "右腕はもう武器にはならん"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「ロゼッタ、お前の右腕はもう武器にはならん。\nだから――武器は別に持て。\n軽くて、扱いやすくて、壊れても代わりが作れるものを」"
+      }
+    ],
+    "evidence_summary": "「ロゼッタ、お前の右腕はもう武器にはならん。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000005",
+    "source_item_id": "item_0005",
+    "item_type": "character",
+    "claim": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+    "memory_text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+        "reason": "claim の主体・対象・動作がそのまま明示されており、核心を直接支持しているため。",
+        "unit_score": 7,
+        "best_support_score": 7,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "focus_hint_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "握り直す"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n夜の廃都市は、息を潜めた獣のようだった。\n高架道路の骨組みだけが残った影の下、\nロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。"
+      }
+    ],
+    "evidence_summary": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000006",
+    "source_item_id": "item_0006",
+    "item_type": "character",
+    "claim": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "memory_text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+        "reason": "claim_text と同一であり、主体（ロゼッタとホーゲル）、行為（身を滑り込ませた）、対象（その陰）が直接明示されている。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "身を滑り込ませた"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+      }
+    ],
+    "evidence_summary": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000007",
+    "source_item_id": "item_0007",
+    "item_type": "character",
+    "claim": "ロゼッタは、即席の盾を構えた。",
+    "memory_text": "ロゼッタは、即席の盾を構えた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタは、即席の盾を構えた。",
+        "reason": "主語・対象・動作が claim と一致しており、即席の盾を構えたという核心を直接示している。",
+        "unit_score": 7,
+        "best_support_score": 7,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "focus_hint_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "即席の盾を構えた",
+          "構えた"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\nロゼッタは、即席の盾を構えた。\n右義手は、弱い。出力は本来より程遠い。\n手にしている“スクラップブレードは”。一撃で刃こぼれする可能性もある。"
+      }
+    ],
+    "evidence_summary": "ロゼッタは、即席の盾を構えた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000008",
+    "source_item_id": "item_0008",
+    "item_type": "character",
+    "claim": "ロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。",
+    "memory_text": "ロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "それはロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。",
+        "reason": "claim の主語・対象・状態（内部に埋め込まれた封印された演算回路の覚醒音）が直接明示されているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "脈動。\n心臓ではない。\nそれはロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。"
+      }
+    ],
+    "evidence_summary": "それはロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000009",
+    "source_item_id": "item_0009",
+    "item_type": "character",
+    "claim": "ロゼッタはふらつきながら膝をついた。",
+    "memory_text": "ロゼッタはふらつきながら膝をついた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタはふらつきながら膝をついた。",
+        "reason": "claim と同一内容であり、主体・動作・様態が直接一致しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n黒龍兵の残骸が煙を上げる中、\nロゼッタはふらつきながら膝をついた。"
+      }
+    ],
+    "evidence_summary": "ロゼッタはふらつきながら膝をついた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000011",
+    "source_item_id": "item_0011",
+    "item_type": "character",
+    "claim": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+    "memory_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。",
+        "reason": "claim の核心である『ロゼッタとホーゲルが対峙した黒鎧の巨影＝皇帝』をそのまま直接述べており、同一性の証拠として最も強い。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "identity_pattern",
+          "direct_support"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "廃都市の空気は、夜が落ちると一層重く沈む。\nロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。"
+      }
+    ],
+    "evidence_summary": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000012",
+    "source_item_id": "item_0012",
+    "item_type": "character",
+    "claim": "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。",
+    "memory_text": "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。",
+        "reason": "claim全文と一致しており、核心である視界の揺れと荒い呼吸の両方を直接述べている。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n瓦礫の闘技場に響く金属音は、もう遠くに聞こえた。\nロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。\n皇帝は、黒い影のように微動だにせず立っていた。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "ロゼッタの視界は揺れていた。",
+        "reason": "claim前半の「視界は揺れ」を直接支持する補強証拠である。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。\nロゼッタの視界は揺れていた。\n意識は薄れかけている。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。",
+        "reason": "視界の揺れに加え、全体としてロゼッタが著しく消耗・不安定な身体状態にあることを補強する。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。\nロゼッタの視界は揺れていた。\n意識は薄れかけている。"
+      }
+    ],
+    "evidence_summary": "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。 / ロゼッタの視界は揺れていた。 / ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000013",
+    "source_item_id": "item_0013",
+    "item_type": "character",
+    "claim": "ロゼッタの視界は完全にひっくり返った。",
+    "memory_text": "ロゼッタの視界は完全にひっくり返った。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタの視界は完全にひっくり返った。",
+        "reason": "claim の核心である「ロゼッタの視界は完全にひっくり返った」をそのまま直接述べており、状態変化を明示的に支持している。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "視界は完全にひっくり返った"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n赤い閃光の突撃が炸裂した瞬間、\nロゼッタの視界は完全にひっくり返った。"
+      }
+    ],
+    "evidence_summary": "ロゼッタの視界は完全にひっくり返った。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000014",
+    "source_item_id": "item_0014",
+    "item_type": "character",
+    "claim": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+    "memory_text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+        "reason": "claim_text と主体・動作ともに一致しており、核心を直接示す証拠である。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "肩で息をしながら笑った"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。\n赤い瞳が燃え、身体中から噴き上がる熱が空気をゆがめる。"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "ロゼッタは肩で息をしながらも、笑った。",
+        "reason": "表現はやや異なるが、ロゼッタが肩で息をしつつ笑ったという同じ行為を補強している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ロゼッタは肩で息をしながらも、笑った。"
+      }
+    ],
+    "evidence_summary": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。 / ロゼッタは肩で息をしながらも、笑った。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000015",
+    "source_item_id": "item_0015",
+    "item_type": "character",
+    "claim": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。",
+    "memory_text": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。",
+        "reason": "claim の核心である『暴走状態のロゼッタ』『蹴撃』『皇帝の黒鎧』『わずかな傷』をそのまま直接述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n廃都市の中心で、赤黒い粉塵が渦を巻いていた。\n暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。\nその一瞬、熱が散るように火花が散った。"
+      }
+    ],
+    "evidence_summary": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000016",
+    "source_item_id": "item_0016",
+    "item_type": "character",
+    "claim": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+    "memory_text": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+        "reason": "claim_text と一致しており、主体・状態変化・状況描写の核心を直接示している。",
+        "unit_score": 3,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match"
+        ],
+        "focus_match_words": [
+          "硬直"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n少し長めになってますがお楽しみください\n右腕を失ったロゼッタの身体が、突然、石像のように硬直した。\n筋肉が凍りついたように動かず、赤い視界が暗転していく。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "ロゼッタの身体は硬直したまま、声すら出せない。",
+        "reason": "身体の硬直状態が実際に続いていることを補強している。",
+        "unit_score": 3,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match"
+        ],
+        "focus_match_words": [
+          "硬直"
+        ],
+        "result_rank": 2,
+        "source_paragraph": "皇帝の影の指先が、スパルタカスの“意識核”へ触れる。\n深紅の火が凍り、精神世界が軋む。\nロゼッタの身体は硬直したまま、声すら出せない。"
+      }
+    ],
+    "evidence_summary": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。 / ロゼッタの身体は硬直したまま、声すら出せない。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000017",
+    "source_item_id": "item_0017",
+    "item_type": "character",
+    "claim": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+    "memory_text": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+        "reason": "claim の核心である『皇帝の必殺の一撃』『右腕を失った』『他の箇所もほとんど無事ではない』をすべて直接述べているため。",
+        "unit_score": 8,
+        "best_support_score": 8,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "state_pattern",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "身体は"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。\nだが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "ロゼッタの身体は地面に片膝をついたまま、動かない。",
+        "reason": "重篤な身体状態を補強するが、右腕喪失や原因である皇帝の一撃までは示していないため補助的証拠。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "身体は"
+        ],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタの身体は地面に片膝をついたまま、動かない。\n戦う意思も、防ぐ力も、そこにはもう存在しなかった。"
+      }
+    ],
+    "evidence_summary": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。 / ロゼッタの身体は地面に片膝をついたまま、動かない。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000018",
+    "source_item_id": "item_0018",
+    "item_type": "character",
+    "claim": "彼はロゼッタの前に身を投げ出した。",
+    "memory_text": "彼はロゼッタの前に身を投げ出した。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。",
+        "reason": "主語・対象・行為が claim と直接一致しており、出来事の核心をそのまま明示しているため。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "身を投げ出した"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。\n盾にもならない細い身体。\nそれでも、その背中は確かに“守る”と語っていた。"
+      }
+    ],
+    "evidence_summary": "黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000019",
+    "source_item_id": "item_0019",
+    "item_type": "character",
+    "claim": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」",
+    "memory_text": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」",
+        "reason": "claim_text そのものと一致しており、ホーゲルが自分を『ただの修理屋』と直接名乗っているため、identity の核心を直接支持する。",
+        "unit_score": 7,
+        "best_support_score": 7,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "focus_hint_match",
+          "identity_pattern",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "修理屋"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」"
+      }
+    ],
+    "evidence_summary": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000020",
+    "source_item_id": "item_0020",
+    "item_type": "character",
+    "claim": "修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。",
+    "memory_text": "修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "機械棺桶の再起動を成功させた張本人、修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。",
+        "reason": "claimの主体・動作・移動先がほぼ完全に一致しており、核心を直接支持している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "機械棺桶の再起動を成功させた張本人、修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。\n白髪を後ろで束ね、重い工具袋を抱えたその姿は、技師というより古い鍛冶屋のようだ。"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "reason": "腕を取る／手を引く、急ぐ／走り出すという点で近く、補強証拠になる。ただし移動先は一致しない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「急げ！」\nホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+      }
+    ],
+    "evidence_summary": "機械棺桶の再起動を成功させた張本人、修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。 / ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000021",
+    "source_item_id": "item_0021",
+    "item_type": "character",
+    "claim": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。",
+    "memory_text": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。",
+        "reason": "claim_text と同一であり、ホーゲルが左肩を押さえている状態を直接かつ明示的に示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。\n彼の工具袋が盾代わりになり、致命傷は免れた。\nそれでも衝撃は激しく、呼吸は荒い。"
+      }
+    ],
+    "evidence_summary": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000022",
+    "source_item_id": "item_0022",
+    "item_type": "character",
+    "claim": "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。",
+    "memory_text": "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。",
+        "reason": "claim の内容と一致しており、肩で息をしていること、手首の古い端末を使うこと、周囲の探知状況を確認することの全要素を直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「ここまで来れば、一旦は撒けたはずだ」\nホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。\n端末の画面はところどころノイズが走るが、追跡反応は今のところ出ていない。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。",
+        "reason": "古い端末で周囲の探知・レーダー状況を確認するという行動の核心を別表現で補強している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。"
+      }
+    ],
+    "evidence_summary": "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。 / ホーゲルが錆びた端末でレーダーを確認しながら低く言う。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000023",
+    "source_item_id": "item_0023",
+    "item_type": "character",
+    "claim": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。",
+    "memory_text": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。",
+        "reason": "claim と同一内容を直接述べており、作業台から戻ること、重い足取りであること、ロゼッタの側に立つことの全要素を明示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。"
+      }
+    ],
+    "evidence_summary": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000024",
+    "source_item_id": "item_0024",
+    "item_type": "character",
+    "claim": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "memory_text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+        "reason": "claim_text と同一であり、ホーゲルを含む両者が陰に身を滑り込ませたという核心行動を直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+      }
+    ],
+    "evidence_summary": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000025",
+    "source_item_id": "item_0025",
+    "item_type": "character",
+    "claim": "ホーゲルは駆け寄り、肩を支えた。",
+    "memory_text": "ホーゲルは駆け寄り、肩を支えた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ホーゲルは駆け寄り、肩を支えた。",
+        "reason": "claim の主語と行為内容がそのまま一致しており、出来事の核心動作を直接示しているため。",
+        "unit_score": 7,
+        "best_support_score": 7,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match",
+          "focus_hint_match"
+        ],
+        "focus_match_words": [
+          "駆け寄り",
+          "肩を支えた",
+          "支えた"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「ロゼッタ！　無茶をしすぎた……！」\nホーゲルは駆け寄り、肩を支えた。"
+      }
+    ],
+    "evidence_summary": "ホーゲルは駆け寄り、肩を支えた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000026",
+    "source_item_id": "item_0026",
+    "item_type": "character",
+    "claim": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。",
+    "memory_text": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。",
+        "reason": "claim の主語・行為・対象・状況がそのまま明示されており、核心を直接支える。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "ログを見ていた"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。"
+      }
+    ],
+    "evidence_summary": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000027",
+    "source_item_id": "item_0027",
+    "item_type": "character",
+    "claim": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+    "memory_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。",
+        "reason": "subject・predicate・object がすべて一致しており、ホーゲルが黒鎧の巨影——皇帝と対峙したという claim の核心を直接支持しているため。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "対峙した"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "廃都市の空気は、夜が落ちると一層重く沈む。\nロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。"
+      }
+    ],
+    "evidence_summary": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000028",
+    "source_item_id": "item_0028",
+    "item_type": "character",
+    "claim": "声の主は、ホーゲル。",
+    "memory_text": "声の主は、ホーゲル。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "声の主は、ホーゲル。",
+        "reason": "claim_text と同一内容であり、声の主の同定を直接述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "声の主は、ホーゲル。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "ホーゲルの声がかすれる。",
+        "reason": "ホーゲルが実際に発声していることを示し、声の主としての同定を補強するため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ホーゲルの声がかすれる。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "ホーゲルが遠くで呟く。",
+        "reason": "ホーゲルがその場で声を発している描写であり、声の主がホーゲルであることと整合するため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ホーゲルが遠くで呟く。"
+      }
+    ],
+    "evidence_summary": "声の主は、ホーゲル。 / ホーゲルの声がかすれる。 / ホーゲルが遠くで呟く。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000031",
+    "source_item_id": "item_0031",
+    "item_type": "character",
+    "claim": "ロゼッタとホーゲルが対峙した黒鎧の巨影皇帝",
+    "memory_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影皇帝",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。",
+        "reason": "claim の内容をほぼそのまま直接述べており、ロゼッタとホーゲルが対峙した黒鎧の巨影の正体が皇帝であることを明示しているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "identity_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "廃都市の空気は、夜が落ちると一層重く沈む。\nロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。"
+      }
+    ],
+    "evidence_summary": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000032",
+    "source_item_id": "item_0032",
+    "item_type": "character",
+    "claim": "赤い爪痕が皇帝に刻まれてた。",
+    "memory_text": "赤い爪痕が皇帝に刻まれてた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "赤い爪痕が皇帝に刻まれてた。",
+        "reason": "claim の主語・対象・述語がそのまま一致しており、核心を直接述べているため。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "刻まれてた"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "赤い爪痕が皇帝に刻まれてた。\nたった数ミリの浅い傷。\nけれど──\n皇帝にとっては“初めての痛み”だった。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "皇帝にとっては“初めての痛み”だった。",
+        "reason": "爪痕による傷が実際に皇帝に生じていたことを補強する周辺描写として有効なため。",
+        "unit_score": 2,
+        "best_support_score": 6,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "赤い爪痕が皇帝に刻まれてた。\nたった数ミリの浅い傷。\nけれど──\n皇帝にとっては“初めての痛み”だった。"
+      }
+    ],
+    "evidence_summary": "赤い爪痕が皇帝に刻まれてた。 / 皇帝にとっては“初めての痛み”だった。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000033",
+    "source_item_id": "item_0033",
+    "item_type": "character",
+    "claim": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+    "memory_text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+        "reason": "claim の主語・述語・比較対象・増大の程度まで一致しており、核心を直接支持している。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "オリジン・コアが作り出す威圧感"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "黒い鎧が鳴らす重い金属音は、都市全体の静寂を裂きながら、刻々と距離を詰めてきた。\n胸に輝く帝国紋章は、血のような赤。\n皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。",
+        "reason": "皇帝の源核が周囲に強い影響を及ぼしている補強証拠になるが、闘技場時点との比較や『数倍』までは示していない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "state_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "地面が、心臓の鼓動のように一度だけ震えた。\n黒衛兵たちが膝をつく。\n彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。\n皇帝が一歩だけ前へ踏み出した瞬間、世界そのものが軋んだ。"
+      }
+    ],
+    "evidence_summary": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。 / 彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000034",
+    "source_item_id": "item_0034",
+    "item_type": "character",
+    "claim": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。",
+    "memory_text": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。",
+        "reason": "claim の主語・変化内容・到達程度（“外側”に漏れ出すほど）がすべて一致しており、核心を直接支持している。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。\nそのたびにロゼッタの筋肉が膨れ、赤い紋様が皮膚の上に浮き上がる。\nまるで血管そのものが光になったようだった。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "スパルタカスの咆哮が全てを上塗りしていく。",
+        "reason": "声・咆哮の強大さを示す関連描写であり、cand_1 の内容を周辺的に補強する。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "暴走した意識に引きずられ、ロゼッタの視界が赤く染まる。\n筋繊維が断裂し、ナノマシンが悲鳴を上げながら修復に追いつかない。\nそれでも身体は止まらない。\nスパルタカスの咆哮が全てを上塗りしていく。"
+      }
+    ],
+    "evidence_summary": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。 / スパルタカスの咆哮が全てを上塗りしていく。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000035",
+    "source_item_id": "item_0035",
+    "item_type": "character",
+    "claim": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+    "memory_text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+        "reason": "claim と主語・動作が完全に一致しており、核心行為を直接示している。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "肩で息をしながら笑った"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。\n赤い瞳が燃え、身体中から噴き上がる熱が空気をゆがめる。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "ロゼッタは肩で息をしながらも、笑った。",
+        "reason": "表記ゆれはあるが、『肩で息をしながら笑った』という行為内容を補強している。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタは肩で息をしながらも、笑った。"
+      }
+    ],
+    "evidence_summary": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。 / ロゼッタは肩で息をしながらも、笑った。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000036",
+    "source_item_id": "item_0036",
+    "item_type": "character",
+    "claim": "ロゼッタの体内で“スパルタカス”が怒号のように響く。",
+    "memory_text": "ロゼッタの体内で“スパルタカス”が怒号のように響く。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "スパルタカスの怒号が、制御波を吹き飛ばすように胸の内側から爆ぜた。",
+        "reason": "スパルタカスの怒号がロゼッタの内側から発することを直接示しており、claim の『体内で』『怒号のように響く』に非常に近い。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "スパルタカスの怒号が、制御波を吹き飛ばすように胸の内側から爆ぜた。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "スパルタカス・プログラムが抵抗し、ロゼッタの中で暴れようとする。",
+        "reason": "スパルタカスがロゼッタの内部に存在し作用していることを補強するが、『怒号のように響く』自体は直接述べていないため補助的証拠。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "スパルタカス・プログラムが抵抗し、ロゼッタの中で暴れようとする。"
+      }
+    ],
+    "evidence_summary": "スパルタカスの怒号が、制御波を吹き飛ばすように胸の内側から爆ぜた。 / スパルタカス・プログラムが抵抗し、ロゼッタの中で暴れようとする。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000037",
+    "source_item_id": "item_0037",
+    "item_type": "character",
+    "claim": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。",
+    "memory_text": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。",
+        "reason": "claim の核心である『胸奥に宿っていたスパルタカスの魂が消え失せた』ことを直接明示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。\nだが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。"
+      }
+    ],
+    "evidence_summary": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000038",
+    "source_item_id": "item_0038",
+    "item_type": "character",
+    "claim": "その時、皇帝の背後から、静かに近づく白衣の影があった。",
+    "memory_text": "その時、皇帝の背後から、静かに近づく白衣の影があった。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "その時、皇帝の背後から、静かに近づく白衣の影があった。",
+        "reason": "claim_text と同一であり、白衣の人物が皇帝の背後から静かに近づくという行動の核心を直接示している。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "その時、皇帝の背後から、静かに近づく白衣の影があった。"
+      }
+    ],
+    "evidence_summary": "その時、皇帝の背後から、静かに近づく白衣の影があった。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000039",
+    "source_item_id": "item_0039",
+    "item_type": "organization",
+    "claim": "帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。",
+    "memory_text": "帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」",
+        "reason": "claim の主体（帝国）と行為（旧世代機械兵を再起動し、危険因子を処分するために放つ）がそのまま明示されており、核心を直接支える。",
+        "unit_score": 10,
+        "best_support_score": 10,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "旧世代機械兵を再起動し",
+          "危険因子を",
+          "処分",
+          "するために放っている"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "対象処分は “帝国中枢が自壊する引き金となる” と判断された。",
+        "reason": "処分対象の存在と帝国側の判断を補強するが、旧世代機械兵の再起動・投入までは示していないため補助的証拠にとどまる。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "処分"
+        ],
+        "result_rank": 2,
+        "source_paragraph": "特に当時、帝国兵内部で〈混植因子〉の感染が進行していたため、\n対象処分は “帝国中枢が自壊する引き金となる” と判断された。"
+      }
+    ],
+    "evidence_summary": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」 / 対象処分は “帝国中枢が自壊する引き金となる” と判断された。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000040",
+    "source_item_id": "item_0040",
+    "item_type": "organization",
+    "claim": "帝国の大陸覇権が生まれる",
+    "memory_text": "帝国の大陸覇権が生まれる",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "その隙を突いた帝国の“大陸覇権”が生まれる。",
+        "reason": "claim の述語「大陸覇権が生まれる」とほぼ同一表現で、核心を直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "その隙を突いた帝国の“大陸覇権”が生まれる。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "そして帝国の軍が介入し、“支援”と称して各地を制圧した。",
+        "reason": "帝国の覇権成立に至る具体的行動として、軍事介入と制圧が示されている。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "反乱は成功した。\nそして帝国の軍が介入し、“支援”と称して各地を制圧した。\n大陸は帝国の旗色へと染まっていった。"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "大陸は帝国の旗色へと染まっていった。",
+        "reason": "帝国の支配が大陸規模で拡大した状態を補強しており、「大陸覇権」の内容を裏づける。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "反乱は成功した。\nそして帝国の軍が介入し、“支援”と称して各地を制圧した。\n大陸は帝国の旗色へと染まっていった。"
+      }
+    ],
+    "evidence_summary": "その隙を突いた帝国の“大陸覇権”が生まれる。 / そして帝国の軍が介入し、“支援”と称して各地を制圧した。 / 大陸は帝国の旗色へと染まっていった。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000042",
+    "source_item_id": "item_0042",
+    "item_type": "organization",
+    "claim": "普通の帝国兵が着る親衛装甲とは明らかに異なる",
+    "memory_text": "普通の帝国兵が着る親衛装甲とは明らかに異なる",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "普通の帝国兵が着る親衛装甲とは明らかに異なる、異様な密度を持つ板金。",
+        "reason": "claim の核心である『普通の帝国兵の親衛装甲とは明らかに異なる』という状態を直接述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "重厚な黒い鎧。\n普通の帝国兵が着る親衛装甲とは明らかに異なる、異様な密度を持つ板金。\n表面には数えきれないほどの瘢痕が走り、まるで無数の刃を受け止めながら戦場を歩いてきた証のようだった。"
+      }
+    ],
+    "evidence_summary": "普通の帝国兵が着る親衛装甲とは明らかに異なる、異様な密度を持つ板金。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000043",
+    "source_item_id": "item_0043",
+    "item_type": "organization",
+    "claim": "黒龍部隊の追撃は、想像以上に早かった。",
+    "memory_text": "黒龍部隊の追撃は、想像以上に早かった。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+        "reason": "claim の核心である『黒龍部隊の追撃が想像以上に早かった』を直接そのまま述べており、さらにその理由まで示しているため。",
+        "unit_score": 3,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match"
+        ],
+        "focus_match_words": [
+          "戦闘"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n崩れ落ちた歩道橋の下で、ロゼッタは息を荒げながら身を伏せた。胸の内部ユニットがわずかに過熱し、機械の唸りが鼓動のように全身へ伝わる。\n黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "黒龍部隊の追撃部隊が到達したのだ。",
+        "reason": "追撃が実際に進行し、相手に到達していることを示す補強証拠である。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "その時、地上側で甲高い金属音が弾けた。\n黒龍部隊の追撃部隊が到達したのだ。"
+      }
+    ],
+    "evidence_summary": "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。 / 黒龍部隊の追撃部隊が到達したのだ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000044",
+    "source_item_id": "item_0044",
+    "item_type": "organization",
+    "claim": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。",
+    "memory_text": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。",
+        "reason": "claim の核心である『黒龍部隊の索敵網が完成するのは時間の問題』をそのまま直接述べている。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "索敵網が完成するのは時間の問題"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。\n地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。\nロゼッタは無意識に周囲の音へ反応し、戦闘モードの警戒アルゴリズムが過敏に作動していた。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+        "reason": "索敵・追跡ネットワークが既に機能しつつある状況を示しており、cand_1 の内容を周辺的に補強する。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n崩れ落ちた歩道橋の下で、ロゼッタは息を荒げながら身を伏せた。胸の内部ユニットがわずかに過熱し、機械の唸りが鼓動のように全身へ伝わる。\n黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+      }
+    ],
+    "evidence_summary": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。 / 黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000045",
+    "source_item_id": "item_0045",
+    "item_type": "organization",
+    "claim": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+    "memory_text": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。",
+        "reason": "claim の核心である『遠距離攻撃はリスクが高い』『黒龍部隊のセンサーを壊すには有効』の両方を直接述べている。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。\n小さくて軽い金属を束ねて、バランスを取る。\nそれを高速で投げれば、センサー部に刺さる」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "それを高速で投げれば、センサー部に刺さる」",
+        "reason": "遠距離から投擲してセンサー部を損傷できる具体的な方法を示しており、有効性の補強になる。",
+        "unit_score": 2,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。\n小さくて軽い金属を束ねて、バランスを取る。\nそれを高速で投げれば、センサー部に刺さる」"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "「止まる。強化兵の弱点は“視覚センサーの露出”だからな」",
+        "reason": "センサー攻撃が実際に機能する理由を説明しており、センサー破壊・無力化の有効性を補足している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ロゼッタは驚く。\n「そんな即席の武器でセンサーが止まるの？」\n「止まる。強化兵の弱点は“視覚センサーの露出”だからな」"
+      }
+    ],
+    "evidence_summary": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。 / それを高速で投げれば、センサー部に刺さる」 / 「止まる。強化兵の弱点は“視覚センサーの露出”だからな」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000046",
+    "source_item_id": "item_0046",
+    "item_type": "organization",
+    "claim": "黒龍部隊の精鋭兵。",
+    "memory_text": "黒龍部隊の精鋭兵。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "黒龍部隊の精鋭兵。",
+        "reason": "claim_text と一致しており、黒龍部隊における役割・位置づけとして『精鋭兵』であることを直接示している。",
+        "unit_score": 3,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match"
+        ],
+        "focus_match_words": [
+          "部隊"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "黒龍部隊の精鋭兵。\n“対機械化特化”の異能兵士黒龍特化異能兵。"
+      }
+    ],
+    "evidence_summary": "黒龍部隊の精鋭兵。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000048",
+    "source_item_id": "item_0048",
+    "item_type": "organization",
+    "claim": "皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+    "memory_text": "皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+        "reason": "claim と同一内容がほぼそのまま記されており、主体と行為の核心を直接示しているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "皇城制圧を試みる"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。\n皇帝、所在不明。”"
+      }
+    ],
+    "evidence_summary": "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000049",
+    "source_item_id": "item_0049",
+    "item_type": "organization",
+    "claim": "閲覧権限：十二枢機軍評議会のみ",
+    "memory_text": "閲覧権限：十二枢機軍評議会のみ",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "閲覧権限：十二枢機軍評議会のみ",
+        "reason": "claim の核心である閲覧権限の限定先をそのまま直接記載しており、権限設定を明示しているため。",
+        "unit_score": 3,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match"
+        ],
+        "focus_match_words": [
+          "権限"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "分類：最上位機密（皇帝直轄）\n閲覧権限：十二枢機軍評議会のみ"
+      }
+    ],
+    "evidence_summary": "閲覧権限：十二枢機軍評議会のみ",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000050",
+    "source_item_id": "item_0050",
+    "item_type": "organization",
+    "claim": "それが、旧帝国最強の親衛隊〈黒衛兵〉",
+    "memory_text": "それが、旧帝国最強の親衛隊〈黒衛兵〉",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "それが、旧帝国最強の親衛隊——〈黒衛兵〉。",
+        "reason": "claim の主語「黒衛兵」と述語「旧帝国最強の親衛隊である」を直接対応させて明示しており、役割・位置づけの核心をそのまま支えている。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "focus_hint_match"
+        ],
+        "focus_match_words": [
+          "親衛"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "それが、旧帝国最強の親衛隊——〈黒衛兵〉。\nかつて各地の闘技場で最強の名を欲しいままにした“元・剣闘士”で構成された最強の精鋭である。"
+      }
+    ],
+    "evidence_summary": "それが、旧帝国最強の親衛隊——〈黒衛兵〉。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000052",
+    "source_item_id": "item_0052",
+    "item_type": "term",
+    "claim": "かつて大陸全体が熱狂した　”剣闘士”",
+    "memory_text": "かつて大陸全体が熱狂した　”剣闘士”",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "かつて大陸全体が熱狂した　”剣闘士”　ある事件においてそれは人々の記憶から消えていった",
+        "reason": "claim の核心である『かつて大陸全体が熱狂した剣闘士』を直接そのまま述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "かつて大陸全体が熱狂した　”剣闘士”　ある事件においてそれは人々の記憶から消えていった\n存在自体が伝説になったころ、廃都市を一人の男が　”あるもの”　を探してさまよっていた\n果たして彼の目的は？　伝説の存在と言われた　”剣闘士”　が今蘇る"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた",
+        "reason": "剣闘士が人々を熱狂させたという補強にはなるが、『大陸全体』や過去の定義を直接述べるものではないため補助的証拠。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "各惑星に、巨大な闘技場が建てられた。\n古代地球のコロッセオを模して造られた石と光の円環。\n星の大気を震わせる無数の歓声。\nそこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた\nリングに降る照明は、まるで神々の目のように剣闘士を照らし出す。"
+      }
+    ],
+    "evidence_summary": "かつて大陸全体が熱狂した　”剣闘士”　ある事件においてそれは人々の記憶から消えていった / そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000053",
+    "source_item_id": "item_0053",
+    "item_type": "term",
+    "claim": "「……お前は本当に剣闘士のままだな」",
+    "memory_text": "「……お前は本当に剣闘士のままだな」",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「……お前は本当に剣闘士のままだな」",
+        "reason": "claim_text と完全一致しており、剣闘士という属性・見なしが直接述べられているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「……お前は本当に剣闘士のままだな」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "「理由は簡単だよ……“あいつが一番強い剣闘士だからだ”。」",
+        "reason": "剣闘士が人物属性・呼称として使われている追加例であり、cand_1 の解釈を補強する。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ホーゲルは苦い息を漏らした。\n「理由は簡単だよ……“あいつが一番強い剣闘士だからだ”。」"
+      }
+    ],
+    "evidence_summary": "「……お前は本当に剣闘士のままだな」 / 「理由は簡単だよ……“あいつが一番強い剣闘士だからだ”。」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000055",
+    "source_item_id": "item_0055",
+    "item_type": "term",
+    "claim": "皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。",
+    "memory_text": "皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で",
+        "reason": "claim の主語・時制・場所・身分・最強性までをほぼそのまま直接述べており、核心を全面的に支持している。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "だった"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "ホーゲルは頷き、続ける。\n「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で\n”剣闘士として”　戦っていた　強かった強すぎたんだ\nだけど、その強さを怖れた宮廷が……あいつを“処分”じゃなく“利用”する道を選んだ。」"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "“戦って勝ったから”皇帝になったんだ。」",
+        "reason": "皇帝が武力・戦いによって地位を得たことを示し、剣闘士としての過去像を補強するが、単独では claim 全体を定義しないため補助的証拠。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "definition_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「本当だよ。大陸を統一したのも、政治じゃない。\n“戦って勝ったから”皇帝になったんだ。」"
+      }
+    ],
+    "evidence_summary": "「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で / “戦って勝ったから”皇帝になったんだ。」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000056",
+    "source_item_id": "item_0056",
+    "item_type": "term",
+    "claim": "立てって言われたら立つんだよ、剣闘士ってのはなァ！",
+    "memory_text": "立てって言われたら立つんだよ、剣闘士ってのはなァ！",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "立てって言われたら立つんだよ、剣闘士ってのはなァ！』",
+        "reason": "claim_text と実質的に同一であり、剣闘士とはどういうものかを直接述べた定義的表現だから。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "『おいおい、忘れたのか？\nてめぇの身体ん中に仕込まれた“反逆者”だよ。\n立てって言われたら立つんだよ、剣闘士ってのはなァ！』"
+      }
+    ],
+    "evidence_summary": "立てって言われたら立つんだよ、剣闘士ってのはなァ！』",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000057",
+    "source_item_id": "item_0057",
+    "item_type": "term",
+    "claim": "元剣闘士としては惜しいが、実験体としての価値は依然として高い。",
+    "memory_text": "元剣闘士としては惜しいが、実験体としての価値は依然として高い。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "「元剣闘士としては惜しいが、実験体としての価値は依然として高い。",
+        "reason": "claim_text と実質的に同一であり、核心である『元剣闘士としては惜しい』『実験体としての価値は高い』の両方を直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "「元剣闘士としては惜しいが、実験体としての価値は依然として高い。\nスパルタカスの核を保持していた身体……　”あやつ”　が喉から手が出るほど欲しがるだろう」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "剣闘士としての自分にとって“片腕が使えない”という事実は致命的だった。",
+        "reason": "剣闘士としての価値・能力が大きく損なわれていることを示し、『惜しい』という評価の背景を補強する。",
+        "unit_score": 2,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "剣闘士としての自分にとって“片腕が使えない”という事実は致命的だった。\n弱い義手は、彼女の動きのほとんどを制限する。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "握力も反応速度も、元・剣闘士としては笑うしかないほど低い。",
+        "reason": "元剣闘士としての性能低下を具体化しており、剣闘士としては不十分になったという文脈を補助的に支える。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "刃はドローンのブレードを削って鍛え直しただけの粗末なもの。\n右手は旧世界製ではなく、完全に旧式の弱いモデル。\n握力も反応速度も、元・剣闘士としては笑うしかないほど低い。"
+      }
+    ],
+    "evidence_summary": "「元剣闘士としては惜しいが、実験体としての価値は依然として高い。 / 剣闘士としての自分にとって“片腕が使えない”という事実は致命的だった。 / 握力も反応速度も、元・剣闘士としては笑うしかないほど低い。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000058",
+    "source_item_id": "item_0058",
+    "item_type": "term",
+    "claim": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+    "memory_text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+        "reason": "claim_text と同一表現であり、主張されている世界の危険性の属性を直接述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「ここは廃都市だ。\n自律兵器は暴走し、スカベンジャーは殺し合い、\n地下には機械獣がうろついている。\n目覚めたばかりのお前には、まだ”この世界”は危険すぎる。」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "「マズい。復活反応を察知して、旧時代の自律兵器が起きたらしい。",
+        "reason": "自律兵器が活動する存在であることは補強するが、暴走していることまでは直接示していないため補助的証拠に留まる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "「マズい。復活反応を察知して、旧時代の自律兵器が起きたらしい。\n動けるか、ロゼッタ！」"
+      }
+    ],
+    "evidence_summary": "自律兵器は暴走し、スカベンジャーは殺し合い、 / 「マズい。復活反応を察知して、旧時代の自律兵器が起きたらしい。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000059",
+    "source_item_id": "item_0059",
+    "item_type": "term",
+    "claim": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+    "memory_text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+        "reason": "claim_text と一致しており、この世界におけるスカベンジャーの状態・性質として『殺し合い』が直接述べられている。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「ここは廃都市だ。\n自律兵器は暴走し、スカベンジャーは殺し合い、\n地下には機械獣がうろついている。\n目覚めたばかりのお前には、まだ”この世界”は危険すぎる。」"
+      }
+    ],
+    "evidence_summary": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000060",
+    "source_item_id": "item_0060",
+    "item_type": "term",
+    "claim": "地下には機械獣がうろついている。",
+    "memory_text": "地下には機械獣がうろついている。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "地下には機械獣がうろついている。",
+        "reason": "claim_text と同一内容であり、地下という場所と機械獣がうろついているという属性・状況を直接示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「ここは廃都市だ。\n自律兵器は暴走し、スカベンジャーは殺し合い、\n地下には機械獣がうろついている。\n目覚めたばかりのお前には、まだ”この世界”は危険すぎる。」"
+      }
+    ],
+    "evidence_summary": "地下には機械獣がうろついている。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000061",
+    "source_item_id": "item_0061",
+    "item_type": "term",
+    "claim": "処分者だ。帝国が旧世代機械兵を再起動し危険因子を処分するために放っている",
+    "memory_text": "処分者だ。帝国が旧世代機械兵を再起動し危険因子を処分するために放っている",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」",
+        "reason": "claim_text の内容を直接的に言い換えではなくほぼ同文で示しており、処分者の定義の核心をそのまま支えているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "definition_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」"
+      }
+    ],
+    "evidence_summary": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000062",
+    "source_item_id": "item_0062",
+    "item_type": "term",
+    "claim": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+    "memory_text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+        "reason": "claim の内容と一致しており、三体であること、対象がロゼッタとホーゲルであること、円を描くように歩み寄るという動作まで直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "しかし三体の黒竜回収者は、寸分違わぬ連携で追撃してくる。",
+        "reason": "三体の回収者が連携して接近・追撃している点を補強する関連証拠である。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタは転がりながら距離を取る。\nしかし三体の黒竜回収者は、寸分違わぬ連携で追撃してくる。"
+      }
+    ],
+    "evidence_summary": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。 / しかし三体の黒竜回収者は、寸分違わぬ連携で追撃してくる。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000063",
+    "source_item_id": "item_0063",
+    "item_type": "term",
+    "claim": "あれは……《黒竜回収者・壱式》……！",
+    "memory_text": "あれは……《黒竜回収者・壱式》……！",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「あれは……《黒竜回収者・壱式》……！",
+        "reason": "claim_text と実質的に同一の原文であり、対象を《黒竜回収者・壱式》と特定して呼んでいる直接証拠だから。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match",
+          "definition_pattern"
+        ],
+        "focus_match_words": [
+          "あれは"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「あれは……《黒竜回収者・壱式》……！\nやばい、ロゼッタ——！」"
+      }
+    ],
+    "evidence_summary": "「あれは……《黒竜回収者・壱式》……！",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000064",
+    "source_item_id": "item_0064",
+    "item_type": "term",
+    "claim": "奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "memory_text": "奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。",
+        "reason": "claim の核心である『覚醒候補を認識した瞬間から』『優先追跡に入る』をそのまま直接述べているため。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match",
+          "function_pattern"
+        ],
+        "focus_match_words": [
+          "追跡"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。\n逃げ場は最初からなかったんだ」"
+      }
+    ],
+    "evidence_summary": "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000065",
+    "source_item_id": "item_0065",
+    "item_type": "term",
+    "claim": "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——",
+    "memory_text": "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——",
+        "reason": "claim_text と同一であり、対象・動作・結果をそのまま直接示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "続きです　少しずつ物語の核心が見えてきます\n壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——\nロゼッタは全身が凍りつくような感覚に襲われた。"
+      }
+    ],
+    "evidence_summary": "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000066",
+    "source_item_id": "item_0066",
+    "item_type": "term",
+    "claim": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、",
+    "memory_text": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、",
+        "reason": "claim の主語である人工心臓と、その状態である『鼓動がひときわ強く跳ねた』がそのまま明示されている。核心を直接支える最重要証拠。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、\n彼女の視界に散らばっていたエラー表示が、すっと静まり返る。\nまるで余計な雑音をすべて押し流すように、世界がひとつの線で結ばれていく。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "彼女はまだ自分の身体の変化に慣れていなかった。四肢に走る微細な振動、視界の端で勝手に調整される焦点、胸奥で金属が鳴らす規則的な脈動。",
+        "reason": "胸奥に機械的な脈動があることを補強し、人工的な心拍の存在を示唆する。ただし『人工心臓』や『強く跳ねた瞬間』までは述べていない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタが目を覚ましてから数分。\n彼女はまだ自分の身体の変化に慣れていなかった。四肢に走る微細な振動、視界の端で勝手に調整される焦点、胸奥で金属が鳴らす規則的な脈動。\n——これはもう、人間の鼓動ではない。"
+      }
+    ],
+    "evidence_summary": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、 / 彼女はまだ自分の身体の変化に慣れていなかった。四肢に走る微細な振動、視界の端で勝手に調整される焦点、胸奥で金属が鳴らす規則的な脈動。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000067",
+    "source_item_id": "item_0067",
+    "item_type": "term",
+    "claim": "感情値閾値突破限定モードへ移行",
+    "memory_text": "感情値閾値突破限定モードへ移行",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "《感情値：閾値突破——限定モードへ移行》",
+        "reason": "claim_text「感情値閾値突破限定モードへ移行」とほぼ同内容で、限定モードの移行条件・機能を直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "《感情値：閾値突破——限定モードへ移行》"
+      }
+    ],
+    "evidence_summary": "《感情値：閾値突破——限定モードへ移行》",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000068",
+    "source_item_id": "item_0068",
+    "item_type": "term",
+    "claim": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+    "memory_text": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+        "reason": "claim_text と同一内容であり、ホーゲルがふらつきながら工具袋を漁って小型EMP起爆器を取り出したという出来事の核心を直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。"
+      }
+    ],
+    "evidence_summary": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000069",
+    "source_item_id": "item_0069",
+    "item_type": "term",
+    "claim": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+    "memory_text": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+        "reason": "claim の内容そのものを直接述べており、停止と発光消失の同時発生という核心を明示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+      }
+    ],
+    "evidence_summary": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000070",
+    "source_item_id": "item_0070",
+    "item_type": "term",
+    "claim": "市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+    "memory_text": "市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+        "reason": "claim の核心である『監視ドローンの機能・作用として、ロゼッタを優先捕獲対象としてネットワーク共有した』ことを直接記述している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n崩れ落ちた歩道橋の下で、ロゼッタは息を荒げながら身を伏せた。胸の内部ユニットがわずかに過熱し、機械の唸りが鼓動のように全身へ伝わる。\n黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+      }
+    ],
+    "evidence_summary": "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000071",
+    "source_item_id": "item_0071",
+    "item_type": "term",
+    "claim": "奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。",
+    "memory_text": "奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "やがて、ビルの地下駐車場跡へのスロープが見えた。入口は半ば崩落していたが、奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。",
+        "reason": "claim の核心である『奥に』『旧地下鉄メンテナンス区画へと続く』『脇道が残っている』がそのまま直接述べられている。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "二人は崩壊した高架道路の影を縫うように進む。黒龍部隊の兵影はすぐ後方、遠くない。\nやがて、ビルの地下駐車場跡へのスロープが見えた。入口は半ば崩落していたが、奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "「そうだ。旧地下鉄網のメンテナンス用入口が近くにある。あそこなら、奴らの探知網をかいくぐれる可能性がある」",
+        "reason": "旧地下鉄のメンテナンス関連の入口が近くにあることを示し、cand_4 の記述を周辺情報として補強する。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "definition_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "「……廃線地下道？」\n「そうだ。旧地下鉄網のメンテナンス用入口が近くにある。あそこなら、奴らの探知網をかいくぐれる可能性がある」\nホーゲルは地図を取り出し、所々消えかけた線を確かめるように指でなぞった。"
+      }
+    ],
+    "evidence_summary": "やがて、ビルの地下駐車場跡へのスロープが見えた。入口は半ば崩落していたが、奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。 / 「そうだ。旧地下鉄網のメンテナンス用入口が近くにある。あそこなら、奴らの探知網をかいくぐれる可能性がある」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000072",
+    "source_item_id": "item_0072",
+    "item_type": "term",
+    "claim": "おそらく……機械化兵、あるいはそれに類する強化兵だ。",
+    "memory_text": "おそらく……機械化兵、あるいはそれに類する強化兵だ。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「さっき戦った奴ら、動きが機械仕掛けに近すぎるが、あれは普通の兵士じゃない。おそらく……機械化兵、あるいはそれに類する強化兵だ。君の復活と同じ技術の延長線上にある可能性が高い」",
+        "reason": "claim_text を直接含んでおり、対象が普通の兵士ではなく機械化兵または類似の強化兵だという判断を明示しているため。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match",
+          "definition_pattern"
+        ],
+        "focus_match_words": [
+          "あれは"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「さっき戦った奴ら、動きが機械仕掛けに近すぎるが、あれは普通の兵士じゃない。おそらく……機械化兵、あるいはそれに類する強化兵だ。君の復活と同じ技術の延長線上にある可能性が高い」"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "機械化兵士たちは、もはや“人を捕らえる”動作に感情を伴っていない。",
+        "reason": "機械化兵士という存在自体は本文中に現れており、用語の実在を補強するが、claim の推定的定義を直接説明する証拠としては補助的。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "対スパルタカス残存体用の拘束フレーム。\n神経遮断用の杭。\n機械化兵士たちは、もはや“人を捕らえる”動作に感情を伴っていない。"
+      }
+    ],
+    "evidence_summary": "「さっき戦った奴ら、動きが機械仕掛けに近すぎるが、あれは普通の兵士じゃない。おそらく……機械化兵、あるいはそれに類する強化兵だ。君の復活と同じ技術の延長線上にある可能性が高い」 / 機械化兵士たちは、もはや“人を捕らえる”動作に感情を伴っていない。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000073",
+    "source_item_id": "item_0073",
+    "item_type": "term",
+    "claim": "「もうすぐ俺のアジトがある。そこで一度休憩だ」",
+    "memory_text": "「もうすぐ俺のアジトがある。そこで一度休憩だ」",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "「もうすぐ俺のアジトがある。そこで一度休憩だ」",
+        "reason": "claim_text と同一の発話であり、少なくとも『アジト』という呼称と、そこを休憩場所として使うことは直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "「もうすぐ俺のアジトがある。そこで一度休憩だ」\n「アジト？」\n「ああ、廃都市を探索するため、少しずつ物資などを運び込んだ。あそこなら機材や作業台、簡単なメンテナンスもできる」"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "「ああ、廃都市を探索するため、少しずつ物資などを運び込んだ。あそこなら機材や作業台、簡単なメンテナンスもできる」",
+        "reason": "アジトの実体的な説明になっており、探索用の拠点・作業場所としての定義を補強している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "definition_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "「もうすぐ俺のアジトがある。そこで一度休憩だ」\n「アジト？」\n「ああ、廃都市を探索するため、少しずつ物資などを運び込んだ。あそこなら機材や作業台、簡単なメンテナンスもできる」"
+      }
+    ],
+    "evidence_summary": "「もうすぐ俺のアジトがある。そこで一度休憩だ」 / 「ああ、廃都市を探索するため、少しずつ物資などを運び込んだ。あそこなら機材や作業台、簡単なメンテナンスもできる」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000074",
+    "source_item_id": "item_0074",
+    "item_type": "term",
+    "claim": "戦闘モードの警戒アルゴリズムが過敏に作動していた。",
+    "memory_text": "戦闘モードの警戒アルゴリズムが過敏に作動していた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタは無意識に周囲の音へ反応し、戦闘モードの警戒アルゴリズムが過敏に作動していた。",
+        "reason": "claim の核心である『戦闘モードの警戒アルゴリズムが過敏に作動していた』を直接明示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。\n地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。\nロゼッタは無意識に周囲の音へ反応し、戦闘モードの警戒アルゴリズムが過敏に作動していた。"
+      }
+    ],
+    "evidence_summary": "ロゼッタは無意識に周囲の音へ反応し、戦闘モードの警戒アルゴリズムが過敏に作動していた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000075",
+    "source_item_id": "item_0075",
+    "item_type": "term",
+    "claim": "中央には古い医療ユニットを改造した修復ベッド。",
+    "memory_text": "中央には古い医療ユニットを改造した修復ベッド。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "壁際には作業台、中央には古い医療ユニットを改造した修復ベッド。",
+        "reason": "claim の内容を直接そのまま述べており、修復ベッドの位置と由来・性質を明示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタが身をかがめて中に入ると、そこは別世界のようだった。\n天井には簡易照明が吊り下げられ、大小さまざまな機械部品が棚に整然と並んでいる。\n壁際には作業台、中央には古い医療ユニットを改造した修復ベッド。\n所々にホーゲルの手書きメモが貼られ、彼の几帳面さと独特の癖が混ざりあった空間だった。"
+      }
+    ],
+    "evidence_summary": "壁際には作業台、中央には古い医療ユニットを改造した修復ベッド。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000076",
+    "source_item_id": "item_0076",
+    "item_type": "term",
+    "claim": "再生薬で筋繊維も部分的に再生中だ。",
+    "memory_text": "再生薬で筋繊維も部分的に再生中だ。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "「心配するな。骨は折れてないし、再生薬で筋繊維も部分的に再生中だ。応急処置は済ませてある。だが、少し休ませてやらんとな」",
+        "reason": "claim_text とほぼ一致し、再生薬の機能として筋繊維の部分的再生が進行中であることを直接示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「ホーゲル、その腕……」\n「心配するな。骨は折れてないし、再生薬で筋繊維も部分的に再生中だ。応急処置は済ませてある。だが、少し休ませてやらんとな」"
+      }
+    ],
+    "evidence_summary": "「心配するな。骨は折れてないし、再生薬で筋繊維も部分的に再生中だ。応急処置は済ませてある。だが、少し休ませてやらんとな」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000078",
+    "source_item_id": "item_0078",
+    "item_type": "term",
+    "claim": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+    "memory_text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "スパルタカスプログラムの発動により辛くも黒龍兵を退けたが",
+        "reason": "claim の核心である「スパルタカス・プログラムの発動」と「辛くも黒龍兵を退けた」という機能・結果をそのまま直接述べているため。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match",
+          "function_pattern"
+        ],
+        "focus_match_words": [
+          "発動"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\nスパルタカスプログラムの発動により辛くも黒龍兵を退けたが\n同時にロゼッタ自身のダメージも大きく、これ以上の移動は困難と判断し\n２人は下層の小さな部屋へ逃げ込んだ。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "初めて、黒龍兵の動きが止まった。",
+        "reason": "黒龍兵が制止されたことを示し、退けたという結果を弱く補強するが、スパルタカスプログラムとの因果までは示していない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 6,
+        "source_paragraph": "初めて、黒龍兵の動きが止まった。"
+      }
+    ],
+    "evidence_summary": "スパルタカスプログラムの発動により辛くも黒龍兵を退けたが / 初めて、黒龍兵の動きが止まった。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000079",
+    "source_item_id": "item_0079",
+    "item_type": "term",
+    "claim": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "memory_text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+        "reason": "claim_text と同一内容で、対象の名称・通称・定義を直接示しているため。用語定義の核心をそのまま支える。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "definition_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。\nあそこには失われた軍用パーツが眠っている。\n……そして、おそらくお前の“設計情報”もな」"
+      }
+    ],
+    "evidence_summary": "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000080",
+    "source_item_id": "item_0080",
+    "item_type": "term",
+    "claim": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "memory_text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+        "reason": "claim の主語・述語・目的語がそのまま明示されており、再構成試験区画《Re-Frame 07》が旧帝国の中枢工房の通称であるという定義関係を直接示している。",
+        "unit_score": 8,
+        "best_support_score": 8,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "definition_pattern",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "通称"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。\nあそこには失われた軍用パーツが眠っている。\n……そして、おそらくお前の“設計情報”もな」"
+      }
+    ],
+    "evidence_summary": "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000081",
+    "source_item_id": "item_0081",
+    "item_type": "term",
+    "claim": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+    "memory_text": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。",
+        "reason": "claim の内容を直接そのまま述べており、核心である『遠距離攻撃は高リスクだが、黒龍部隊のセンサー破壊には有効』を明示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。\n小さくて軽い金属を束ねて、バランスを取る。\nそれを高速で投げれば、センサー部に刺さる」"
+      }
+    ],
+    "evidence_summary": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000082",
+    "source_item_id": "item_0082",
+    "item_type": "term",
+    "claim": "黒龍部隊の精鋭兵。",
+    "memory_text": "黒龍部隊の精鋭兵。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "黒龍部隊の精鋭兵。",
+        "reason": "claim_text と同一の表現であり、黒龍部隊に関する属性・定義を直接述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "黒龍部隊の精鋭兵。\n“対機械化特化”の異能兵士黒龍特化異能兵。"
+      }
+    ],
+    "evidence_summary": "黒龍部隊の精鋭兵。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000083",
+    "source_item_id": "item_0083",
+    "item_type": "term",
+    "claim": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+    "memory_text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+        "reason": "スクラップ・ブレードを『ホーゲル製の即席武器』と同格で直接説明しており、用語定義の核心をそのまま支えている。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n夜の廃都市は、息を潜めた獣のようだった。\n高架道路の骨組みだけが残った影の下、\nロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "ロゼッタが飛び出す。スクラップ・ブレードを構える。",
+        "reason": "スクラップ・ブレードが実在する装備・武器であることの補強にはなるが、ホーゲル製・即席武器という定義自体は示していない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ロゼッタが飛び出す。スクラップ・ブレードを構える。\n義手が重い――だが、足はまだ速い。"
+      }
+    ],
+    "evidence_summary": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。 / ロゼッタが飛び出す。スクラップ・ブレードを構える。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000084",
+    "source_item_id": "item_0084",
+    "item_type": "term",
+    "claim": "弱い義手は、握った刃の重さだけでも手首が痛む。",
+    "memory_text": "弱い義手は、握った刃の重さだけでも手首が痛む。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "弱い義手は、握った刃の重さだけでも手首が痛む。",
+        "reason": "claim_text と一致しており、弱い義手に関する具体的な身体的制約が直接明示されているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "冗談めかして答えた声は震えていた。\n弱い義手は、握った刃の重さだけでも手首が痛む。"
+      },
+      {
+        "candidate_id": "cand_1",
+        "text": "弱い義手は、彼女の動きのほとんどを制限する。",
+        "reason": "義手の弱さが実際に行動制約を生むことを示しており、claim の背景的補強になるため。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match",
+          "constraint_pattern"
+        ],
+        "focus_match_words": [
+          "制限"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "剣闘士としての自分にとって“片腕が使えない”という事実は致命的だった。\n弱い義手は、彼女の動きのほとんどを制限する。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "右義手は、弱い。出力は本来より程遠い。",
+        "reason": "義手が低性能であることを示し、claim にある痛みや負荷制約の前提を補強するため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 6,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\nロゼッタは、即席の盾を構えた。\n右義手は、弱い。出力は本来より程遠い。\n手にしている“スクラップブレードは”。一撃で刃こぼれする可能性もある。"
+      }
+    ],
+    "evidence_summary": "弱い義手は、握った刃の重さだけでも手首が痛む。 / 弱い義手は、彼女の動きのほとんどを制限する。 / 右義手は、弱い。出力は本来より程遠い。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000085",
+    "source_item_id": "item_0085",
+    "item_type": "term",
+    "claim": "弱い義手は完全に沈黙したまま。",
+    "memory_text": "弱い義手は完全に沈黙したまま。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "弱い義手は完全に沈黙したまま。",
+        "reason": "claim_text と一致しており、義手の状態として『完全に沈黙したまま』を直接示しているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタはベッド代わりの金属板に腰を下ろしていた。\n弱い義手は完全に沈黙したまま。\n胸の奥では、スパルタカス・プログラムの冷たい鼓動がわずかに響いている。"
+      },
+      {
+        "candidate_id": "cand_1",
+        "text": "弱い義手は、彼女の動きのほとんどを制限する。",
+        "reason": "義手が機能的に弱いことを補強するが、『完全に沈黙したまま』という状態の直接証拠ではないため補助的。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match",
+          "constraint_pattern"
+        ],
+        "focus_match_words": [
+          "制限"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "剣闘士としての自分にとって“片腕が使えない”という事実は致命的だった。\n弱い義手は、彼女の動きのほとんどを制限する。"
+      }
+    ],
+    "evidence_summary": "弱い義手は完全に沈黙したまま。 / 弱い義手は、彼女の動きのほとんどを制限する。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000086",
+    "source_item_id": "item_0086",
+    "item_type": "term",
+    "claim": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+    "memory_text": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。",
+        "reason": "claim の三要素（赤外線視認、衝撃耐性、対機械化戦闘への特化）を直接そのまま述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+      }
+    ],
+    "evidence_summary": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000087",
+    "source_item_id": "item_0087",
+    "item_type": "term",
+    "claim": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、",
+    "memory_text": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、",
+        "reason": "claim_text と同一であり、インパクト・ロッドがロゼッタの腰に差され、反射的に握られたという機能・使用場面を直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、"
+      }
+    ],
+    "evidence_summary": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000088",
+    "source_item_id": "item_0088",
+    "item_type": "term",
+    "claim": "黒龍はもう本格的に包囲網を敷いてきてる。",
+    "memory_text": "黒龍はもう本格的に包囲網を敷いてきてる。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「武器だ。次は逃げ切れねぇ。黒龍はもう本格的に包囲網を敷いてきてる。ここで最低限の戦力にしておかないと……死ぬ」",
+        "reason": "claim_text と一致しており、『本格的に包囲網を敷いてきてる』という核心を直接述べている。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「武器だ。次は逃げ切れねぇ。黒龍はもう本格的に包囲網を敷いてきてる。ここで最低限の戦力にしておかないと……死ぬ」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "「黒龍の索敵網が広がってる。基地の北側に軍用ドローンが集まり始めてる」",
+        "reason": "包囲網の具体的な進行状況として、索敵網拡大とドローン集結が示されており、主張を補強する。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "「黒龍の索敵網が広がってる。基地の北側に軍用ドローンが集まり始めてる」"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "黒龍部隊の巡回が、この区域にも迫っている。",
+        "reason": "黒龍側の包囲・接近が進んでいる状況証拠として、claim の内容を補助的に支える。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "黒龍部隊の巡回が、この区域にも迫っている。"
+      }
+    ],
+    "evidence_summary": "「武器だ。次は逃げ切れねぇ。黒龍はもう本格的に包囲網を敷いてきてる。ここで最低限の戦力にしておかないと……死ぬ」 / 「黒龍の索敵網が広がってる。基地の北側に軍用ドローンが集まり始めてる」 / 黒龍部隊の巡回が、この区域にも迫っている。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000089",
+    "source_item_id": "item_0089",
+    "item_type": "term",
+    "claim": "“対機械化特化”の異能兵士黒龍特化異能兵。",
+    "memory_text": "“対機械化特化”の異能兵士黒龍特化異能兵。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "“対機械化特化”の異能兵士黒龍特化異能兵。",
+        "reason": "claim_text と一致しており、「対機械化特化」という用語の定義・説明として直接的に提示されている。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "黒龍部隊の精鋭兵。\n“対機械化特化”の異能兵士黒龍特化異能兵。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。",
+        "reason": "「対機械化」に特化するという意味領域を補強するが、黒龍特化異能兵そのものの定義ではないため補助的証拠にとどまる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "definition_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+      }
+    ],
+    "evidence_summary": "“対機械化特化”の異能兵士黒龍特化異能兵。 / 装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000090",
+    "source_item_id": "item_0090",
+    "item_type": "term",
+    "claim": "スパルタカス計画あれは、帝国が大陸を奪うための道具だった",
+    "memory_text": "スパルタカス計画あれは、帝国が大陸を奪うための道具だった",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「スパルタカス計画——。あれは、帝国が大陸を奪うための道具だった」",
+        "reason": "claim_text の核心をそのまま直接述べており、定義・性質の説明として最も強い直接証拠だから。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "focus_hint_match",
+          "definition_pattern"
+        ],
+        "focus_match_words": [
+          "あれは"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「スパルタカス計画——。あれは、帝国が大陸を奪うための道具だった」\nホーゲルはため息をつく。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "スパルタカス計画の目的：",
+        "reason": "帝国による大陸支配・奪取のための手段であるという claim の内容を、計画の具体的目的から補強しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "スパルタカス計画の目的：\n各国に存在する“剣闘士制度”そのものを逆手に取り、\n大陸全域に小規模反乱を連鎖的に発生させる。\n最終的に、各国の軍事力・警備力・治安維持体制を、\n同時多発的に疲弊させ大陸規模の無力化を達成する。"
+      }
+    ],
+    "evidence_summary": "「スパルタカス計画——。あれは、帝国が大陸を奪うための道具だった」 / スパルタカス計画の目的：",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000091",
+    "source_item_id": "item_0091",
+    "item_type": "term",
+    "claim": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+    "memory_text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "スパルタカスプログラムの発動により辛くも黒龍兵を退けたが",
+        "reason": "claim の核心である『スパルタカス・プログラムの発動』と『黒龍兵を退けた』がそのまま明示されているため。",
+        "unit_score": 3,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "focus_hint_match",
+          "function_pattern"
+        ],
+        "focus_match_words": [
+          "発動"
+        ],
+        "result_rank": 3,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\nスパルタカスプログラムの発動により辛くも黒龍兵を退けたが\n同時にロゼッタ自身のダメージも大きく、これ以上の移動は困難と判断し\n２人は下層の小さな部屋へ逃げ込んだ。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "スパルタカスプログラムが起動しようとするが、",
+        "reason": "プログラムが発動・起動する性質を補強するが、黒龍兵撃退までは述べていないため補助的。",
+        "unit_score": 3,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "focus_hint_match",
+          "function_pattern"
+        ],
+        "focus_match_words": [
+          "起動"
+        ],
+        "result_rank": 2,
+        "source_paragraph": "スパルタカスプログラムが起動しようとするが、\n皇帝のオリジンがそれを押さえつけている。"
+      }
+    ],
+    "evidence_summary": "スパルタカスプログラムの発動により辛くも黒龍兵を退けたが / スパルタカスプログラムが起動しようとするが、",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000092",
+    "source_item_id": "item_0092",
+    "item_type": "term",
+    "claim": "スパルタカス・プログラム：反乱因子稼働開始",
+    "memory_text": "スパルタカス・プログラム：反乱因子稼働開始",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "——スパルタカスプログラム：反乱因子稼働開始。",
+        "reason": "claim_text の核心である「スパルタカス・プログラム：反乱因子稼働開始」をほぼそのまま直接示しているため。表記上の中黒有無の差は本質的ではない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "——スパルタカスプログラム：反乱因子稼働開始。"
+      }
+    ],
+    "evidence_summary": "——スパルタカスプログラム：反乱因子稼働開始。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000093",
+    "source_item_id": "item_0093",
+    "item_type": "term",
+    "claim": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+    "memory_text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+        "reason": "claim_text と同一の内容であり、ホーゲルがその文書をロゼッタに見せるという核心動作を直接示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。\nロゼッタの義眼が微かに光を宿した。"
+      }
+    ],
+    "evidence_summary": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000094",
+    "source_item_id": "item_0094",
+    "item_type": "term",
+    "claim": "混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる",
+    "memory_text": "混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる……",
+        "reason": "subject・predicate・object がすべて一致しており、claim の機能を直接明示しているため。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "増幅させる"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる……\nでもな、どこにも“感染する”なんて仕様はない。\nこれは……誰かが意図的に仕込んだ毒だ」"
+      }
+    ],
+    "evidence_summary": "「混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる……",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000095",
+    "source_item_id": "item_0095",
+    "item_type": "term",
+    "claim": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。",
+    "memory_text": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。",
+        "reason": "claim の核心表現と一致しており、「完全発現型」「作成された」「唯一の成功例」という定義要素を直接含むため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "definition_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "対象個体 RZ-013（以下“ロゼッタ”）は、\n〈混植因子〉の“完全発現型”として作成された唯一の成功例である。"
+      }
+    ],
+    "evidence_summary": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000096",
+    "source_item_id": "item_0096",
+    "item_type": "term",
+    "claim": "深層因子抑制機構（DFI）を連続稼働。",
+    "memory_text": "深層因子抑制機構（DFI）を連続稼働。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "“深層因子抑制機構（DFI）”を連続稼働。",
+        "reason": "claim の対象である深層因子抑制機構（DFI）と、その機能・運用内容である「連続稼働」が明示されており、核心を直接支える。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "因子の活動域を封殺するため、\n“深層因子抑制機構（DFI）”を連続稼働。\n対象個体は外部因子保持者との同調をほぼ喪失。"
+      }
+    ],
+    "evidence_summary": "“深層因子抑制機構（DFI）”を連続稼働。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000097",
+    "source_item_id": "item_0097",
+    "item_type": "term",
+    "claim": "胸に刻まれた赤き皇印",
+    "memory_text": "胸に刻まれた赤き皇印",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "胸に刻まれた“赤き皇印”。",
+        "reason": "claim_text と直接一致しており、「赤き皇印」の属性が胸に刻まれたものであることをそのまま示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "胸に刻まれた“赤き皇印”。"
+      }
+    ],
+    "evidence_summary": "胸に刻まれた“赤き皇印”。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000098",
+    "source_item_id": "item_0098",
+    "item_type": "term",
+    "claim": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。",
+    "memory_text": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。",
+        "reason": "claim の内容そのものを直接述べており、刃の形状が帝国皇帝の儀礼剣を想起させるという属性を明示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。\nだが儀礼などという優しさは微塵もない。\nそこには“処刑”の気配しかなかった。"
+      }
+    ],
+    "evidence_summary": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000099",
+    "source_item_id": "item_0099",
+    "item_type": "term",
+    "claim": "やがてあいつは“源核”に覚醒した。",
+    "memory_text": "やがてあいつは“源核”に覚醒した。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「やがてあいつは“源核”に覚醒した。",
+        "reason": "claim とほぼ同文であり、主語と述語の核心を直接支えている。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "源核",
+          "に覚醒した"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「やがてあいつは“源核”に覚醒した。\n全ての剣闘士の種を統制し、同調させる……絶対的な中心核だ。\nだから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」",
+        "reason": "“源核”覚醒後の影響として読め、cand_1 の内容を補強する周辺証拠になっている。",
+        "unit_score": 2,
+        "best_support_score": 6,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「やがてあいつは“源核”に覚醒した。\n全ての剣闘士の種を統制し、同調させる……絶対的な中心核だ。\nだから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "私は《源核》……",
+        "reason": "対象が“源核”であることを別箇所でも示しており、属性面の補強になる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "源核"
+        ],
+        "result_rank": 2,
+        "source_paragraph": "「そうだ。\n私は《源核》……\nすべての剣闘士の種を制御できる唯一の個体だ。」"
+      }
+    ],
+    "evidence_summary": "「やがてあいつは“源核”に覚醒した。 / だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」 / 私は《源核》……",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000100",
+    "source_item_id": "item_0100",
+    "item_type": "term",
+    "claim": "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。",
+    "memory_text": "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。",
+        "reason": "claim の主語・作用・対象がそのまま明示されており、核心内容を直接支えるため。",
+        "unit_score": 8,
+        "best_support_score": 8,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "制御波が一気に放たれ",
+          "ロゼッタの体を押し潰す"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "黒鎧の中心部、紅い紋章がゆっくりと光る。\n“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。"
+      }
+    ],
+    "evidence_summary": "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000101",
+    "source_item_id": "item_0101",
+    "item_type": "term",
+    "claim": "彼らの胸の“種”が皇帝の源核に共鳴し、",
+    "memory_text": "彼らの胸の“種”が皇帝の源核に共鳴し、",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。",
+        "reason": "claim の核心である『彼らの胸の“種”が皇帝の源核に共鳴する』を直接明示しているため。後半の『強制的に沈黙した』は追加情報だが、前半だけで十分に一致する。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "皇帝の源核に共鳴し"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "地面が、心臓の鼓動のように一度だけ震えた。\n黒衛兵たちが膝をつく。\n彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。\n皇帝が一歩だけ前へ踏み出した瞬間、世界そのものが軋んだ。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "すべての剣闘士の種を制御できる唯一の個体だ。」",
+        "reason": "皇帝側の《源核》が種に作用しうることを示す補助的証拠であり、cand_1 の内容と整合するため。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "「そうだ。\n私は《源核》……\nすべての剣闘士の種を制御できる唯一の個体だ。」"
+      }
+    ],
+    "evidence_summary": "彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。 / すべての剣闘士の種を制御できる唯一の個体だ。」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000102",
+    "source_item_id": "item_0102",
+    "item_type": "term",
+    "claim": "そして闇の中から、〈黒衛兵〉たちが歩み出た。",
+    "memory_text": "そして闇の中から、〈黒衛兵〉たちが歩み出た。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "そして闇の中から、〈黒衛兵〉たちが歩み出た。",
+        "reason": "claim_text と完全一致しており、黒衛兵が闇の中から歩み出るという核心内容を直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "そして闇の中から、〈黒衛兵〉たちが歩み出た。\nひとり、またひとり。\n無言のままロゼッタと皇帝の周囲を囲み、円を描く。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "黒衛兵たちが膝をつく。",
+        "reason": "黒衛兵の存在とその後の行動を示しており、同一場面の継続描写として補強になる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "地面が、心臓の鼓動のように一度だけ震えた。\n黒衛兵たちが膝をつく。\n彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。\n皇帝が一歩だけ前へ踏み出した瞬間、世界そのものが軋んだ。"
+      }
+    ],
+    "evidence_summary": "そして闇の中から、〈黒衛兵〉たちが歩み出た。 / 黒衛兵たちが膝をつく。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000103",
+    "source_item_id": "item_0103",
+    "item_type": "term",
+    "claim": "くそっ……オリジンの制御波だ",
+    "memory_text": "くそっ……オリジンの制御波だ",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "「くそっ……オリジンの制御波だ！",
+        "reason": "claim_textとほぼ完全に一致しており、オリジンに『制御波』という機能・作用があることを直接示す。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "「くそっ……オリジンの制御波だ！\nロゼッタのスパルタカスプログラムが……あいつに従属させられてる……！」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "皇帝のオリジンがそれを押さえつけている。",
+        "reason": "オリジンが対象を抑え込んでいる具体的作用が示されており、『制御波』の機能内容を補強する。",
+        "unit_score": 2,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "スパルタカスプログラムが起動しようとするが、\n皇帝のオリジンがそれを押さえつけている。"
+      }
+    ],
+    "evidence_summary": "「くそっ……オリジンの制御波だ！ / 皇帝のオリジンがそれを押さえつけている。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000105",
+    "source_item_id": "item_0105",
+    "item_type": "term",
+    "claim": "てめぇの身体ん中に仕込まれた“反逆者”だよ。",
+    "memory_text": "てめぇの身体ん中に仕込まれた“反逆者”だよ。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "てめぇの身体ん中に仕込まれた“反逆者”だよ。",
+        "reason": "claim_text と完全一致しており、「反逆者」が身体の中に仕込まれたものとして言及されていることを直接示す。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "『おいおい、忘れたのか？\nてめぇの身体ん中に仕込まれた“反逆者”だよ。\n立てって言われたら立つんだよ、剣闘士ってのはなァ！』"
+      }
+    ],
+    "evidence_summary": "てめぇの身体ん中に仕込まれた“反逆者”だよ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000106",
+    "source_item_id": "item_0106",
+    "item_type": "term",
+    "claim": "“あれ”は……封印級の戦闘モードだ……！",
+    "memory_text": "“あれ”は……封印級の戦闘モードだ……！",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "“あれ”は……封印級の戦闘モードだ……！」",
+        "reason": "claim の主語・述語・目的語がそのまま一致しており、定義内容を直接述べているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「ロゼッタ！　逃げろ……！\n“あれ”は……封印級の戦闘モードだ……！」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "「……まずい……ロゼッタ……あれは……",
+        "reason": "“あれ”が危険な特定戦闘形態であることを補強しており、cand_1 の内容と整合する補助証拠になるため。",
+        "unit_score": 3,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "focus_hint_match",
+          "definition_pattern"
+        ],
+        "focus_match_words": [
+          "あれは"
+        ],
+        "result_rank": 2,
+        "source_paragraph": "「……まずい……ロゼッタ……あれは……\n統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……」"
+      }
+    ],
+    "evidence_summary": "“あれ”は……封印級の戦闘モードだ……！」 / 「……まずい……ロゼッタ……あれは……",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000107",
+    "source_item_id": "item_0107",
+    "item_type": "term",
+    "claim": "帝国皇帝──コード：《皇帝威臨》",
+    "memory_text": "帝国皇帝──コード：《皇帝威臨》",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「帝国皇帝──コード：《皇帝威臨》」",
+        "reason": "主語・述語・目的語がそのまま一致しており、帝国皇帝のコードが《皇帝威臨》であることを直接示しているため。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "コード"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「帝国皇帝──コード：《皇帝威臨》」"
+      }
+    ],
+    "evidence_summary": "「帝国皇帝──コード：《皇帝威臨》」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000108",
+    "source_item_id": "item_0108",
+    "item_type": "term",
+    "claim": "千切れた筋肉がナノマシンに引き寄せられ、",
+    "memory_text": "千切れた筋肉がナノマシンに引き寄せられ、",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "千切れた筋肉がナノマシンに引き寄せられ、",
+        "reason": "claim_text と一致しており、千切れた筋肉がナノマシンに引き寄せられるという機能・作用を直接示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ロゼッタの身体に再び赤光が走る。\n折れた足が、強引に再生し、\n千切れた筋肉がナノマシンに引き寄せられ、\n無理やり“戦闘態勢”へ戻る。"
+      }
+    ],
+    "evidence_summary": "千切れた筋肉がナノマシンに引き寄せられ、",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000109",
+    "source_item_id": "item_0109",
+    "item_type": "term",
+    "claim": "統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……",
+    "memory_text": "統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「……まずい……ロゼッタ……あれは……",
+        "reason": "覇王形態が何であるかを、その逸話的属性込みで直接言い表しており、claim の核心をそのまま支えているため。",
+        "unit_score": 3,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "focus_hint_match",
+          "definition_pattern"
+        ],
+        "focus_match_words": [
+          "あれは"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「……まずい……ロゼッタ……あれは……\n統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……」",
+        "reason": "claim_text と実質的に同一の文であり、覇王形態に付随する説明・呼称を直接裏づけているため。",
+        "unit_score": 2,
+        "best_support_score": 3,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「……まずい……ロゼッタ……あれは……\n統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……」"
+      }
+    ],
+    "evidence_summary": "「……まずい……ロゼッタ……あれは…… / 統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000110",
+    "source_item_id": "item_0110",
+    "item_type": "term",
+    "claim": "やはり……覚醒体は違う",
+    "memory_text": "やはり……覚醒体は違う",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「やはり……“覚醒体”は違う。",
+        "reason": "claim_text と同一の表現を直接含み、さらに『他の個体とは比べ物にならん』と覚醒体の差異・優位性を具体的に説明しているため、核心を直接支持する。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「やはり……“覚醒体”は違う。\n反応速度も、意識の密度も、他の個体とは比べ物にならん。」"
+      }
+    ],
+    "evidence_summary": "「やはり……“覚醒体”は違う。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000111",
+    "source_item_id": "item_0111",
+    "item_type": "term",
+    "claim": "あれは“覚醒体”を引き出すための過程にすぎん",
+    "memory_text": "あれは“覚醒体”を引き出すための過程にすぎん",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "あれは“覚醒体”を引き出すための過程にすぎん」",
+        "reason": "claim_text と実質的に同一であり、覚醒体に関する当該過程の機能を直接述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「問題ない。\nあれは“覚醒体”を引き出すための過程にすぎん」"
+      }
+    ],
+    "evidence_summary": "あれは“覚醒体”を引き出すための過程にすぎん」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000112",
+    "source_item_id": "item_0112",
+    "item_type": "term",
+    "claim": "今は私の制御領域に入った",
+    "memory_text": "今は私の制御領域に入った",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "「だがその肉体……今は私の“制御領域”に入った。」",
+        "reason": "claim_text と直接対応する表現であり、『制御領域に入った』という機能・状態をそのまま示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「だがその肉体……今は私の“制御領域”に入った。」"
+      }
+    ],
+    "evidence_summary": "「だがその肉体……今は私の“制御領域”に入った。」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000113",
+    "source_item_id": "item_0113",
+    "item_type": "term",
+    "claim": "ロゼッタの意識世界が、突然、泥のように沈み込む。",
+    "memory_text": "ロゼッタの意識世界が、突然、泥のように沈み込む。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "ロゼッタの意識世界が、突然、泥のように沈み込む。",
+        "reason": "claim と同一の文であり、対象・変化内容・比喩表現まで直接一致しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタの意識世界が、突然、泥のように沈み込む。\n現実の廃都市が、ざらつく砂の線となって溶けていく。"
+      }
+    ],
+    "evidence_summary": "ロゼッタの意識世界が、突然、泥のように沈み込む。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000114",
+    "source_item_id": "item_0114",
+    "item_type": "term",
+    "claim": "皇帝の手が、スパルタカスの“意識核”へと触れた。",
+    "memory_text": "皇帝の手が、スパルタカスの“意識核”へと触れた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "皇帝の手が、スパルタカスの“意識核”へと触れた。",
+        "reason": "claim_text と完全一致しており、皇帝の手がスパルタカスの意識核に触れたという核心事実を直接示す。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "皇帝の手が、スパルタカスの“意識核”へと触れた。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "皇帝の影の指先が、スパルタカスの“意識核”へ触れる。",
+        "reason": "「手」と「影の指先」の差はあるが、皇帝による意識核への接触という出来事をほぼ同じ内容で補強している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "皇帝の影の指先が、スパルタカスの“意識核”へ触れる。\n深紅の火が凍り、精神世界が軋む。\nロゼッタの身体は硬直したまま、声すら出せない。"
+      }
+    ],
+    "evidence_summary": "皇帝の手が、スパルタカスの“意識核”へと触れた。 / 皇帝の影の指先が、スパルタカスの“意識核”へ触れる。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000115",
+    "source_item_id": "item_0115",
+    "item_type": "term",
+    "claim": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+    "memory_text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+        "reason": "claim の内容そのものを直接述べており、オリジン・コアが威圧感を作り出し、その威圧感が以前より数倍に増大していたという核心を明示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "黒い鎧が鳴らす重い金属音は、都市全体の静寂を裂きながら、刻々と距離を詰めてきた。\n胸に輝く帝国紋章は、血のような赤。\n皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。"
+      }
+    ],
+    "evidence_summary": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000116",
+    "source_item_id": "item_0116",
+    "item_type": "term",
+    "claim": "胸に輝く帝国紋章は、血のような赤。",
+    "memory_text": "胸に輝く帝国紋章は、血のような赤。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "胸に輝く帝国紋章は、血のような赤。",
+        "reason": "claim の核心である『帝国紋章が胸にあり、その色が血のような赤である』をそのまま直接述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "黒い鎧が鳴らす重い金属音は、都市全体の静寂を裂きながら、刻々と距離を詰めてきた。\n胸に輝く帝国紋章は、血のような赤。\n皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。"
+      }
+    ],
+    "evidence_summary": "胸に輝く帝国紋章は、血のような赤。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000117",
+    "source_item_id": "item_0117",
+    "item_type": "term",
+    "claim": "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。",
+    "memory_text": "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。",
+        "reason": "claim_text と一致しており、主体・状況・動作の核心を直接示しているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "歩み寄ってくる"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "皇帝は右手をわずかに掲げる。\n周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。\n彼らの動きには迷いがひとかけらもない。\n皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。\n絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。"
+      }
+    ],
+    "evidence_summary": "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000118",
+    "source_item_id": "item_0118",
+    "item_type": "term",
+    "claim": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+    "memory_text": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "「スパルタカスの意識は五つに分かれ、世界へ散った。",
+        "reason": "claim の核心である『意識が五つに分かれ、世界へ散った』をそのまま直接述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "「スパルタカスの意識は五つに分かれ、世界へ散った。\nだが、あの男は必ずそれらを探し出す」"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "五つに分かれたスパルタカスを、必ず見つけ出すだろう」",
+        "reason": "スパルタカスが五つに分かれた状態にあることを再確認する補強証拠となるため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「彼は必ず探す。\nあの男は“生き残る側”の人間だ。\n五つに分かれたスパルタカスを、必ず見つけ出すだろう」"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "スパルタカスの核も、散り散りになって失われた。",
+        "reason": "意識・核の散逸という claim の後半要素を周辺的に補強しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタの魂は空っぽ。\nスパルタカスの核も、散り散りになって失われた。\nそして皇帝は“器”を狩りにきた。"
+      }
+    ],
+    "evidence_summary": "「スパルタカスの意識は五つに分かれ、世界へ散った。 / 五つに分かれたスパルタカスを、必ず見つけ出すだろう」 / スパルタカスの核も、散り散りになって失われた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000120",
+    "source_item_id": "item_0120",
+    "item_type": "relation",
+    "claim": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」",
+    "memory_text": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」",
+        "reason": "claim_text と一致し、ホーゲルがロゼッタを『仲間』として扱っていることを直接示すため。ally 関係の核心を明示している。",
+        "unit_score": 5,
+        "best_support_score": 5,
+        "direct_support": false,
+        "support_labels": [
+          "object_match",
+          "focus_hint_match",
+          "relation_pattern"
+        ],
+        "focus_match_words": [
+          "仲間"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "「ロゼッタ！　お前は“そっち側”じゃない！　“心を持つもの”だ……迷うな！」",
+        "reason": "ホーゲルがロゼッタを強く擁護し、味方として接している補強証拠になるため。ただし『仲間』関係の明示性は cand_1 より弱い。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "その瞬間、ホーゲルが叫んだ。\n「ロゼッタ！　お前は“そっち側”じゃない！　“心を持つもの”だ……迷うな！」"
+      }
+    ],
+    "evidence_summary": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」 / 「ロゼッタ！　お前は“そっち側”じゃない！　“心を持つもの”だ……迷うな！」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000124",
+    "source_item_id": "item_0124",
+    "item_type": "relation",
+    "claim": "お前の中に眠る\"何か\"を帝国は今も狙っている。",
+    "memory_text": "お前の中に眠る\"何か\"を帝国は今も狙っている。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「お前の中に眠る\"何か\"を帝国は今も狙っている。",
+        "reason": "claim の主語・目的語・述語がそのまま示されており、関係性そのものを直接述べているため。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "狙っている"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「お前の中に眠る\"何か\"を帝国は今も狙っている。\n俺が蘇らせた理由も……帝国に渡さない為だ」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "俺が蘇らせた理由も……帝国に渡さない為だ」",
+        "reason": "帝国に渡さない対象が存在することを示し、cand_1 の内容を文脈的に補強するため。",
+        "unit_score": 2,
+        "best_support_score": 6,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「お前の中に眠る\"何か\"を帝国は今も狙っている。\n俺が蘇らせた理由も……帝国に渡さない為だ」"
+      }
+    ],
+    "evidence_summary": "「お前の中に眠る\"何か\"を帝国は今も狙っている。 / 俺が蘇らせた理由も……帝国に渡さない為だ」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000125",
+    "source_item_id": "item_0125",
+    "item_type": "relation",
+    "claim": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。",
+    "memory_text": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。",
+        "reason": "claim の内容そのものを直接述べており、ホーゲルがロゼッタをかばった関係性の核心を最も強く支持する。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。\n装着していた工具の防護板が砕け散り、ホーゲルの身体が弾き飛ぶ。"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "敵が体勢を持ち直し、腕部のスタン槍をロゼッタへ向ける。",
+        "reason": "ロゼッタが敵の攻撃対象であった状況を示し、cand_1 のかばう行為の文脈を補強する。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "relation_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ホーゲルの叫び。\n敵が体勢を持ち直し、腕部のスタン槍をロゼッタへ向ける。"
+      }
+    ],
+    "evidence_summary": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。 / 敵が体勢を持ち直し、腕部のスタン槍をロゼッタへ向ける。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000126",
+    "source_item_id": "item_0126",
+    "item_type": "relation",
+    "claim": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+    "memory_text": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+        "reason": "claim の内容そのものを直接述べており、主体・客体・行為・移動先が一致しているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「急げ！」\nホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+      }
+    ],
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000130",
+    "source_item_id": "item_0130",
+    "item_type": "relation",
+    "claim": "「ホーゲル逃げて！身体があなたを敵に！」",
+    "memory_text": "「ホーゲル逃げて！身体があなたを敵に！」",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「ホーゲル逃げて！身体があなたを敵に！」",
+        "reason": "ロゼッタがホーゲルに直接警告しており、ホーゲルを守ろうとする側に立っていることが明示されている。関係性としての味方性を最も直接に示す。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "object_match",
+          "relation_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタの右手が震えた。\n刀の切っ先が、ホーゲルの方向へわずかに傾く。\n「ホーゲル逃げて！身体があなたを敵に！」\n「ロゼッタ！」"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "刀の切っ先が、ホーゲルの方向へわずかに傾く。",
+        "reason": "ロゼッタの身体がホーゲルに危害を加えかねない状況を具体的に示し、警告発話の文脈を補強する。",
+        "unit_score": 2,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタの右手が震えた。\n刀の切っ先が、ホーゲルの方向へわずかに傾く。\n「ホーゲル逃げて！身体があなたを敵に！」\n「ロゼッタ！」"
+      }
+    ],
+    "evidence_summary": "「ホーゲル逃げて！身体があなたを敵に！」 / 刀の切っ先が、ホーゲルの方向へわずかに傾く。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000133",
+    "source_item_id": "item_0133",
+    "item_type": "relation",
+    "claim": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+    "memory_text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+        "reason": "claim の内容と一致しており、三体の機械兵《回収者》がロゼッタとホーゲルを囲むように接近するという核心を直接示している。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "ロゼッタは転がりながら距離を取る。",
+        "reason": "三体の回収者がロゼッタに対して敵対的に迫っていることを補強するが、ホーゲルや円を描く動きまでは示していないため補助的証拠にとどまる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ロゼッタは転がりながら距離を取る。\nしかし三体の黒竜回収者は、寸分違わぬ連携で追撃してくる。"
+      }
+    ],
+    "evidence_summary": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。 / ロゼッタは転がりながら距離を取る。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000137",
+    "source_item_id": "item_0137",
+    "item_type": "relation",
+    "claim": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。",
+    "memory_text": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」",
+        "reason": "claim の主語・述語・対象に加え、『忠誠ではなく本能で従う』という核心部分をそのまま直接示しているため。",
+        "unit_score": 11,
+        "best_support_score": 11,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "focus_hint_match",
+          "relation_pattern",
+          "relation_pair_bonus",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "従う"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「やがてあいつは“源核”に覚醒した。\n全ての剣闘士の種を統制し、同調させる……絶対的な中心核だ。\nだから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "「やがてあいつは“源核”に覚醒した。",
+        "reason": "親衛隊が本能的に従う背景として、『あいつ』の性質に関する説明の一部になっており、cand_1 の内容を補強するため。",
+        "unit_score": 2,
+        "best_support_score": 11,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "「やがてあいつは“源核”に覚醒した。\n全ての剣闘士の種を統制し、同調させる……絶対的な中心核だ。\nだから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」"
+      }
+    ],
+    "evidence_summary": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」 / 「やがてあいつは“源核”に覚醒した。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000139",
+    "source_item_id": "item_0139",
+    "item_type": "relation",
+    "claim": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+    "memory_text": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+        "reason": "claim の核心そのものを直接述べており、皇帝とロゼッタの対抗関係の中で、皇帝の動きがロゼッタの感知能力を上回ったことを明示している。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。\n黒い影が一瞬で間合いを消し、巨大な剣が横薙ぎに走る。"
+      }
+    ],
+    "evidence_summary": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000141",
+    "source_item_id": "item_0141",
+    "item_type": "relation",
+    "claim": "オレとお前──二つの心臓でアイツをぶっ倒す！！",
+    "memory_text": "オレとお前──二つの心臓でアイツをぶっ倒す！！",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "『ブチかますぞロゼッタ！！",
+        "reason": "claim_text そのものに一致し、ロゼッタと話者が共に敵を倒すという同盟・共闘関係を直接示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "『ブチかますぞロゼッタ！！\n次は“本気”でいく！\nオレとお前──二つの心臓でアイツをぶっ倒す！！』"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "『いいぞ！　そん調子だ、ロゼッタ！",
+        "reason": "ロゼッタと話者が一体となって戦う構図を補強しており、ally 関係の文脈的裏付けになるため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "『いいぞ！　そん調子だ、ロゼッタ！\nその腕はテメェだけのもんじゃねぇ！\nお前の中にオレ様もいるんだよ！\n二人分の怒りを叩き込めッ！』"
+      }
+    ],
+    "evidence_summary": "『ブチかますぞロゼッタ！！ / 『いいぞ！　そん調子だ、ロゼッタ！",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000150",
+    "source_item_id": "item_0150",
+    "item_type": "event",
+    "claim": "ホーゲルがロゼッタを守るために体当たりをする。",
+    "memory_text": "ホーゲルがロゼッタを守るために体当たりをする。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。",
+        "reason": "『体当たり』という核心動作が明示され、さらに自分が代わりに攻撃を受けているため、ロゼッタを守るための行動であることが直接示されている。",
+        "unit_score": 10,
+        "best_support_score": 10,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "event_predicate_match",
+          "event_pattern",
+          "event_subject_bonus",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "体当たり"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。\n装着していた工具の防護板が砕け散り、ホーゲルの身体が弾き飛ぶ。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。",
+        "reason": "体当たりそのものではないが、ホーゲルがロゼッタを守ろうとして前に出たことを明確に補強している。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": false,
+        "support_labels": [
+          "event_predicate_match",
+          "event_pattern"
+        ],
+        "focus_match_words": [
+          "身を投げ出した"
+        ],
+        "result_rank": 3,
+        "source_paragraph": "黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。\n盾にもならない細い身体。\nそれでも、その背中は確かに“守る”と語っていた。"
+      }
+    ],
+    "evidence_summary": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。 / 黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000151",
+    "source_item_id": "item_0151",
+    "item_type": "event",
+    "claim": "ロゼッタが“覚醒の片鱗”を発動させる。",
+    "memory_text": "ロゼッタが“覚醒の片鱗”を発動させる。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタは初めて　“覚醒の片鱗”　を発動させる。",
+        "reason": "主語・目的語・述語がすべて一致しており、claim の核心である『ロゼッタが“覚醒の片鱗”を発動させる』出来事を直接明示しているため。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "発動させる"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "黒竜部隊との初戦闘——\nロゼッタは初めて　“覚醒の片鱗”　を発動させる。"
+      }
+    ],
+    "evidence_summary": "ロゼッタは初めて　“覚醒の片鱗”　を発動させる。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000170",
+    "source_item_id": "item_0170",
+    "item_type": "event",
+    "claim": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+    "memory_text": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "２人は下層の小さな部屋へ逃げ込んだ。",
+        "reason": "主語は直前文脈からロゼッタとホーゲルの2人を指し、行為「逃げ込んだ」と場所「下層の小さな部屋」が claim と直接一致しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\nスパルタカスプログラムの発動により辛くも黒龍兵を退けたが\n同時にロゼッタ自身のダメージも大きく、これ以上の移動は困難と判断し\n２人は下層の小さな部屋へ逃げ込んだ。"
+      }
+    ],
+    "evidence_summary": "２人は下層の小さな部屋へ逃げ込んだ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000179",
+    "source_item_id": "item_0179",
+    "item_type": "event",
+    "claim": "黒衛兵がロゼッタと皇帝を囲む。",
+    "memory_text": "黒衛兵がロゼッタと皇帝を囲む。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "そして闇の中から、〈黒衛兵〉たちが歩み出た。",
+        "reason": "行為主体が黒衛兵であることを明示しており、直後の囲む動作の主語として自然につながる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "そして闇の中から、〈黒衛兵〉たちが歩み出た。\nひとり、またひとり。\n無言のままロゼッタと皇帝の周囲を囲み、円を描く。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "無言のままロゼッタと皇帝の周囲を囲み、円を描く。",
+        "reason": "ロゼッタと皇帝を対象に、周囲を囲むという核心動作が直接述べられている。cand_1 と同一段落内で主語も補完できる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "そして闇の中から、〈黒衛兵〉たちが歩み出た。\nひとり、またひとり。\n無言のままロゼッタと皇帝の周囲を囲み、円を描く。"
+      }
+    ],
+    "evidence_summary": "そして闇の中から、〈黒衛兵〉たちが歩み出た。 / 無言のままロゼッタと皇帝の周囲を囲み、円を描く。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000185",
+    "source_item_id": "item_0185",
+    "item_type": "event",
+    "claim": "皇帝が初めての痛みを感じる",
+    "memory_text": "皇帝が初めての痛みを感じる",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "皇帝にとっては“初めての痛み”だった。",
+        "reason": "claim の核心である『皇帝が初めて痛みを感じる』をほぼそのまま直接述べているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "赤い爪痕が皇帝に刻まれてた。\nたった数ミリの浅い傷。\nけれど──\n皇帝にとっては“初めての痛み”だった。"
+      },
+      {
+        "candidate_id": "cand_1",
+        "text": "赤い爪痕が皇帝に刻まれてた。",
+        "reason": "痛みが生じた具体的状況として、皇帝が傷を負った事実を補強しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "赤い爪痕が皇帝に刻まれてた。\nたった数ミリの浅い傷。\nけれど──\n皇帝にとっては“初めての痛み”だった。"
+      }
+    ],
+    "evidence_summary": "皇帝にとっては“初めての痛み”だった。 / 赤い爪痕が皇帝に刻まれてた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000188",
+    "source_item_id": "item_0188",
+    "item_type": "event",
+    "claim": "ロゼッタが吹き飛ばされる",
+    "memory_text": "ロゼッタが吹き飛ばされる",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+        "reason": "主語ロゼッタと述語『吹き飛ばされる』がそのまま一致しており、claim の核心である出来事の発生を直接述べているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "吹き飛ばされる"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "皇帝の影は、スパルタカスを地面に叩きつけた。\n精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      }
+    ],
+    "evidence_summary": "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000189",
+    "source_item_id": "item_0189",
+    "item_type": "event",
+    "claim": "ロゼッタの身体が再生する",
+    "memory_text": "ロゼッタの身体が再生する",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "ロゼッタの身体に再び赤光が走る。",
+        "reason": "『折れた足が再生し』『千切れた筋肉が…戻る』とあり、ロゼッタの身体の損傷部位が再生・修復される出来事を直接示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタの身体に再び赤光が走る。\n折れた足が、強引に再生し、\n千切れた筋肉がナノマシンに引き寄せられ、\n無理やり“戦闘態勢”へ戻る。"
+      }
+    ],
+    "evidence_summary": "ロゼッタの身体に再び赤光が走る。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000196",
+    "source_item_id": "item_0196",
+    "item_type": "event",
+    "claim": "スパルタカスが皇帝の影と戦う。",
+    "memory_text": "スパルタカスが皇帝の影と戦う。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "皇帝の影は、スパルタカスを地面に叩きつけた。",
+        "reason": "皇帝の影からスパルタカスへの直接的な攻撃が示されており、対立・戦闘状況の一端を支える。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "皇帝の影は、スパルタカスを地面に叩きつけた。\n精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "スパルタカスが最後の力を振り絞り、皇帝の影を押し返す。",
+        "reason": "スパルタカス側から皇帝の影への反撃が明示されており、相互の攻防として『戦う』の核心に最も近い。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "スパルタカスが最後の力を振り絞り、皇帝の影を押し返す。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "皇帝の影が、スパルタカスの腕を素手で掴んだ。",
+        "reason": "接触を伴う敵対行動として、戦闘の継続的な場面を補強する。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "皇帝の影が、スパルタカスの腕を素手で掴んだ。"
+      }
+    ],
+    "evidence_summary": "皇帝の影は、スパルタカスを地面に叩きつけた。 / スパルタカスが最後の力を振り絞り、皇帝の影を押し返す。 / 皇帝の影が、スパルタカスの腕を素手で掴んだ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000197",
+    "source_item_id": "item_0197",
+    "item_type": "event",
+    "claim": "スパルタカスの意識核が五方向へ裂ける。",
+    "memory_text": "スパルタカスの意識核が五方向へ裂ける。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "瞬間、スパルタカスの意識核が五方向へ裂けた。",
+        "reason": "主語と出来事の核心動作『意識核が五方向へ裂けた』が claim と直接一致しており、発生そのものを明示しているため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "瞬間、スパルタカスの意識核が五方向へ裂けた。"
+      }
+    ],
+    "evidence_summary": "瞬間、スパルタカスの意識核が五方向へ裂けた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000206",
+    "source_item_id": "item_0206",
+    "item_type": "world_constraint",
+    "claim": "人類は星の環境に合わせて変質することを恐れなくなった。",
+    "memory_text": "人類は星の環境に合わせて変質することを恐れなくなった。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_6",
+        "text": "星の環境に合わせて、己を変質させることを恐れなくなった。",
+        "reason": "claim の述語部分とほぼ同内容であり、『星の環境に合わせて変質することを恐れなくなった』という核心を直接示している。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "彼らは進化した。\n遺伝子を編み替え、肉体を鍛え、精神を拡張し――\n星の環境に合わせて、己を変質させることを恐れなくなった。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "彼らは進化した。",
+        "reason": "直後の変質・非恐怖化の記述の主語を受ける文であり、『彼ら』が人類を指す文脈を補う。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "彼らは進化した。\n遺伝子を編み替え、肉体を鍛え、精神を拡張し――\n星の環境に合わせて、己を変質させることを恐れなくなった。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "遺伝子を編み替え、肉体を鍛え、精神を拡張し――",
+        "reason": "環境適応のために自己改変を行う具体的内容が示されており、変質が実際の世界設定上の行為であることを補強する。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "彼らは進化した。\n遺伝子を編み替え、肉体を鍛え、精神を拡張し――\n星の環境に合わせて、己を変質させることを恐れなくなった。"
+      }
+    ],
+    "evidence_summary": "星の環境に合わせて、己を変質させることを恐れなくなった。 / 彼らは進化した。 / 遺伝子を編み替え、肉体を鍛え、精神を拡張し――",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000207",
+    "source_item_id": "item_0207",
+    "item_type": "world_constraint",
+    "claim": "機械化剣闘士は命を失わない闘争の器として造られた。",
+    "memory_text": "機械化剣闘士は命を失わない闘争の器として造られた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "“命を失わない闘争の器”として造られた戦士たち。",
+        "reason": "claim の目的・性質である「命を失わない闘争の器として造られた」を直接表現しており、世界設定上のルールを最も強く支える。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "造られた"
+        ],
+        "result_rank": 2,
+        "source_paragraph": "肉体を完全機械化し、\n神経を人工シナプスに置き換え、\n“命を失わない闘争の器”として造られた戦士たち。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた",
+        "reason": "対象である「機械化剣闘士」の存在は確認できるが、造られた目的や性質までは示していないため補助的証拠にとどまる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "各惑星に、巨大な闘技場が建てられた。\n古代地球のコロッセオを模して造られた石と光の円環。\n星の大気を震わせる無数の歓声。\nそこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた\nリングに降る照明は、まるで神々の目のように剣闘士を照らし出す。"
+      }
+    ],
+    "evidence_summary": "“命を失わない闘争の器”として造られた戦士たち。 / そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000208",
+    "source_item_id": "item_0208",
+    "item_type": "world_constraint",
+    "claim": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+    "memory_text": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」",
+        "reason": "claim の主語・手段・目的（帝国／旧世代機械兵の再起動／危険因子の処分のために放つ）が一文で直接示されているため。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "旧世代機械兵を再起動し"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」"
+      }
+    ],
+    "evidence_summary": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000209",
+    "source_item_id": "item_0209",
+    "item_type": "world_constraint",
+    "claim": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "memory_text": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。",
+        "reason": "claim の条件（“覚醒候補”を認識した瞬間から）と結果（優先追跡に入る）をそのまま述べており、世界条件として直接的に一致する。『奴ら』が機械兵《回収者》を指す文脈であれば核心を十分支える。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "object_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "優先追跡に入る"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。\n逃げ場は最初からなかったんだ」"
+      }
+    ],
+    "evidence_summary": "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000211",
+    "source_item_id": "item_0211",
+    "item_type": "world_constraint",
+    "claim": "旧区画は旧ネットワークから外れている。",
+    "memory_text": "旧区画は旧ネットワークから外れている。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "「来にくい、が正確だな。そもそもこの区画は旧ネットワークから外れてる。廃棄された古い都市インフラの盲点だ。奴らの検索パターンじゃ辿り着けん」",
+        "reason": "claim の核心である『旧区画は旧ネットワークから外れている』を直接明言しているため。さらに、その結果として検索パターンで辿り着けないという説明もあり、世界条件としての意味合いが補強されている。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「ここにいれば、黒龍部隊は来ない？」\n「来にくい、が正確だな。そもそもこの区画は旧ネットワークから外れてる。廃棄された古い都市インフラの盲点だ。奴らの検索パターンじゃ辿り着けん」"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "「ここにいれば、黒龍部隊は来ない？」",
+        "reason": "単独では弱いが、直後の説明を導く問いとして、旧区画が通常の索敵網から外れた場所であるという文脈を補助している。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「ここにいれば、黒龍部隊は来ない？」\n「来にくい、が正確だな。そもそもこの区画は旧ネットワークから外れてる。廃棄された古い都市インフラの盲点だ。奴らの検索パターンじゃ辿り着けん」"
+      }
+    ],
+    "evidence_summary": "「来にくい、が正確だな。そもそもこの区画は旧ネットワークから外れてる。廃棄された古い都市インフラの盲点だ。奴らの検索パターンじゃ辿り着けん」 / 「ここにいれば、黒龍部隊は来ない？」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000212",
+    "source_item_id": "item_0212",
+    "item_type": "world_constraint",
+    "claim": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+    "memory_text": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。",
+        "reason": "claim の核心である『赤外線視認』『衝撃耐性』『対機械化戦闘に特化』を直接明示しており、装甲外骨格の性能・用途という世界設定上の機構をそのまま述べているため。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "優れ",
+          "特化している"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+      }
+    ],
+    "evidence_summary": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000213",
+    "source_item_id": "item_0213",
+    "item_type": "world_constraint",
+    "claim": "廃都市南部に旧式自走砲基地跡が存在する。",
+    "memory_text": "廃都市南部に旧式自走砲基地跡が存在する。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "廃都市南部にある旧式自走砲基地跡は、コンクリートの装甲壁にひびが走り、天井の穴から月光が漏れていた。",
+        "reason": "主語・場所・対象が claim と直接対応しており、『廃都市南部にある旧式自走砲基地跡』と明示しているため、存在条件を直接支える。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n廃都市南部にある旧式自走砲基地跡は、コンクリートの装甲壁にひびが走り、天井の穴から月光が漏れていた。\n砲塔はすでに回らず、巨大な車輪は砂に半ば埋もれている。すべてが朽ちた戦場の残骸だった。"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "「南の廃自走砲基地跡。まだギリ逃げ道が残ってる！」",
+        "reason": "南側に自走砲基地跡があることを示す補助証拠だが、『廃都市南部』や『旧式』の明示がないため主証拠にはならない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「南の廃自走砲基地跡。まだギリ逃げ道が残ってる！」"
+      }
+    ],
+    "evidence_summary": "廃都市南部にある旧式自走砲基地跡は、コンクリートの装甲壁にひびが走り、天井の穴から月光が漏れていた。 / 「南の廃自走砲基地跡。まだギリ逃げ道が残ってる！」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000214",
+    "source_item_id": "item_0214",
+    "item_type": "world_constraint",
+    "claim": "剣闘士は“興行”のため国境を越えて移動することもある。",
+    "memory_text": "剣闘士は“興行”のため国境を越えて移動することもある。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "剣闘士は“興行”のため国境を越えて移動することもある",
+        "reason": "claim の主語・目的・行為がそのまま明示されており、世界設定上のルールを直接支持しているため。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "国境を越えて移動することもある"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "剣闘士は“興行”のため国境を越えて移動することもある"
+      }
+    ],
+    "evidence_summary": "剣闘士は“興行”のため国境を越えて移動することもある",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000215",
+    "source_item_id": "item_0215",
+    "item_type": "world_constraint",
+    "claim": "ロゼッタは誰かの指示に従って生きてきた。",
+    "memory_text": "ロゼッタは誰かの指示に従って生きてきた。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "お前は……ずっと、誰かの指示に従って生きてきた。",
+        "reason": "claim の核心である『誰かの指示に従って生きてきた』を直接述べている。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "誰かの指示に従って生きてきた"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「ロゼッタ。\nお前は……ずっと、誰かの指示に従って生きてきた。\n剣闘士の檻でも、帝国の機械棺桶でも……だ」"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "ロゼッタは黙ってうなずいた。",
+        "reason": "直前の発言内容に対する肯定・受容として読め、cand_1 の内容を補強する。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタは黙ってうなずいた。\n彼の言葉は、ただの慰めじゃない。\n彼自身が、生きてきた中で何度も失ったものを抱えながら、それでも立ち続けてきた証のように聞こえた。"
+      }
+    ],
+    "evidence_summary": "お前は……ずっと、誰かの指示に従って生きてきた。 / ロゼッタは黙ってうなずいた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000216",
+    "source_item_id": "item_0216",
+    "item_type": "world_constraint",
+    "claim": "帝国は大陸を統一した。",
+    "memory_text": "帝国は大陸を統一した。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "帝国は反乱を“敵国煽動工作”と偽装したまま、大陸を統一した。",
+        "reason": "claim の主語・目的語・述語がほぼそのまま一致しており、核心である『帝国が大陸を統一した』を直接述べている。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "統一した"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "帝国は反乱を“敵国煽動工作”と偽装したまま、大陸を統一した。\nしかし裏では、征服した街ごと焼却する事態も起きていた。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "大陸は帝国の旗色へと染まっていった。",
+        "reason": "統一の直接表現ではないが、大陸全体が帝国の支配下に入っていく状況を示す補強証拠になる。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "反乱は成功した。\nそして帝国の軍が介入し、“支援”と称して各地を制圧した。\n大陸は帝国の旗色へと染まっていった。"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "そして帝国の軍が介入し、“支援”と称して各地を制圧した。",
+        "reason": "帝国による広域支配の過程を示しており、『大陸統一』の背景事情として整合する。",
+        "unit_score": 2,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "反乱は成功した。\nそして帝国の軍が介入し、“支援”と称して各地を制圧した。\n大陸は帝国の旗色へと染まっていった。"
+      }
+    ],
+    "evidence_summary": "帝国は反乱を“敵国煽動工作”と偽装したまま、大陸を統一した。 / 大陸は帝国の旗色へと染まっていった。 / そして帝国の軍が介入し、“支援”と称して各地を制圧した。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000217",
+    "source_item_id": "item_0217",
+    "item_type": "world_constraint",
+    "claim": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった。",
+    "memory_text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+        "reason": "claim の核心をそのまま直接述べており、時点条件（封印後）、帝国の崩壊、ロゼッタの存在が禁忌の伝説になったことの全要素を満たす。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": true,
+        "support_labels": [
+          "subject_match",
+          "object_match",
+          "predicate_match",
+          "direct_support"
+        ],
+        "focus_match_words": [
+          "崩壊し"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "帝国は崩壊していった。",
+        "reason": "帝国崩壊を補強し、ロゼッタが忘れられた存在になったことも示すため、claim 後半の状況説明として補助的に有効。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "崩壊し"
+        ],
+        "result_rank": 3,
+        "source_paragraph": "帝国は崩壊していった。\n封印施設を維持できる人材も技術も失われ、\nロゼッタは誰からも忘れられたまま眠り続けた。"
+      }
+    ],
+    "evidence_summary": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった / 帝国は崩壊していった。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000218",
+    "source_item_id": "item_0218",
+    "item_type": "world_constraint",
+    "claim": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+    "memory_text": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。",
+        "reason": "『帝国の歴史上』『身につける資格を持つ者』『ただ一人』がそのまま述べられており、唯一性のルールを直接示している。直前文の『皇帝専用の紋章』と合わせると、対象物も赤き皇印に対応すると読める。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "二頭の竜が絡み合い、その中央に輝く皇帝専用の紋章。\n帝国の歴史上、これを身につける資格を持つ者は――ただ一人。"
+      }
+    ],
+    "evidence_summary": "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000219",
+    "source_item_id": "item_0219",
+    "item_type": "world_constraint",
+    "claim": "皇帝はかつて闘技場で最強の剣闘士だった。",
+    "memory_text": "皇帝はかつて闘技場で最強の剣闘士だった。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で",
+        "reason": "『昔』『闘技場』『最強の剣闘士』『剣闘士として戦っていた』が明示されており、claim を最も直接的に支える。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ホーゲルは頷き、続ける。\n「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で\n”剣闘士として”　戦っていた　強かった強すぎたんだ\nだけど、その強さを怖れた宮廷が……あいつを“処分”じゃなく“利用”する道を選んだ。」"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。",
+        "reason": "皇帝が過去に『最強の剣闘士』だったことを地の文で再度述べており、cand_1 の内容を補強している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "皇帝は右手をわずかに掲げる。\n周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。\n彼らの動きには迷いがひとかけらもない。\n皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。\n絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。"
+      }
+    ],
+    "evidence_summary": "「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で / 皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000220",
+    "source_item_id": "item_0220",
+    "item_type": "world_constraint",
+    "claim": "黒衛兵は言葉を話さない。",
+    "memory_text": "黒衛兵は言葉を話さない。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "黒衛兵は決して言葉を話さない。",
+        "reason": "claim の核心である『黒衛兵は言葉を話さない』を直接かつ明示的に述べているため。『決して』という表現により、個別場面ではなく一般的な規則・性質として読める。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "言葉を話さない"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "黒衛兵は決して言葉を話さない。\nだが、その動作は美しいほど統一されていた。"
+      }
+    ],
+    "evidence_summary": "黒衛兵は決して言葉を話さない。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000222",
+    "source_item_id": "item_0222",
+    "item_type": "world_constraint",
+    "claim": "皇帝は痛覚を感じることができる",
+    "memory_text": "皇帝は痛覚を感じることができる",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_5",
+        "text": "皇帝にとっては“初めての痛み”だった。",
+        "reason": "皇帝が痛みを感じたことを直接示しており、痛覚を感じる能力の存在を最も強く支える。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "赤い爪痕が皇帝に刻まれてた。\nたった数ミリの浅い傷。\nけれど──\n皇帝にとっては“初めての痛み”だった。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "赤い爪痕が皇帝に刻まれてた。",
+        "reason": "痛みが生じた具体的状況を補強する文脈であり、cand_5と合わせて皇帝が傷と痛みを結びつけて経験したことを示す。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "赤い爪痕が皇帝に刻まれてた。\nたった数ミリの浅い傷。\nけれど──\n皇帝にとっては“初めての痛み”だった。"
+      }
+    ],
+    "evidence_summary": "皇帝にとっては“初めての痛み”だった。 / 赤い爪痕が皇帝に刻まれてた。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000224",
+    "source_item_id": "item_0224",
+    "item_type": "world_constraint",
+    "claim": "皇帝の命令は絶対の律法である。",
+    "memory_text": "皇帝の命令は絶対の律法である。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。",
+        "reason": "claim_text とほぼ同内容を直接述べており、皇帝の命令が絶対的規範として扱われることを明示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "皇帝は右手をわずかに掲げる。\n周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。\n彼らの動きには迷いがひとかけらもない。\n皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。\n絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。"
+      }
+    ],
+    "evidence_summary": "絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  },
+  {
+    "memory_id": "mem_000225",
+    "source_item_id": "item_0225",
+    "item_type": "world_constraint",
+    "claim": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+    "memory_text": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+    "judgement_status": "supported",
+    "memory_status": "core",
+    "confidence": "high",
+    "use_in_phase2": true,
+    "phase2_usage": "hard_constraint",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "「スパルタカスの意識は五つに分かれ、世界へ散った。",
+        "reason": "claim の主語・述語をそのまま直接述べており、核心である『意識が五つに分かれ、世界へ散った』という世界の仕組みを明示している。",
+        "unit_score": 6,
+        "best_support_score": 6,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "五つに分かれ",
+          "世界へ散った"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "「スパルタカスの意識は五つに分かれ、世界へ散った。\nだが、あの男は必ずそれらを探し出す」"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "五つに分かれたスパルタカスを、必ず見つけ出すだろう」",
+        "reason": "『五つに分かれた』という状態を再確認する補強証拠であり、cand_1 の内容と整合する。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "predicate_match"
+        ],
+        "focus_match_words": [
+          "五つに分かれ"
+        ],
+        "result_rank": 3,
+        "source_paragraph": "「彼は必ず探す。\nあの男は“生き残る側”の人間だ。\n五つに分かれたスパルタカスを、必ず見つけ出すだろう」"
+      }
+    ],
+    "evidence_summary": "「スパルタカスの意識は五つに分かれ、世界へ散った。 / 五つに分かれたスパルタカスを、必ず見つけ出すだろう」",
+    "notes": "Verified item. Can be used as stable Phase2 memory."
+  }
+]

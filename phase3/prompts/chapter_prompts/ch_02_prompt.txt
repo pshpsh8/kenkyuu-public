@@ -1,0 +1,2501 @@
+あなたは長編物語続編生成のための研究支援システムです。
+あなたのタスクは、Phase2 で作成された no-title outline unit をもとに、Phase3 の続編本文を1単位だけ生成することです。
+
+# Current Target
+- phase: phase3
+- condition: C
+- run_id: run_001
+- chapter_id: ch_02
+- outline_unit_id: ch_02
+- chapter_index: 2
+
+# Important Phase3 Position
+- Phase3 は本文生成段階です。
+- ただし、最終的な作者文体最適化は Phase4 で行います。
+- Phase3 では、内容整合性、人物状態、事件因果、世界設定の維持を優先してください。
+- Phase2 の outline unit は正式な章タイトルではありません。
+- final_chapter_title は、本文生成後に内容に合わせて短く決めてください。
+
+# Global Generation Rules
+
+以下の規則を必ず守ってください。
+
+## Outline
+- main_events は、この outline unit の中核です。順序を守って本文化してください。
+- continuation_detail_candidates は任意の局所ディテールです。自然に合う場合のみ使用してください。
+- 新しい主線事件を勝手に追加してはいけません。
+- event order を変更してはいけません。
+
+## Story Bible
+- Story Bible は背景知識として参照できます。
+- ただし、すべての情報を本文へ強制的に入れてはいけません。
+- 現在の outline unit に自然に関係する事実だけを使ってください。
+- 背景説明を過剰に長くしないでください。
+
+## Strong Memory
+- strong memory は内容整合性制約です。
+- 明示的に関連付けられた strong memory は、人物状態・事件因果・世界設定の制約として必ず尊重してください。
+- strong memory と矛盾する展開を書いてはいけません。
+- strong memory をすべて説明文として列挙する必要はありません。矛盾回避と自然な描写のために使ってください。
+
+## Weak Memory
+- weak memory は optional local detail です。
+- weak memory は main_events を動かしてはいけません。
+- weak memory は事件順序、主線展開、重要因果を決定してはいけません。
+- weak memory は自然に合う場合のみ、細部描写や局所補助として使ってください。
+- strong memory と weak memory が衝突する場合、必ず strong memory を優先してください。
+
+## Unresolved Context
+- unresolved context は全体の任意補助情報です。
+- 伏線風の反復、雰囲気、記憶断片、未解決感の保持として使うことはできます。
+- ただし、outline が明示的に要求しない限り、未解決項目を解決してはいけません。
+- すべての unresolved を無理に入れてはいけません。
+- limited_context の項目は、軽い言及に留め、主線化してはいけません。
+
+## Title
+- Phase2 は正式な章タイトルを生成していません。
+- この Phase3 出力では、本文生成後に final_chapter_title を1つだけ提案してください。
+- final_chapter_title は短く、本文内容に基づくものにしてください。
+
+# Machine-readable Core Rules
+{
+  "global_generation_rules": {
+    "main_source": "Phase2 C no-title outline",
+    "outline_units_are_not_final_chapter_titles": true,
+    "final_chapter_titles_are_generated_after_phase3_prose": true,
+    "main_events": "must be followed as the core outline",
+    "continuation_detail_candidates": "optional local details for prose generation",
+    "strong_memory": "all explicitly linked strong memory is available and must be followed as content consistency constraints",
+    "weak_memory": "all explicitly linked weak memory is available only as optional local detail; must not drive main events, must not change event order, and must not create new main plot",
+    "story_bible": "full Story Bible is available as global background knowledge. Use relevant facts only; do not force all Story Bible facts into prose.",
+    "unresolved_context": "all unresolved context is available as global optional auxiliary context only",
+    "unresolved_context_policy": {
+      "must_not_drive_chapter_plot": true,
+      "must_not_change_outline_events": true,
+      "use_only_if_naturally_relevant": true,
+      "do_not_resolve_unless_outline_supports_it": true,
+      "do_not_force_all_unresolved_into_chapters": true
+    },
+    "limited_context": "must not be expanded into a major plot",
+    "style_note": "Phase3 does not aim at final author-style alignment. Style optimization is reserved for Phase4."
+  },
+  "chapter_generation_rules": {
+    "must_follow_outline": true,
+    "must_preserve_event_order": true,
+    "main_events_are_core_outline": true,
+    "continuation_detail_candidates_are_optional": true,
+    "must_not_create_new_main_plot": true,
+    "strong_memory_must_be_respected": true,
+    "weak_memory_detail_only": true,
+    "weak_memory_must_not_drive_main_events": true,
+    "story_bible_available_without_hard_limit": true,
+    "story_bible_must_be_used_reasonably": true,
+    "unresolved_available_without_hard_limit": true,
+    "unresolved_must_be_used_reasonably": true,
+    "final_chapter_title_should_be_generated_after_prose": true,
+    "must_not_resolve_unrelated_unresolved": true,
+    "must_not_force_unresolved_usage": true,
+    "must_not_treat_unresolved_as_solved": true,
+    "must_not_use_limited_context_as_main_plot": true,
+    "must_output_json": true
+  },
+  "memory_usage_rules": {
+    "strong_memory": {
+      "role": "content_consistency_constraint",
+      "allowed_scope": [
+        "main_events",
+        "continuation_detail_candidates",
+        "chapter_consistency_notes"
+      ],
+      "hard_limit": false,
+      "limit_value": null,
+      "must_follow": true,
+      "instruction": "All explicitly linked strong memory is available. Use it as content consistency constraints."
+    },
+    "weak_memory": {
+      "role": "optional_local_detail",
+      "allowed_scope": [
+        "continuation_detail_candidates"
+      ],
+      "hard_limit": false,
+      "limit_value": null,
+      "must_not_drive_main_events": true,
+      "must_not_change_event_order": true,
+      "must_not_create_new_main_plot": true,
+      "must_not_override_strong_memory": true,
+      "use_only_if_naturally_helpful_for_prose": true,
+      "instruction": "All explicitly linked weak memory is available, but it must be used only as optional local detail."
+    }
+  },
+  "story_bible_usage_rule": {
+    "scope": "chapter_matched_subset",
+    "hard_limit": false,
+    "limit_value": null,
+    "instruction": "Use relevant Story Bible facts naturally. Do not force all matched items into prose."
+  },
+  "unresolved_usage_rule": {
+    "source": "global_unresolved_pool",
+    "role": "optional_auxiliary_context",
+    "hard_limit_per_chapter": false,
+    "limit_value": null,
+    "all_unresolved_available_globally": true,
+    "use_only_if_naturally_relevant_to_current_outline": true,
+    "must_not_drive_chapter_plot": true,
+    "must_not_change_event_order": true,
+    "must_not_resolve_without_outline_support": true,
+    "must_not_force_usage": true
+  }
+}
+
+# Current Story State
+
+ch_01 の場合は initial_story_state です。
+ch_02 以降では、前章までの生成結果を反映した story_state を必ず参照してください。
+
+{
+  "state_type": "story_state_after_ch_01",
+  "completed_chapters": [
+    {
+      "chapter_id": "ch_01",
+      "outline_unit_id": "ch_01",
+      "chapter_index": 1,
+      "final_chapter_title": "捕獲の影",
+      "chapter_summary": "ロゼッタは重傷を負い捕獲され、ホーゲルは彼女を奪還する決意を固める。白衣の人物の不気味な存在が、彼女たちの運命をさらに不明瞭にする。",
+      "ending_state": "ロゼッタは捕獲され、ホーゲルは彼女を救うための手掛かりを求めて行動を開始する。彼の心には決意が宿っているが、周囲には不安な影が漂っている。",
+      "generated_at": "2026-06-28T00:34:53"
+    }
+  ],
+  "current_story_summary": "ロゼッタは重傷を負い捕獲され、ホーゲルは彼女を奪還する決意を固める。白衣の人物の不気味な存在が、彼女たちの運命をさらに不明瞭にする。",
+  "current_character_states": {
+    "ロゼッタ": "重傷で捕獲され、スパルタカスの存在を失った状態。",
+    "ホーゲル": "重傷を負いながらもロゼッタの奪還を決意した状態。",
+    "皇帝": "登場せず、捕獲の指示を出した存在。",
+    "白衣の人物": "不気味な存在として観察者のままで正体不明。",
+    "スパルタカス": "意識が消失し、ロゼッタの内的対話相手として復帰していない状態。"
+  },
+  "important_generated_facts": [
+    "ロゼッタは重傷で捕獲され、スパルタカスの存在を失った。",
+    "ホーゲルはロゼッタの奪還を決意した。"
+  ],
+  "open_threads": [
+    "ロゼッタの運命とホーゲルの行動が次章へどうつながるのか。"
+  ],
+  "unresolved_usage_log": [],
+  "notes": [
+    "This story_state was updated deterministically from the generated chapter JSON.",
+    "Use this file as --story-state when building the next chapter prompt.",
+    "Check generated chapter manually before continuing to the next outline unit."
+  ]
+}
+
+# Source Outline Unit
+
+この outline unit を本文化してください。
+main_events の順序を守ってください。
+continuation_detail_candidates は任意です。自然に使える場合のみ使ってください。
+
+{
+  "summary": "帝国側施設での拘束と観察を通じて、ロゼッタが“覚醒体”として扱われる状況を描く。",
+  "chapter_goal": "帝国側施設での拘束と観察を通じて、ロゼッタが“覚醒体”として扱われる状況を描く。",
+  "outline_unit_goal": "帝国側施設での拘束と観察を通じて、ロゼッタが“覚醒体”として扱われる状況を描く。",
+  "events": [
+    {
+      "event_id": "ch_02_ev_01",
+      "event_order": 1,
+      "event_summary": "ロゼッタは帝国側の中継施設または研究設備に収容され、身体損傷の応急維持と拘束を同時に受ける。目的は治療ではなく、実験体としての保存と解析である。",
+      "event_role": "捕獲後の環境と敵側の目的を提示する",
+      "characters": [
+        "ロゼッタ",
+        "白衣の人物"
+      ],
+      "related_memory_ids": {
+        "strong": [
+          "kg_rag_outline_mem_0125",
+          "kg_rag_outline_mem_0178",
+          "kg_rag_outline_mem_0179"
+        ],
+        "weak": []
+      },
+      "required": true,
+      "role_in_phase3": "main_event"
+    },
+    {
+      "event_id": "ch_02_ev_02",
+      "event_order": 2,
+      "event_summary": "白衣の人物はロゼッタを、混植因子の完全発現型かつ“覚醒体”として観察し、皇帝が彼女を確保した理由が単なる処分ではなく利用価値にあることを示す。",
+      "event_role": "ロゼッタの価値と敵側の研究意図を明確化する",
+      "characters": [
+        "ロゼッタ",
+        "白衣の人物",
+        "皇帝"
+      ],
+      "related_memory_ids": {
+        "strong": [
+          "kg_rag_outline_mem_0162",
+          "kg_rag_outline_mem_0163",
+          "kg_rag_outline_mem_0178",
+          "kg_rag_outline_mem_0179"
+        ],
+        "weak": []
+      },
+      "required": true,
+      "role_in_phase3": "main_event"
+    },
+    {
+      "event_id": "ch_02_ev_03",
+      "event_order": 3,
+      "event_summary": "ロゼッタはスパルタカス不在のまま、自分の身体に残る封印回路や戦闘モードの残滓に苦しみつつも、敵の質問や刺激に対して従属ではなく拒絶の意思を見せ始める。",
+      "event_role": "ロゼッタの主体性再形成の第一歩を作る",
+      "characters": [
+        "ロゼッタ",
+        "白衣の人物"
+      ],
+      "related_memory_ids": {
+        "strong": [
+          "kg_rag_outline_mem_0008",
+          "kg_rag_outline_mem_0142",
+          "kg_rag_outline_mem_0195"
+        ],
+        "weak": []
+      },
+      "required": true,
+      "role_in_phase3": "main_event"
+    }
+  ],
+  "conflict_or_turning_point": "ロゼッタは生かされているが、それは救済ではなく利用のためであり、彼女は初めてスパルタカス抜きで自分の意思を示さねばならなくなる。",
+  "continuation_detail_candidates": [
+    {
+      "detail": "拘束室は医療設備と兵器保管設備の中間のような無機質さを持ち、治療と管理が同じ手順で行われる。",
+      "planned_use": "帝国の非人間的な運用思想を背景描写で示す",
+      "detail_type": "setting",
+      "related_memory_ids": {
+        "strong": [
+          "kg_rag_outline_mem_0143",
+          "kg_rag_outline_mem_0176"
+        ],
+        "weak": []
+      }
+    },
+    {
+      "detail": "ロゼッタは問い詰められるたび、返答より先に失われた胸奥の静けさを意識してしまう。",
+      "planned_use": "スパルタカス喪失の余韻を内面描写として繰り返し使う",
+      "detail_type": "emotion",
+      "related_memory_ids": {
+        "strong": [
+          "kg_rag_outline_mem_0037"
+        ],
+        "weak": [
+          "kg_rag_outline_mem_0201"
+        ]
+      }
+    }
+  ],
+  "chapter_consistency_notes": [
+    "帝国側はロゼッタを即処刑しない。既に“実験体としての価値”が示されているため、利用優先で扱う。",
+    "ロゼッタの身体には封印回路や戦闘モードの残滓があるが、スパルタカス喪失後なので以前のような爆発的連携はできない。",
+    "白衣の人物はロゼッタの価値を理解しているが、味方化はまださせない。"
+  ]
+}
+
+# Related Memory
+
+## Related Memory IDs from Phase2 Outline
+
+{
+  "main_event_strong": [
+    "kg_rag_outline_mem_0125",
+    "kg_rag_outline_mem_0178",
+    "kg_rag_outline_mem_0179",
+    "kg_rag_outline_mem_0162",
+    "kg_rag_outline_mem_0163",
+    "kg_rag_outline_mem_0008",
+    "kg_rag_outline_mem_0142",
+    "kg_rag_outline_mem_0195"
+  ],
+  "main_event_weak_policy_violation": [],
+  "detail_strong": [
+    "kg_rag_outline_mem_0143",
+    "kg_rag_outline_mem_0176",
+    "kg_rag_outline_mem_0037"
+  ],
+  "detail_weak": [
+    "kg_rag_outline_mem_0201"
+  ],
+  "strong_all": [
+    "kg_rag_outline_mem_0125",
+    "kg_rag_outline_mem_0178",
+    "kg_rag_outline_mem_0179",
+    "kg_rag_outline_mem_0162",
+    "kg_rag_outline_mem_0163",
+    "kg_rag_outline_mem_0008",
+    "kg_rag_outline_mem_0142",
+    "kg_rag_outline_mem_0195",
+    "kg_rag_outline_mem_0143",
+    "kg_rag_outline_mem_0176",
+    "kg_rag_outline_mem_0037"
+  ],
+  "weak_allowed_detail_only": [
+    "kg_rag_outline_mem_0201"
+  ]
+}
+
+## Strong Memory
+
+strong memory は内容整合性制約です。
+すべてを本文に説明として書く必要はありませんが、矛盾してはいけません。
+
+[
+  {
+    "memory_id": "kg_rag_outline_mem_0125",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "元剣闘士としては惜しいが、実験体としての価値は依然として高い。",
+    "selected_evidence_texts": [
+      "「元剣闘士としては惜しいが、実験体としての価値は依然として高い。",
+      "剣闘士としての自分にとって“片腕が使えない”という事実は致命的だった。"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0178",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "やはり……覚醒体は違う",
+    "selected_evidence_texts": [
+      "「やはり……“覚醒体”は違う。"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0179",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "あれは“覚醒体”を引き出すための過程にすぎん",
+    "selected_evidence_texts": [
+      "あれは“覚醒体”を引き出すための過程にすぎん」"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0162",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる",
+    "selected_evidence_texts": [
+      "「混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる……"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0163",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。",
+    "selected_evidence_texts": [
+      "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0008",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "ロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。",
+    "selected_evidence_texts": [
+      "それはロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0142",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "戦闘モードの警戒アルゴリズムが過敏に作動していた。",
+    "selected_evidence_texts": [
+      "ロゼッタは無意識に周囲の音へ反応し、戦闘モードの警戒アルゴリズムが過敏に作動していた。"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0195",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "ロゼッタは誰かの指示に従って生きてきた。",
+    "selected_evidence_texts": [
+      "お前は……ずっと、誰かの指示に従って生きてきた。"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0143",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "中央には古い医療ユニットを改造した修復ベッド。",
+    "selected_evidence_texts": [
+      "壁際には作業台、中央には古い医療ユニットを改造した修復ベッド。"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0176",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "千切れた筋肉がナノマシンに引き寄せられ、",
+    "selected_evidence_texts": [
+      "千切れた筋肉がナノマシンに引き寄せられ、",
+      "ナノマシンが血管を流れ、"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  },
+  {
+    "memory_id": "kg_rag_outline_mem_0037",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "status": "supported",
+    "outline_usage": "must_use_as_consistency_constraint",
+    "content": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。",
+    "selected_evidence_texts": [
+      "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。",
+      "「スパルタカスの意識は五つに分かれ、世界へ散った。"
+    ],
+    "usage_instruction": "must_follow",
+    "match_method": "exact_related_memory_id"
+  }
+]
+
+## Weak Memory
+
+weak memory は optional local detail です。
+main_events の根拠にしてはいけません。
+自然に合う場合のみ、細部として使ってください。
+
+[
+  {
+    "memory_id": "kg_rag_outline_mem_0201",
+    "item_type": "world_constraint",
+    "memory_strength": "weak",
+    "status": "partially_supported",
+    "outline_usage": "may_use_as_reference_with_caution",
+    "content": "ロゼッタの身体にはスパルタカスの声が仕込まれている。",
+    "selected_evidence_texts": [
+      "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+      "スパルタカスの声。"
+    ],
+    "usage_instruction": "optional_local_detail_only",
+    "match_method": "exact_related_memory_id"
+  }
+]
+
+# Story Bible Context
+
+Story Bible 全体は phase3_C_chapter_packages.json に保持されています。
+この prompt では、現在の outline unit と関連する Story Bible constraints を圧縮して示します。
+
+重要:
+- これは情報削除ではなく prompt 圧縮です。
+- すべてを本文に入れる必要はありません。
+- 現在の outline unit に自然に関係する情報のみ使ってください。
+
+global_story_bible_top_level_keys:
+[
+  "characters",
+  "organizations",
+  "terms",
+  "relations",
+  "events",
+  "unresolved_mentions",
+  "world_constraints"
+]
+
+chapter_matched_story_bible_section_counts:
+{
+  "characters": 5,
+  "organizations": 7,
+  "terms": 63,
+  "relations": 14,
+  "events": 60,
+  "unresolved_mentions": 7,
+  "world_constraints": 23
+}
+
+chapter_matched_story_bible_constraints_compact:
+{
+  "characters": [
+    {
+      "match_score": 3,
+      "name": "ロゼッタ",
+      "description": "",
+      "evidence_texts": [
+        "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+        "ロゼッタが目を覚ましてから数分。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "name": "ホーゲル",
+      "description": "",
+      "evidence_texts": [
+        "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」",
+        "修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "name": "皇帝",
+      "description": "",
+      "evidence_texts": [
+        "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。",
+        "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "name": "スパルタカス",
+      "description": "",
+      "evidence_texts": [
+        "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。",
+        "ロゼッタ（スパルタカス）は肩で息をしながら笑った。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "name": "白衣の人物",
+      "description": "",
+      "evidence_texts": [
+        "その時、皇帝の背後から、静かに近づく白衣の影があった。"
+      ]
+    }
+  ],
+  "organizations": [
+    {
+      "match_score": 1,
+      "name": "帝国",
+      "description": "",
+      "evidence_texts": [
+        "帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。",
+        "帝国の“大陸覇権”が生まれる。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "黒龍部隊",
+      "description": "",
+      "evidence_texts": [
+        "黒龍部隊の追撃は、想像以上に早かった。",
+        "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "皇帝直属親衛隊",
+      "description": "",
+      "evidence_texts": [
+        "皇帝直属親衛隊、第七分隊が皇城制圧を試みる。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "帝国中央研究院",
+      "description": "",
+      "evidence_texts": [
+        "【帝国中央研究院・極秘文書】"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "十二枢機軍評議会",
+      "description": "",
+      "evidence_texts": [
+        "閲覧権限：十二枢機軍評議会のみ"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "黒衛兵",
+      "description": "",
+      "evidence_texts": [
+        "それが、旧帝国最強の親衛隊——〈黒衛兵〉。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "帝国軍",
+      "description": "",
+      "evidence_texts": [
+        "帝国正規の拘束部隊だ。"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "match_score": 2,
+      "name": "覚醒体",
+      "description": "",
+      "evidence_texts": [
+        "「やはり……“覚醒体”は違う。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "機械化剣闘士",
+      "description": "",
+      "evidence_texts": [
+        "《機械化剣闘士》"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "テラフォーム",
+      "description": "",
+      "evidence_texts": [
+        "——テラフォーム。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "剣闘士",
+      "description": "",
+      "evidence_texts": [
+        "かつて大陸全体が熱狂した ”剣闘士”"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "自律兵器",
+      "description": "",
+      "evidence_texts": [
+        "自律兵器は暴走し、スカベンジャーは殺し合い、"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "スカベンジャー",
+      "description": "",
+      "evidence_texts": [
+        "自律兵器は暴走し、スカベンジャーは殺し合い、"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "機械獣",
+      "description": "",
+      "evidence_texts": [
+        "地下には機械獣がうろついている。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "機械棺桶",
+      "description": "",
+      "evidence_texts": [
+        "機械棺桶の再起動を成功させた張本人"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "処分者",
+      "description": "",
+      "evidence_texts": [
+        "《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "機械兵《回収者》",
+      "description": "",
+      "evidence_texts": [
+        "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "黒竜回収者・壱式",
+      "description": "",
+      "evidence_texts": [
+        "あれは……《黒竜回収者・壱式》……！"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "覚醒候補",
+      "description": "",
+      "evidence_texts": [
+        "奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "エネルギーブレード",
+      "description": "",
+      "evidence_texts": [
+        "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "人工心臓",
+      "description": "",
+      "evidence_texts": [
+        "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "限定モード",
+      "description": "",
+      "evidence_texts": [
+        "《感情値：閾値突破——限定モードへ移行》"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "EMP起爆器",
+      "description": "",
+      "evidence_texts": [
+        "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "黒竜回収者",
+      "description": "",
+      "evidence_texts": [
+        "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "監視ドローン",
+      "description": "",
+      "evidence_texts": [
+        "市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "旧地下鉄メンテナンス区画",
+      "description": "",
+      "evidence_texts": [
+        "奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "機械化兵",
+      "description": "",
+      "evidence_texts": [
+        "おそらく……機械化兵、あるいはそれに類する強化兵だ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "アジト",
+      "description": "",
+      "evidence_texts": [
+        "「もうすぐ俺のアジトがある。そこで一度休憩だ」"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "戦闘モード",
+      "description": "",
+      "evidence_texts": [
+        "戦闘モードの警戒アルゴリズムが過敏に作動していた。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "修復ベッド",
+      "description": "",
+      "evidence_texts": [
+        "中央には古い医療ユニットを改造した修復ベッド。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "再生薬",
+      "description": "",
+      "evidence_texts": [
+        "再生薬で筋繊維も部分的に再生中だ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "黒龍兵",
+      "description": "",
+      "evidence_texts": [
+        "黒龍兵との戦闘で受けた損傷は想像以上に深く、"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "旧帝国",
+      "description": "",
+      "evidence_texts": [
+        "旧帝国の中枢工房 通称「再構成試験区画《Re-Frame 07》」だ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "再構成試験区画《Re-Frame 07》",
+      "description": "",
+      "evidence_texts": [
+        "旧帝国の中枢工房 通称「再構成試験区画《Re-Frame 07》」だ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "ジャンク・ダーツ",
+      "description": "",
+      "evidence_texts": [
+        "「最後は《ジャンク・ダーツ》だ」"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "黒龍部隊",
+      "description": "",
+      "evidence_texts": [
+        "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "スクラップ・ブレード",
+      "description": "",
+      "evidence_texts": [
+        "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "義手",
+      "description": "",
+      "evidence_texts": [
+        "弱い義手は、握った刃の重さだけでも手首が痛む。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "装甲外骨格",
+      "description": "",
+      "evidence_texts": [
+        "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "インパクト・ロッド",
+      "description": "",
+      "evidence_texts": [
+        "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "黒龍",
+      "description": "",
+      "evidence_texts": [
+        "黒龍はもう本格的に包囲網を敷いてきてる。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "盾",
+      "description": "",
+      "evidence_texts": [
+        "「“盾”だ」"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "対機械化特化",
+      "description": "",
+      "evidence_texts": [
+        "“対機械化特化”の異能兵士黒龍特化異能兵。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "スクラップ・ブレード",
+      "description": "",
+      "evidence_texts": [
+        "手にしている“スクラップ・ブレードは”。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "スパルタカス・プログラム",
+      "description": "",
+      "evidence_texts": [
+        "《SPARTACUS PROGRAM—FORBIDDEN SEAL LIFTED》"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "スパルタカス計画",
+      "description": "",
+      "evidence_texts": [
+        "【スパルタカス計画 ― 目的コード：機密指定】"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "スパルタカス・プログラム",
+      "description": "",
+      "evidence_texts": [
+        "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "帝国",
+      "description": "",
+      "evidence_texts": [
+        "帝国のためでも、誰のためでもない。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "極秘：帝国崩壊報告書",
+      "description": "",
+      "evidence_texts": [
+        "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "混植因子",
+      "description": "",
+      "evidence_texts": [
+        "混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる……"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "深層因子抑制機構（DFI）",
+      "description": "",
+      "evidence_texts": [
+        "“深層因子抑制機構（DFI）”を連続稼働。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "赤き皇印",
+      "description": "",
+      "evidence_texts": [
+        "胸に刻まれた“赤き皇印”。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "儀礼剣",
+      "description": "",
+      "evidence_texts": [
+        "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "源核",
+      "description": "",
+      "evidence_texts": [
+        "やがてあいつは“源核”に覚醒した。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "適応型閃力",
+      "description": "",
+      "evidence_texts": [
+        "“適応型閃力”。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "黒衛兵",
+      "description": "",
+      "evidence_texts": [
+        "そして闇の中から、〈黒衛兵〉たちが歩み出た。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "オリジン",
+      "description": "",
+      "evidence_texts": [
+        "「くそっ……オリジンの制御波だ！"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "反逆者",
+      "description": "",
+      "evidence_texts": [
+        "てめぇの身体ん中に仕込まれた“反逆者”だよ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "黒剣",
+      "description": "",
+      "evidence_texts": [
+        "皇帝が黒剣を横に流す。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "封印級の戦闘モード",
+      "description": "",
+      "evidence_texts": [
+        "“あれ”は……封印級の戦闘モードだ……！"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "帝国皇帝──コード：《皇帝威臨》",
+      "description": "",
+      "evidence_texts": [
+        "「帝国皇帝──コード：《皇帝威臨》」"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "ナノマシン",
+      "description": "",
+      "evidence_texts": [
+        "千切れた筋肉がナノマシンに引き寄せられ、"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "覇王形態",
+      "description": "",
+      "evidence_texts": [
+        "統一戦争のとき、一夜で街を消し飛ばしたと言われる “《覇王形態》”だ……"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "制御領域",
+      "description": "",
+      "evidence_texts": [
+        "今は私の“制御領域”に入った。」"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "意識世界",
+      "description": "",
+      "evidence_texts": [
+        "ロゼッタの意識世界が、突然、泥のように沈み込む。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "意識核",
+      "description": "",
+      "evidence_texts": [
+        "皇帝の手が、スパルタカスの“意識核”へと触れた。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "オリジン・コア",
+      "description": "",
+      "evidence_texts": [
+        "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "帝国紋章",
+      "description": "",
+      "evidence_texts": [
+        "胸に輝く帝国紋章は、血のような赤。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "親衛隊",
+      "description": "",
+      "evidence_texts": [
+        "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "name": "スパルタカス",
+      "description": "",
+      "evidence_texts": [
+        "スパルタカスの意識は五つに分かれ、世界へ散った。"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "match_score": 4,
+      "subject": null,
+      "relation": "adversary",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "「……来なさい、皇帝。」"
+      ]
+    },
+    {
+      "match_score": 4,
+      "subject": null,
+      "relation": "adversary",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。"
+      ]
+    },
+    {
+      "match_score": 4,
+      "subject": null,
+      "relation": "target",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "「連れていけ」"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "ally",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "ホーゲルは彼女の手を引き、階段を駆け上がる。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "adversary",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "お前の中に眠る\"何か\"を帝国は今も狙っている。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "ally",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "adversary",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "adversary",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "黒龍部隊の巡回が、この区域にも迫っている。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "adversary",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "黒龍兵が再び動いた瞬間。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "adversary",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "黒龍特化異能兵の首が、カク、とロゼッタの方向へ傾いた。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "authority",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "ally",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "『いいぞ！ そん調子だ、ロゼッタ！"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "adversary",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "スパルタカスが完全に支配している。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "subject": null,
+      "relation": "ally",
+      "object": null,
+      "description": "",
+      "evidence_texts": [
+        "オレとお前──二つの心臓でアイツをぶっ倒す！！"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタは初めて “覚醒の片鱗” を発動させる。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "次の瞬間、廃ビルの影から“それ”が姿を現した。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "いよいよ皇帝とのデュエルです。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "無言のままロゼッタと皇帝の周囲を囲み、円を描く。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタは咄嗟に盾で受けた。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "赤い光の残像を引いて皇帝へ突進した。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "皇帝の頬を、わずかに血が伝う。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタの身体は最後の跳躍に入る。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "もっと来いよ皇帝ェ！"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタの身体が後ろへ大きく吹き飛ぶ。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタは地面をえぐる勢いで加速し、皇帝へ突撃した。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "皇帝の巨剣が、無音で振り上げられていた。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。"
+      ]
+    },
+    {
+      "match_score": 3,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "「連れていけ」"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "白い蒸気が舞い散り、その中心に少女の姿があった。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタが目を覚ましてから数分。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ホーゲルは彼女の手を引き、階段を駆け上がる。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "衝撃波が放たれ、回収者の脚部を斜めに裂いた。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタは刃の軌道を予測し、紙一重で回避した。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタはホーゲルを支え、夜の廃都市を走り出した。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "二人は崩壊した高架道路の影を縫うように進む。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "《右腕ユニット：再生不能》"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ホーゲルは慎重に接続作業を始めた。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ホーゲルはスクラップの山をかき分けながら言った。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタが《ジャンク・ダーツ》を投げ込む。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "「撤退だ、ロゼッタ！」 「……わかった！ ルートは！」"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ホーゲルは壊れた義手を切開し、まだ生きている神経接続ケーブルを探った。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ホーゲルは壊れた自走砲の内部から、衝撃吸収材と古い装甲板を引きずり出す。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "「……行こう、ホーゲル。包囲が来る前に抜ける」"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ふたりは崩れた階段へ走り込み、下層街区へと消えていった。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "黒龍兵が再び動いた瞬間。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタは盾を前に突き出した。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "２人は下層の小さな部屋へ逃げ込んだ。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ホーゲルがその遺構を見つけて、彼女は蘇った。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "二人は走り大通りの近くまでたどり着いた。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "——スパルタカス・プログラム：反乱因子稼働開始。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "皇帝にとっては“初めての痛み”だった。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "「帝国皇帝──コード：《皇帝威臨》」"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "折れた足が、強引に再生し、"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "皇帝の身体表面に走るラインが逆流し、深紅から“光を吸い込む黒”へと反転。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "“覚醒したスパルタカスの人格”だ。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "スパルタカスが地を踏み鳴らすと、精神世界の砂が爆ぜる。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "「──触るなァ！！ そいつは俺の “患者” だ！！」"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "彼はロゼッタの前に身を投げ出した。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "皇帝の拳は、ただの打撃ではなかった。"
+      ]
+    },
+    {
+      "match_score": 2,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "ロゼッタは抵抗できないまま、引きずられるようにその場を離れていく。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "旧時代の自律兵器が起きたらしい。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "黒龍部隊は、廃線地下道そのものを“地形ごと”破壊して追い詰めるつもりだった。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "「滅びたよ‥」"
+      ]
+    },
+    {
+      "match_score": 1,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "第一段階：〈波及〉—剣闘士反乱の制御不能化"
+      ]
+    },
+    {
+      "match_score": 1,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "第四段階：〈自己破壊〉—帝国の中枢崩壊"
+      ]
+    },
+    {
+      "match_score": 1,
+      "event_id": null,
+      "chapter": null,
+      "title": null,
+      "summary": "",
+      "evidence_texts": [
+        "スパルタカスの意識核が五方向へ裂けた。"
+      ]
+    }
+  ],
+  "unresolved_mentions": [
+    {
+      "match_score": 1,
+      "unresolved_id": null,
+      "text": null,
+      "description": "",
+      "evidence_texts": [
+        "廃都市を一人の男が ”あるもの” を探してさまよっていた"
+      ]
+    },
+    {
+      "match_score": 1,
+      "unresolved_id": null,
+      "text": null,
+      "description": "",
+      "evidence_texts": [
+        "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "unresolved_id": null,
+      "text": null,
+      "description": "",
+      "evidence_texts": [
+        "高架下へ《ドラグネット》が降りてきた瞬間、"
+      ]
+    },
+    {
+      "match_score": 1,
+      "unresolved_id": null,
+      "text": null,
+      "description": "",
+      "evidence_texts": [
+        "ロゼッタが《ジャンク・ダーツ》を投げ込む。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "unresolved_id": null,
+      "text": null,
+      "description": "",
+      "evidence_texts": [
+        "廃都圏地下第七区画に封印施設“静域の室”を設置。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "unresolved_id": null,
+      "text": null,
+      "description": "",
+      "evidence_texts": [
+        "重厚な黒い鎧。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "unresolved_id": null,
+      "text": null,
+      "description": "",
+      "evidence_texts": [
+        "……ミスター・ワンに連絡を"
+      ]
+    }
+  ],
+  "world_constraints": [
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "人類が宇宙へと歩み出したのは、進化の必然だった。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "星の環境に合わせて、己を変質させることを恐れなくなった。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "“命を失わない闘争の器”として造られた戦士たち。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "おそらく……機械化兵、あるいはそれに類する強化兵だ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "そもそもこの区画は旧ネットワークから外れてる。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "お前の義手は、特にその右手は言ってしまえば旧世界の遺物だ。今の俺の設備でも部品の互換性がない。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "廃都市南部にある旧式自走砲基地跡は、コンクリートの装甲壁にひびが走り、天井の穴から月光が漏れていた。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "剣闘士は“興行”のため国境を越えて移動することもある"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "お前は……ずっと、誰かの指示に従って生きてきた。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "帝国は反乱を“敵国煽動工作”と偽装したまま、大陸を統一した。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "黒衛兵は決して言葉を話さない。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "てめぇの身体ん中に仕込まれた“反逆者”だよ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "痛覚というものを感じたのは、いつ以来か。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "彼の存在は、声より先に“圧”として襲う。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "皇帝の命令は絶対の律法だ。"
+      ]
+    },
+    {
+      "match_score": 1,
+      "constraint": "",
+      "description": "",
+      "evidence_texts": [
+        "スパルタカスの意識は五つに分かれ、世界へ散った。"
+      ]
+    }
+  ]
+}
+
+# Global Unresolved Context
+
+以下は Phase3 で利用可能な unresolved context の圧縮版です。
+これは全章共通の optional auxiliary context です。
+
+重要:
+- すべてを使う必要はありません。
+- 現在の outline unit に自然に関係する場合のみ使ってください。
+- 未解決項目を勝手に解決してはいけません。
+- limited_context は軽い言及に留めてください。
+- unresolved context は主線事件を駆動してはいけません。
+
+global_unresolved_summary:
+{
+  "from_file": {
+    "phase": "phase3-input-preparation",
+    "source_stage": "phase2-unresolved-1-2-extract",
+    "num_items": 7,
+    "all_items_enter_phase3": true,
+    "context_status_counter": {
+      "rich_context": 4,
+      "moderate_context_with_kg": 1,
+      "moderate_context": 1,
+      "limited_context": 1
+    },
+    "kg_hit_items": 1,
+    "limited_or_no_context_items": 1
+  },
+  "computed": {
+    "num_items": 7,
+    "all_items_enter_phase3": true,
+    "context_status_counter": {
+      "rich_context": 4,
+      "moderate_context_with_kg": 1,
+      "moderate_context": 1,
+      "limited_context": 1
+    },
+    "kg_hit_items": 1,
+    "limited_or_no_context_items": 1,
+    "special_notes": [
+      {
+        "unresolved_id": "unresolved_007",
+        "unresolved_text": "ミスター・ワン",
+        "note": "ミスター・ワン has limited source context. Use only as a light reference."
+      }
+    ]
+  }
+}
+
+global_unresolved_pool_compact:
+[
+  {
+    "unresolved_id": "unresolved_001",
+    "unresolved_text": "あるもの",
+    "context_status": "rich_context",
+    "usage_instruction": "optional_auxiliary_context",
+    "do_not_resolve": true,
+    "must_not_drive_chapter_plot": true,
+    "special_note": "",
+    "selected_context_for_generation_compact": [
+      {
+        "context_id": "context_01",
+        "text": "廃都市を一人の男が ”あるもの” を探してさまよっていた",
+        "source_type": "story_bible_evidence",
+        "reason": "Original Story Bible evidence for this unresolved mention."
+      },
+      {
+        "context_id": "context_02",
+        "text": "存在自体が伝説になったころ、廃都市を一人の男が ”あるもの” を探してさまよっていた",
+        "source_type": "retrieved_topk",
+        "reason": "directly mentions the unresolved text; matches keywords from the original Story Bible evidence; contains contextual hint words; comes from the top-1 retrieved c..."
+      },
+      {
+        "context_id": "context_03",
+        "text": "かつて大陸全体が熱狂した ”剣闘士” ある事件においてそれは人々の記憶から消えていった",
+        "source_type": "retrieved_topk",
+        "reason": "contains contextual hint words; comes from the top-1 retrieved chunk; matched words: 記憶."
+      }
+    ]
+  },
+  {
+    "unresolved_id": "unresolved_002",
+    "unresolved_text": "赤髪の少女",
+    "context_status": "rich_context",
+    "usage_instruction": "optional_auxiliary_context",
+    "do_not_resolve": true,
+    "must_not_drive_chapter_plot": true,
+    "special_note": "",
+    "selected_context_for_generation_compact": [
+      {
+        "context_id": "context_01",
+        "text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+        "source_type": "story_bible_evidence",
+        "reason": "Original Story Bible evidence for this unresolved mention."
+      },
+      {
+        "context_id": "context_02",
+        "text": "まるで長く放置していた“封印された箱”を開けるような声だった。",
+        "source_type": "retrieved_topk",
+        "reason": "contains contextual hint words; comes from a top-3 retrieved chunk; matched words: 封印."
+      },
+      {
+        "context_id": "context_03",
+        "text": "廃都市の奥で、古い機械の唸りが目覚める。",
+        "source_type": "retrieved_topk",
+        "reason": "contains contextual hint words; comes from a top-3 retrieved chunk; matched words: 目覚める."
+      }
+    ]
+  },
+  {
+    "unresolved_id": "unresolved_003",
+    "unresolved_text": "《ドラグネット》",
+    "context_status": "rich_context",
+    "usage_instruction": "optional_auxiliary_context",
+    "do_not_resolve": true,
+    "must_not_drive_chapter_plot": true,
+    "special_note": "",
+    "selected_context_for_generation_compact": [
+      {
+        "context_id": "context_01",
+        "text": "高架下へ《ドラグネット》が降りてきた瞬間、",
+        "source_type": "story_bible_evidence",
+        "reason": "Original Story Bible evidence for this unresolved mention."
+      },
+      {
+        "context_id": "context_02",
+        "text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。",
+        "source_type": "retrieved_topk",
+        "reason": "contains contextual hint words; matched words: 鎧, 黒鎧."
+      },
+      {
+        "context_id": "context_03",
+        "text": "その姿を見た瞬間、ロゼッタの内部記憶が再びフラッシュする。",
+        "source_type": "retrieved_topk",
+        "reason": "contains contextual hint words; matched words: 記憶."
+      }
+    ]
+  },
+  {
+    "unresolved_id": "unresolved_004",
+    "unresolved_text": "《ジャンク・ダーツ》",
+    "context_status": "moderate_context_with_kg",
+    "usage_instruction": "optional_auxiliary_context",
+    "do_not_resolve": true,
+    "must_not_drive_chapter_plot": true,
+    "special_note": "",
+    "selected_context_for_generation_compact": [
+      {
+        "context_id": "context_01",
+        "text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。",
+        "source_type": "story_bible_evidence",
+        "reason": "Original Story Bible evidence for this unresolved mention."
+      },
+      {
+        "context_id": "context_02",
+        "text": "「最後は《ジャンク・ダーツ》だ」",
+        "source_type": "retrieved_topk",
+        "reason": "directly mentions the unresolved text; matches keywords from the original Story Bible evidence; comes from a top-3 retrieved chunk; matched words: 《ジャンク・ダーツ》, ジ..."
+      },
+      {
+        "context_id": "context_03",
+        "text": "《ジャンク・ダーツ》は見事に赤外線センサーに当たり、わずかに敵のセンサーが乱れた。",
+        "source_type": "retrieved_topk",
+        "reason": "directly mentions the unresolved text; matches keywords from the original Story Bible evidence; comes from a top-3 retrieved chunk; matched words: 《ジャンク・ダーツ》, ジ..."
+      }
+    ]
+  },
+  {
+    "unresolved_id": "unresolved_005",
+    "unresolved_text": "静域の室",
+    "context_status": "rich_context",
+    "usage_instruction": "optional_auxiliary_context",
+    "do_not_resolve": true,
+    "must_not_drive_chapter_plot": true,
+    "special_note": "",
+    "selected_context_for_generation_compact": [
+      {
+        "context_id": "context_01",
+        "text": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+        "source_type": "story_bible_evidence",
+        "reason": "Original Story Bible evidence for this unresolved mention."
+      },
+      {
+        "context_id": "context_02",
+        "text": "所在は機密扱いとし、記録上は“実験区画崩落に伴う消失”として偽装。",
+        "source_type": "retrieved_topk",
+        "reason": "comes from the top-1 retrieved chunk."
+      },
+      {
+        "context_id": "context_03",
+        "text": "しかしロゼッタとの同調は検出されず、封印の効果は“限定的安定”を示した。",
+        "source_type": "retrieved_topk",
+        "reason": "contains contextual hint words; comes from a top-3 retrieved chunk; matched words: 封印."
+      }
+    ]
+  },
+  {
+    "unresolved_id": "unresolved_006",
+    "unresolved_text": "黒い鎧",
+    "context_status": "moderate_context",
+    "usage_instruction": "optional_auxiliary_context",
+    "do_not_resolve": true,
+    "must_not_drive_chapter_plot": true,
+    "special_note": "",
+    "selected_context_for_generation_compact": [
+      {
+        "context_id": "context_01",
+        "text": "重厚な黒い鎧。",
+        "source_type": "story_bible_evidence",
+        "reason": "Original Story Bible evidence for this unresolved mention."
+      },
+      {
+        "context_id": "context_02",
+        "text": "表面には数えきれないほどの瘢痕が走り、まるで無数の刃を受け止めながら戦場を歩いてきた証のようだった。",
+        "source_type": "retrieved_topk",
+        "reason": "comes from the top-1 retrieved chunk."
+      },
+      {
+        "context_id": "context_03",
+        "text": "普通の帝国兵が着る親衛装甲とは明らかに異なる、異様な密度を持つ板金。",
+        "source_type": "retrieved_topk",
+        "reason": "comes from the top-1 retrieved chunk."
+      }
+    ]
+  },
+  {
+    "unresolved_id": "unresolved_007",
+    "unresolved_text": "ミスター・ワン",
+    "context_status": "limited_context",
+    "usage_instruction": "light_mention_only",
+    "do_not_resolve": true,
+    "must_not_drive_chapter_plot": true,
+    "special_note": "ミスター・ワン has limited source context. Use only as a light reference.",
+    "selected_context_for_generation_compact": [
+      {
+        "context_id": "context_01",
+        "text": "……ミスター・ワンに連絡を",
+        "source_type": "story_bible_evidence",
+        "reason": "Original Story Bible evidence for this unresolved mention."
+      }
+    ]
+  }
+]
+
+# Required Output JSON Schema
+
+必ず以下の JSON schema に従って出力してください。
+
+重要:
+- 出力は JSON のみ。
+- Markdown、コードブロック、説明文は禁止。
+- generated_text は日本語本文。
+- final_chapter_title は Phase3 本文生成後に決める短いタイトル。
+- self_check には、問題があれば warnings に具体的に書いてください。
+
+{
+  "phase": "phase3",
+  "condition": "C",
+  "run_id": "run_001",
+  "chapter_id": "ch_02",
+  "outline_unit_id": "ch_02",
+  "chapter_index": 2,
+  "final_chapter_title": "本文生成後に決めた短い章タイトル",
+  "generated_text": "ここに日本語の続編本文を書く。1200〜1800字程度を目安にする。",
+  "used_information": {
+    "used_strong_memory_ids": [],
+    "used_weak_memory_ids": [],
+    "used_story_bible_items_summary": [],
+    "used_unresolved_ids": []
+  },
+  "chapter_summary": "この生成本文の短い要約",
+  "important_generated_facts": [
+    "この章で新たに確定した事実"
+  ],
+  "character_state_updates": [
+    {
+      "character": "ロゼッタ",
+      "state_update": "この章の最後時点での状態"
+    }
+  ],
+  "open_threads": [
+    "次章以降に残る未解決の状況や問題"
+  ],
+  "ending_state": "この章の終わりの状況",
+  "self_check": {
+    "outline_order_preserved": true,
+    "main_events_all_covered": true,
+    "no_major_new_plot_added": true,
+    "strong_memory_respected": true,
+    "weak_memory_used_only_as_detail": true,
+    "weak_memory_did_not_drive_main_events": true,
+    "story_bible_used_reasonably": true,
+    "unresolved_not_forced": true,
+    "unresolved_not_resolved_without_support": true,
+    "continuity_with_previous_story_state": true,
+    "final_title_based_on_generated_text": true,
+    "warnings": []
+  }
+}
+
+# Final Instruction
+
+上記の情報を参考に、現在の outline unit の本文だけを生成してください。
+
+生成方針:
+- main_events を順番に本文化する。
+- strong memory と矛盾しない。
+- weak memory は自然に合う場合のみ細部として使う。
+- Story Bible は必要な背景として使うが、説明過多にしない。
+- unresolved context は自然に響かせる程度でよく、無理に解決しない。
+- Phase4 前なので、作者文体の完全再現より内容整合性を優先する。
+- 最後に、この本文にふさわしい final_chapter_title を JSON 内で提案する。
+
+# Prose Quality Requirements
+
+これは「あらすじ」ではなく「小説本文」です。
+以下を必ず守ってください。
+
+- generated_text は 1200〜1800 字程度を目標にしてください。
+- 「〜に直面した」「〜を決意した」「〜を固める」だけで済ませず、行動・感覚・会話・場面描写で示してください。
+- 事件を説明するだけではなく、読者がその場にいるように描写してください。
+- ロゼッタの意識、身体感覚、拘束音、金属音、視界の揺れなどを使って場面を具体化してください。
+- ホーゲルの決意は説明だけでなく、傷、呼吸、観察、手掛かりを拾う行動によって示してください。
+- 白衣の人物は登場させても正体を断定せず、観察者・研究側の不気味な存在として留めてください。
+- スパルタカスはこの章で元通りの内的対話相手として復帰させないでください。
+- 章末に「物語は新たな一歩を踏み出す」「これから試練が待ち受ける」などのメタ的・総括的な文を書かないでください。
+- 章末は、次章につながる具体的な状況・行動・感覚で終えてください。
+
+# Character State Update Requirements
+
+character_state_updates には、この章で状態が重要になった人物・存在をできるだけ含めてください。
+
+最低限、可能であれば以下を含めてください。
+- ロゼッタ
+- ホーゲル
+- 皇帝
+- 白衣の人物
+- スパルタカス
+
+ただし、本文で明確に扱っていない人物については無理に新情報を作らず、「状態変化なし」または「正体不明のまま」など、整合的に書いてください。

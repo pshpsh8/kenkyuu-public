@@ -1,0 +1,540 @@
+{
+  "phase": "phase2-unresolved-1-2-extract",
+  "source_stage": "phase2-unresolved-1-1-retrieve",
+  "unresolved_id": "unresolved_006",
+  "unresolved_text": "黒い鎧",
+  "source_retrieve_file": "phase2_unresolved_retrieve_unresolved_006.json",
+  "retrieval_method": "vector_plus_kg_for_unresolved",
+  "query_text": "黒い鎧 重厚な黒い鎧。",
+  "query_info": {
+    "claim_text": "重厚な黒い鎧。",
+    "subject": "黒い鎧",
+    "predicate": "",
+    "object": "",
+    "item_type": "unresolved",
+    "subtype": "story_bible_unresolved",
+    "verification_focus": "retrieve_unresolved_context",
+    "focus_hints": [],
+    "event_hints": [],
+    "query_parts": [
+      "黒い鎧",
+      "重厚な黒い鎧。"
+    ]
+  },
+  "story_bible_evidence": [
+    {
+      "chunk_id": "chunk_00019",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー⑰　絶対者",
+      "text": "重厚な黒い鎧。"
+    }
+  ],
+  "story_bible_evidence_text": "重厚な黒い鎧。",
+  "story_bible_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00019",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー⑰　絶対者",
+      "text": "重厚な黒い鎧。",
+      "context_score": 12,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "黒い鎧",
+        "重厚な黒い鎧",
+        "鎧",
+        "黒い"
+      ]
+    }
+  ],
+  "retrieved_context_results": [
+    {
+      "rank": 1,
+      "chunk_id": "pchunk_000909",
+      "raw_chunk_id": "pchunk_000909",
+      "normalized_chunk_id": "pchunk_000909",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑰　絶対者",
+      "paragraph_index": null,
+      "text": "重厚な黒い鎧。\n普通の帝国兵が着る親衛装甲とは明らかに異なる、異様な密度を持つ板金。\n表面には数えきれないほどの瘢痕が走り、まるで無数の刃を受け止めながら戦場を歩いてきた証のようだった。",
+      "context_units": [
+        {
+          "text": "重厚な黒い鎧。",
+          "context_score": 11,
+          "context_labels": [
+            "unresolved_text_match",
+            "evidence_keyword_match",
+            "context_hint_match",
+            "top1_retrieved_chunk"
+          ],
+          "match_words": [
+            "黒い鎧",
+            "重厚な黒い鎧",
+            "鎧",
+            "黒い"
+          ]
+        },
+        {
+          "text": "表面には数えきれないほどの瘢痕が走り、まるで無数の刃を受け止めながら戦場を歩いてきた証のようだった。",
+          "context_score": 2,
+          "context_labels": [
+            "top1_retrieved_chunk"
+          ],
+          "match_words": []
+        },
+        {
+          "text": "普通の帝国兵が着る親衛装甲とは明らかに異なる、異様な密度を持つ板金。",
+          "context_score": 2,
+          "context_labels": [
+            "top1_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 11,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 21.168088941574098,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 1,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 3,
+      "chunk_id": "pchunk_000096",
+      "raw_chunk_id": "pchunk_000096",
+      "normalized_chunk_id": "pchunk_000096",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "そして胸部には黒い竜の刻印。",
+      "context_units": [
+        {
+          "text": "そして胸部には黒い竜の刻印。",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match",
+            "top3_retrieved_chunk"
+          ],
+          "match_words": [
+            "黒い"
+          ]
+        }
+      ],
+      "best_context_score": 2,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.905726969242096,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 3,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 5,
+      "chunk_id": "pchunk_001174",
+      "raw_chunk_id": "pchunk_001174",
+      "normalized_chunk_id": "pchunk_001174",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉑　侵食",
+      "paragraph_index": null,
+      "text": "皇帝の黒鎧の胸に、\n赤い“爪痕”が刻まれていた。",
+      "context_units": [
+        {
+          "text": "皇帝の黒鎧の胸に、",
+          "context_score": 2,
+          "context_labels": [
+            "context_hint_match"
+          ],
+          "match_words": [
+            "鎧",
+            "黒鎧"
+          ]
+        }
+      ],
+      "best_context_score": 2,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.892640590667725,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 5,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 2,
+      "chunk_id": "pchunk_000174",
+      "raw_chunk_id": "pchunk_000174",
+      "normalized_chunk_id": "pchunk_000174",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー②　黒竜部隊の初戦闘",
+      "paragraph_index": null,
+      "text": "赤い単眼。\n黒竜の刻印。",
+      "context_units": [
+        {
+          "text": "黒竜の刻印。",
+          "context_score": 0,
+          "context_labels": [
+            "top3_retrieved_chunk",
+            "too_short_penalty"
+          ],
+          "match_words": []
+        },
+        {
+          "text": "赤い単眼。",
+          "context_score": 0,
+          "context_labels": [
+            "top3_retrieved_chunk",
+            "too_short_penalty"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.910044133663177,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 2,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 4,
+      "chunk_id": "pchunk_000095",
+      "raw_chunk_id": "pchunk_000095",
+      "normalized_chunk_id": "pchunk_000095",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "錆びた装甲。\n赤い単眼。\n人間に似せて造られているが、骨格は軍用強化外骨格そのもの。",
+      "context_units": [
+        {
+          "text": "人間に似せて造られているが、骨格は軍用強化外骨格そのもの。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.894892275333405,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 4,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 6,
+      "chunk_id": "pchunk_000202",
+      "raw_chunk_id": "pchunk_000202",
+      "normalized_chunk_id": "pchunk_000202",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー②　黒竜部隊の初戦闘",
+      "paragraph_index": null,
+      "text": "他の回収者より頭ひとつ大きい。\n重装甲、両腕には刃のように伸びるエネルギーブレード。\n赤い単眼はより深い——血のような色をしている。",
+      "context_units": [
+        {
+          "text": "重装甲、両腕には刃のように伸びるエネルギーブレード。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "赤い単眼はより深い——血のような色をしている。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "他の回収者より頭ひとつ大きい。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.89065057039261,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 6,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 7,
+      "chunk_id": "pchunk_001177",
+      "raw_chunk_id": "pchunk_001177",
+      "normalized_chunk_id": "pchunk_001177",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉑　侵食",
+      "paragraph_index": null,
+      "text": "赤い瞳が、獣のように光る。",
+      "context_units": [
+        {
+          "text": "赤い瞳が、獣のように光る。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.88584017753601,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 7,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 8,
+      "chunk_id": "pchunk_000542",
+      "raw_chunk_id": "pchunk_000542",
+      "normalized_chunk_id": "pchunk_000542",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑩　闘士としての”本能”",
+      "paragraph_index": null,
+      "text": "黒龍部隊の精鋭兵。\n“対機械化特化”の異能兵士黒龍特化異能兵。",
+      "context_units": [
+        {
+          "text": "“対機械化特化”の異能兵士黒龍特化異能兵。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "黒龍部隊の精鋭兵。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.881196439266205,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 8,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    }
+  ],
+  "selected_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00019",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー⑰　絶対者",
+      "text": "重厚な黒い鎧。",
+      "context_score": 12,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "黒い鎧",
+        "重厚な黒い鎧",
+        "鎧",
+        "黒い"
+      ]
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 1,
+      "chunk_id": "pchunk_000909",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑰　絶対者",
+      "text": "表面には数えきれないほどの瘢痕が走り、まるで無数の刃を受け止めながら戦場を歩いてきた証のようだった。",
+      "context_score": 2,
+      "context_labels": [
+        "top1_retrieved_chunk"
+      ],
+      "match_words": [],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 1,
+      "chunk_id": "pchunk_000909",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑰　絶対者",
+      "text": "普通の帝国兵が着る親衛装甲とは明らかに異なる、異様な密度を持つ板金。",
+      "context_score": 2,
+      "context_labels": [
+        "top1_retrieved_chunk"
+      ],
+      "match_words": [],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 3,
+      "chunk_id": "pchunk_000096",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "text": "そして胸部には黒い竜の刻印。",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match",
+        "top3_retrieved_chunk"
+      ],
+      "match_words": [
+        "黒い"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    },
+    {
+      "source_type": "retrieved_topk",
+      "source_rank": 5,
+      "chunk_id": "pchunk_001174",
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉑　侵食",
+      "text": "皇帝の黒鎧の胸に、",
+      "context_score": 2,
+      "context_labels": [
+        "context_hint_match"
+      ],
+      "match_words": [
+        "鎧",
+        "黒鎧"
+      ],
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector"
+    }
+  ],
+  "retrieval_status": {
+    "has_vector_hit": true,
+    "has_kg_hit": false,
+    "kg_matched_nodes": 0,
+    "kg_neighbor_edges": 0,
+    "kg_related_chunks": 0,
+    "both_vector_and_kg_hits": 0,
+    "merged_candidates": 8
+  },
+  "extract_note": {
+    "purpose": "Extract useful context units for Phase3 prose generation. This step does not judge whether the unresolved mention is solved.",
+    "main_inputs": [
+      "story_bible_evidence",
+      "retrieved_topk"
+    ],
+    "not_claim_verification": true
+  },
+  "counts": {
+    "story_bible_context_units": 1,
+    "retrieved_context_results": 8,
+    "selected_context_units": 5
+  },
+  "status": "success"
+}

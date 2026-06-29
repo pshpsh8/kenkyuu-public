@@ -1,0 +1,97 @@
+{
+  "summary": {
+    "num_files": 7,
+    "success": 7,
+    "empty": 0,
+    "failed": 0,
+    "vector_hit_items": 7,
+    "kg_hit_items": 1,
+    "avg_selected_context_units": 5.285714285714286
+  },
+  "items": [
+    {
+      "unresolved_id": "unresolved_001",
+      "unresolved_text": "あるもの",
+      "status": "success",
+      "source_file": "phase2_unresolved_retrieve_unresolved_001.json",
+      "output_file": "phase2_unresolved_extract_unresolved_001.json",
+      "story_bible_context_units": 1,
+      "retrieved_context_results": 8,
+      "selected_context_units": 8,
+      "has_vector_hit": true,
+      "has_kg_hit": false
+    },
+    {
+      "unresolved_id": "unresolved_002",
+      "unresolved_text": "赤髪の少女",
+      "status": "success",
+      "source_file": "phase2_unresolved_retrieve_unresolved_002.json",
+      "output_file": "phase2_unresolved_extract_unresolved_002.json",
+      "story_bible_context_units": 1,
+      "retrieved_context_results": 8,
+      "selected_context_units": 6,
+      "has_vector_hit": true,
+      "has_kg_hit": false
+    },
+    {
+      "unresolved_id": "unresolved_003",
+      "unresolved_text": "《ドラグネット》",
+      "status": "success",
+      "source_file": "phase2_unresolved_retrieve_unresolved_003.json",
+      "output_file": "phase2_unresolved_extract_unresolved_003.json",
+      "story_bible_context_units": 1,
+      "retrieved_context_results": 8,
+      "selected_context_units": 6,
+      "has_vector_hit": true,
+      "has_kg_hit": false
+    },
+    {
+      "unresolved_id": "unresolved_004",
+      "unresolved_text": "《ジャンク・ダーツ》",
+      "status": "success",
+      "source_file": "phase2_unresolved_retrieve_unresolved_004.json",
+      "output_file": "phase2_unresolved_extract_unresolved_004.json",
+      "story_bible_context_units": 1,
+      "retrieved_context_results": 8,
+      "selected_context_units": 5,
+      "has_vector_hit": true,
+      "has_kg_hit": true
+    },
+    {
+      "unresolved_id": "unresolved_005",
+      "unresolved_text": "静域の室",
+      "status": "success",
+      "source_file": "phase2_unresolved_retrieve_unresolved_005.json",
+      "output_file": "phase2_unresolved_extract_unresolved_005.json",
+      "story_bible_context_units": 1,
+      "retrieved_context_results": 8,
+      "selected_context_units": 6,
+      "has_vector_hit": true,
+      "has_kg_hit": false
+    },
+    {
+      "unresolved_id": "unresolved_006",
+      "unresolved_text": "黒い鎧",
+      "status": "success",
+      "source_file": "phase2_unresolved_retrieve_unresolved_006.json",
+      "output_file": "phase2_unresolved_extract_unresolved_006.json",
+      "story_bible_context_units": 1,
+      "retrieved_context_results": 8,
+      "selected_context_units": 5,
+      "has_vector_hit": true,
+      "has_kg_hit": false
+    },
+    {
+      "unresolved_id": "unresolved_007",
+      "unresolved_text": "ミスター・ワン",
+      "status": "success",
+      "source_file": "phase2_unresolved_retrieve_unresolved_007.json",
+      "output_file": "phase2_unresolved_extract_unresolved_007.json",
+      "story_bible_context_units": 1,
+      "retrieved_context_results": 8,
+      "selected_context_units": 1,
+      "has_vector_hit": true,
+      "has_kg_hit": false
+    }
+  ]
+}

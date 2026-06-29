@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.env
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Data / generated files
+N1842LM/
+data/raw/
+data/cleaned/
+outputs/
+
+# Index / embeddings / model artifacts
+faiss_index/
+*.faiss
+*.npy
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# OS files
+.DS_Store
+Thumbs.db

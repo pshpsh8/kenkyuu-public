@@ -1,0 +1,43 @@
+{
+  "name": "phase0_kg",
+  "source_file": "D:\\VS code\\code\\kenkyuu\\phase0\\story_bible_phase0_A_ver.json",
+  "description": "Enhanced base Knowledge Graph built from Phase0 Story Bible. Nodes and edges include readable names, types, source indices, and evidence text for later KG-assisted memory enrichment.",
+  "missing_participants": [
+    {
+      "event_id": "event_3354e32946",
+      "event_name": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+      "participant": "壱式"
+    },
+    {
+      "event_id": "event_079fd59e09",
+      "event_name": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+      "participant": "壱式"
+    }
+  ],
+  "missing_relations": [],
+  "summary": {
+    "node_count": 158,
+    "edge_count": 358,
+    "node_type_counts": {
+      "World": 1,
+      "Character": 5,
+      "Organization": 8,
+      "Concept": 61,
+      "Event": 60,
+      "WorldRule": 23
+    },
+    "edge_relation_counts": {
+      "contains": 97,
+      "has_event": 60,
+      "participates_in": 105,
+      "next_event": 59,
+      "ally": 4,
+      "adversary": 8,
+      "authority": 1,
+      "target": 1,
+      "constrained_by": 23
+    },
+    "missing_participant_count": 2,
+    "missing_relation_count": 0
+  }
+}

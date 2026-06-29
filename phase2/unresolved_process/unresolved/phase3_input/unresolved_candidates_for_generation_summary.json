@@ -1,0 +1,14 @@
+{
+  "phase": "phase3-input-preparation",
+  "source_stage": "phase2-unresolved-1-2-extract",
+  "num_items": 7,
+  "all_items_enter_phase3": true,
+  "context_status_counter": {
+    "rich_context": 4,
+    "moderate_context_with_kg": 1,
+    "moderate_context": 1,
+    "limited_context": 1
+  },
+  "kg_hit_items": 1,
+  "limited_or_no_context_items": 1
+}

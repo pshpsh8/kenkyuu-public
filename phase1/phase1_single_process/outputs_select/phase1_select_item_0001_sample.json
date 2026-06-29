@@ -1,0 +1,125 @@
+{
+  "phase": "phase1-3",
+  "source_stage": "phase1-2-item-based",
+  "item_id": "item_0001",
+  "item_type": "character",
+  "subtype": "state_change",
+  "verification_focus": "verify_state_change",
+  "claim_text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+  "subject": "ロゼッタ",
+  "predicate": "呼吸を始めた",
+  "object": "",
+  "model": "gpt-5.4",
+  "num_support_candidates": 6,
+  "candidate_support_units": [
+    {
+      "candidate_id": "cand_1",
+      "text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+      "source_paragraph": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。\n冷たい空気が胸に流れ込み、眠りの世界から意識が浮上してゆく。",
+      "result_rank": 1,
+      "unit_score": 5,
+      "best_support_score": 5,
+      "direct_support": false,
+      "support_labels": [
+        "subject_match",
+        "predicate_match",
+        "focus_hint_match"
+      ],
+      "focus_match_words": [
+        "呼吸を始めた",
+        "始めた"
+      ]
+    },
+    {
+      "candidate_id": "cand_2",
+      "text": "ロゼッタが目を覚ましてから数分。",
+      "source_paragraph": "ロゼッタが目を覚ましてから数分。\n彼女はまだ自分の身体の変化に慣れていなかった。四肢に走る微細な振動、視界の端で勝手に調整される焦点、胸奥で金属が鳴らす規則的な脈動。\n——これはもう、人間の鼓動ではない。",
+      "result_rank": 2,
+      "unit_score": 2,
+      "best_support_score": 2,
+      "direct_support": false,
+      "support_labels": [
+        "subject_match"
+      ],
+      "focus_match_words": []
+    },
+    {
+      "candidate_id": "cand_4",
+      "text": "ロゼッタは反射的に起き上がる――義肢が過敏に反応し、金属片を弾き飛ばした。",
+      "source_paragraph": "声がした。\nロゼッタは反射的に起き上がる――義肢が過敏に反応し、金属片を弾き飛ばした。",
+      "result_rank": 3,
+      "unit_score": 2,
+      "best_support_score": 2,
+      "direct_support": false,
+      "support_labels": [
+        "subject_match"
+      ],
+      "focus_match_words": []
+    },
+    {
+      "candidate_id": "cand_5",
+      "text": "ロゼッタもまた、一歩踏み出す。",
+      "source_paragraph": "ロゼッタもまた、一歩踏み出す。\n動作制限のせいで重い体。だが拳を握り、姿勢を整える。",
+      "result_rank": 4,
+      "unit_score": 2,
+      "best_support_score": 2,
+      "direct_support": false,
+      "support_labels": [
+        "subject_match"
+      ],
+      "focus_match_words": []
+    },
+    {
+      "candidate_id": "cand_6",
+      "text": "ロゼッタは膝をつき、深呼吸を繰り返した。",
+      "source_paragraph": "落ちていた刀が、冷たく光っている。\nロゼッタは膝をつき、深呼吸を繰り返した。",
+      "result_rank": 5,
+      "unit_score": 2,
+      "best_support_score": 2,
+      "direct_support": false,
+      "support_labels": [
+        "subject_match"
+      ],
+      "focus_match_words": []
+    },
+    {
+      "candidate_id": "cand_7",
+      "text": "足が止まり、ロゼッタは壁に手をついた。",
+      "source_paragraph": "金属音と共に、脳の奥がきしむ。\n足が止まり、ロゼッタは壁に手をついた。",
+      "result_rank": 6,
+      "unit_score": 2,
+      "best_support_score": 2,
+      "direct_support": false,
+      "support_labels": [
+        "subject_match"
+      ],
+      "focus_match_words": []
+    }
+  ],
+  "selection_summary": "候補の中には、claim_text と同一内容の文がそのまま含まれており、ロゼッタが「ゆっくりと呼吸を始めた」という状態変化を直接示している。他の候補は覚醒後の様子や別の動作を述べるにとどまり、核心支持としては弱い。",
+  "selected_evidence": [
+    {
+      "candidate_id": "cand_1",
+      "text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+      "reason": "claim と同一の文であり、主体「ロゼッタ」と状態変化「呼吸を始めた」を直接明示しているため。",
+      "unit_score": 5,
+      "best_support_score": 5,
+      "direct_support": false,
+      "support_labels": [
+        "subject_match",
+        "predicate_match",
+        "focus_hint_match"
+      ],
+      "focus_match_words": [
+        "呼吸を始めた",
+        "始めた"
+      ],
+      "result_rank": 1,
+      "source_paragraph": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。\n冷たい空気が胸に流れ込み、眠りの世界から意識が浮上してゆく。"
+    }
+  ],
+  "final_judgement": "supported",
+  "claim_confidence": 5,
+  "final_reasoning": "claim の核心は、ロゼッタが呼吸を開始したという状態変化そのものにある。cand_1 はその内容を直接かつ明示的に述べており、推論を要しない。他の候補は補強的ですらあるが、主要根拠としては cand_1 だけで十分である。",
+  "status": "success"
+}

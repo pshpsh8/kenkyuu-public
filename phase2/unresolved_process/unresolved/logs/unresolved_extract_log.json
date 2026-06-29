@@ -1,0 +1,7 @@
+{
+  "script": "phase2_unresolved_extract.py",
+  "source_story_bible_path": "D:\\VS code\\code\\kenkyuu\\phase0\\story_bible_phase0_A_ver.json",
+  "output_path": "D:\\VS code\\code\\kenkyuu\\phase2\\unresolved_process\\unresolved\\inputs\\unresolved_mentions_raw.json",
+  "unresolved_count": 7,
+  "warnings": []
+}

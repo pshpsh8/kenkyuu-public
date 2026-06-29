@@ -1,0 +1,423 @@
+{
+  "phase": "phase2-unresolved-1-2-extract",
+  "source_stage": "phase2-unresolved-1-1-retrieve",
+  "unresolved_id": "unresolved_007",
+  "unresolved_text": "ミスター・ワン",
+  "source_retrieve_file": "phase2_unresolved_retrieve_unresolved_007.json",
+  "retrieval_method": "vector_plus_kg_for_unresolved",
+  "query_text": "ミスター・ワン ……ミスター・ワンに連絡を",
+  "query_info": {
+    "claim_text": "……ミスター・ワンに連絡を",
+    "subject": "ミスター・ワン",
+    "predicate": "",
+    "object": "",
+    "item_type": "unresolved",
+    "subtype": "story_bible_unresolved",
+    "verification_focus": "retrieve_unresolved_context",
+    "focus_hints": [],
+    "event_hints": [],
+    "query_parts": [
+      "ミスター・ワン",
+      "……ミスター・ワンに連絡を"
+    ]
+  },
+  "story_bible_evidence": [
+    {
+      "chunk_id": "chunk_00028",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー最終話　運命の歯車",
+      "text": "……ミスター・ワンに連絡を"
+    }
+  ],
+  "story_bible_evidence_text": "……ミスター・ワンに連絡を",
+  "story_bible_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00028",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー最終話　運命の歯車",
+      "text": "……ミスター・ワンに連絡を",
+      "context_score": 11,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "ミスター・ワン",
+        "ミスター・ワンに連絡を",
+        "連絡"
+      ]
+    }
+  ],
+  "retrieved_context_results": [
+    {
+      "rank": 1,
+      "chunk_id": "pchunk_001497",
+      "raw_chunk_id": "pchunk_001497",
+      "normalized_chunk_id": "pchunk_001497",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー最終話　運命の歯車",
+      "paragraph_index": null,
+      "text": "「……ミスター・ワンに連絡を」",
+      "context_units": [
+        {
+          "text": "「……ミスター・ワンに連絡を」",
+          "context_score": 10,
+          "context_labels": [
+            "unresolved_text_match",
+            "evidence_keyword_match",
+            "context_hint_match",
+            "top1_retrieved_chunk"
+          ],
+          "match_words": [
+            "ミスター・ワン",
+            "ミスター・ワンに連絡を",
+            "連絡"
+          ]
+        }
+      ],
+      "best_context_score": 10,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 21.244963614940644,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 1,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 2,
+      "chunk_id": "pchunk_000119",
+      "raw_chunk_id": "pchunk_000119",
+      "normalized_chunk_id": "pchunk_000119",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章　廃都市からの逃走",
+      "paragraph_index": null,
+      "text": "「ロゼッタ……お前は、帝国の……兵器計画の生き残りだ」",
+      "context_units": [
+        {
+          "text": "「ロゼッタ……お前は、帝国の……兵器計画の生き残りだ」",
+          "context_score": 1,
+          "context_labels": [
+            "top3_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 1,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.915681898593903,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 2,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 3,
+      "chunk_id": "pchunk_000676",
+      "raw_chunk_id": "pchunk_000676",
+      "normalized_chunk_id": "pchunk_000676",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑫　スパルタカス・プログラム",
+      "paragraph_index": null,
+      "text": "（……サバイバー？）",
+      "context_units": [
+        {
+          "text": "（……サバイバー？）",
+          "context_score": 1,
+          "context_labels": [
+            "top3_retrieved_chunk"
+          ],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 1,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.912964820861816,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 3,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 4,
+      "chunk_id": "pchunk_000592",
+      "raw_chunk_id": "pchunk_000592",
+      "normalized_chunk_id": "pchunk_000592",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑩　闘士としての”本能”",
+      "paragraph_index": null,
+      "text": "（私……戦える）\n黒龍兵が再び動いた瞬間。",
+      "context_units": [
+        {
+          "text": "黒龍兵が再び動いた瞬間。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "（私……戦える）",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.91262847185135,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 4,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 5,
+      "chunk_id": "pchunk_000424",
+      "raw_chunk_id": "pchunk_000424",
+      "normalized_chunk_id": "pchunk_000424",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑧　死線",
+      "paragraph_index": null,
+      "text": "「……反応２つ。東側高架から降りてくる」",
+      "context_units": [
+        {
+          "text": "「……反応２つ。東側高架から降りてくる」",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.908894956111908,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 5,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 6,
+      "chunk_id": "pchunk_000944",
+      "raw_chunk_id": "pchunk_000944",
+      "normalized_chunk_id": "pchunk_000944",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑰　絶対者",
+      "paragraph_index": null,
+      "text": "「ホーゲル。……ここから逃げて、あなたを巻き込む。」",
+      "context_units": [
+        {
+          "text": "「ホーゲル。……ここから逃げて、あなたを巻き込む。」",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.908175468444824,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 6,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 7,
+      "chunk_id": "pchunk_001322",
+      "raw_chunk_id": "pchunk_001322",
+      "normalized_chunk_id": "pchunk_001322",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー㉔　どんなにあがいても、生きろ",
+      "paragraph_index": null,
+      "text": "「スパルタカス。\nお前の覚醒意識……私に渡す。」",
+      "context_units": [
+        {
+          "text": "お前の覚醒意識……私に渡す。」",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        },
+        {
+          "text": "「スパルタカス。",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.907845735549927,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 7,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    },
+    {
+      "rank": 8,
+      "chunk_id": "pchunk_000543",
+      "raw_chunk_id": "pchunk_000543",
+      "normalized_chunk_id": "pchunk_000543",
+      "chapter_index": null,
+      "chapter_title": "第１章　廃都市脱出編",
+      "section": "第１章ー⑩　闘士としての”本能”",
+      "paragraph_index": null,
+      "text": "（あれが……”本物”の黒龍兵……？）",
+      "context_units": [
+        {
+          "text": "（あれが……”本物”の黒龍兵……？）",
+          "context_score": 0,
+          "context_labels": [],
+          "match_words": []
+        }
+      ],
+      "best_context_score": 0,
+      "retrieval_sources": [
+        "vector"
+      ],
+      "candidate_origin": "vector",
+      "score_final": 20.90735149383545,
+      "kg_rag_origin": {
+        "retrieval_sources": [
+          "vector"
+        ],
+        "candidate_origin": "vector",
+        "merge_priority": 2.0,
+        "vector_rank": 8,
+        "kg_rank": null,
+        "kg_score": 0.0,
+        "kg_lexical_overlap": 0.0,
+        "kg_match_reasons": []
+      }
+    }
+  ],
+  "selected_context_units": [
+    {
+      "source_type": "story_bible_evidence",
+      "source_index": 1,
+      "chunk_id": "chunk_00028",
+      "chapter": "第１章　廃都市脱出編",
+      "title": "第１章ー最終話　運命の歯車",
+      "text": "……ミスター・ワンに連絡を",
+      "context_score": 11,
+      "context_labels": [
+        "unresolved_text_match",
+        "evidence_keyword_match",
+        "context_hint_match",
+        "story_bible_evidence_source"
+      ],
+      "match_words": [
+        "ミスター・ワン",
+        "ミスター・ワンに連絡を",
+        "連絡"
+      ]
+    }
+  ],
+  "retrieval_status": {
+    "has_vector_hit": true,
+    "has_kg_hit": false,
+    "kg_matched_nodes": 0,
+    "kg_neighbor_edges": 0,
+    "kg_related_chunks": 0,
+    "both_vector_and_kg_hits": 0,
+    "merged_candidates": 8
+  },
+  "extract_note": {
+    "purpose": "Extract useful context units for Phase3 prose generation. This step does not judge whether the unresolved mention is solved.",
+    "main_inputs": [
+      "story_bible_evidence",
+      "retrieved_topk"
+    ],
+    "not_claim_verification": true
+  },
+  "counts": {
+    "story_bible_context_units": 1,
+    "retrieved_context_results": 8,
+    "selected_context_units": 1
+  },
+  "status": "success"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "phase1_outline_memory_field_split",
+  "source_file": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_evidence_based_memory\\phase1_evidence_based_memory_for_outline.json",
+  "description": "Phase1 evidence-based memory fields were split into Phase2-required fields and non-required trace fields. No information was deleted.",
+  "total_items": 199,
+  "required_output_file": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\phase2_inputs\\phase1_outline_memory_required.json",
+  "non_required_output_file": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\phase2_inputs\\phase1_outline_memory_non_required.json",
+  "required_fields": [
+    "memory_id",
+    "item_type",
+    "memory_strength",
+    "confidence",
+    "outline_usage",
+    "memory_text",
+    "evidence_summary"
+  ],
+  "non_required_policy": "All fields not included in required_fields are stored in the non-required file for traceability and later inspection.",
+  "memory_strength_counts": {
+    "strong": 143,
+    "weak": 56
+  },
+  "outline_usage_counts": {
+    "hard_constraint": 143,
+    "soft_reference": 56
+  },
+  "item_type_counts": {
+    "character": 36,
+    "organization": 12,
+    "term": 66,
+    "relation": 22,
+    "event": 43,
+    "world_constraint": 20
+  },
+  "item_type_breakdown": {
+    "character": {
+      "total": 36,
+      "strong": 34,
+      "weak": 2
+    },
+    "organization": {
+      "total": 12,
+      "strong": 10,
+      "weak": 2
+    },
+    "term": {
+      "total": 66,
+      "strong": 64,
+      "weak": 2
+    },
+    "relation": {
+      "total": 22,
+      "strong": 9,
+      "weak": 13
+    },
+    "event": {
+      "total": 43,
+      "strong": 9,
+      "weak": 34
+    },
+    "world_constraint": {
+      "total": 20,
+      "strong": 17,
+      "weak": 3
+    }
+  },
+  "phase2_usage_note": {
+    "required_file": "Use this file as the direct input for Phase2 continuation outline generation.",
+    "non_required_file": "Do not use this file as direct generation input. Use it only when checking evidence, debugging, or explaining the source of a memory item."
+  }
+}

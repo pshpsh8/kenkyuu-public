@@ -1,0 +1,4082 @@
+{
+  "chapter_id": "ch_05",
+  "chapter_index": 5,
+  "outline_unit_id": "ch_05",
+  "final_chapter_title": null,
+  "phase2_outline_unit_note": "This is a Phase2 ordered outline unit, not a finalized chapter title.",
+  "source_outline": {
+    "summary": "移送中または中継施設で、ロゼッタ自身の抵抗とホーゲルの接近を交差させる。",
+    "chapter_goal": "移送中または中継施設で、ロゼッタ自身の抵抗とホーゲルの接近を交差させる。",
+    "outline_unit_goal": "移送中または中継施設で、ロゼッタ自身の抵抗とホーゲルの接近を交差させる。",
+    "events": [
+      {
+        "event_id": "ch_05_ev_01",
+        "event_order": 1,
+        "event_summary": "ロゼッタは拘束下で移送される中、敵の監視手順や拘束機構の癖を観察し、戦えないまでも逃げるための判断材料を蓄え始める。",
+        "event_role": "受動状態から能動状態への移行を進める",
+        "characters": [
+          "ロゼッタ"
+        ],
+        "related_memory_ids": {
+          "strong": [
+            "kg_rag_outline_mem_0004",
+            "kg_rag_outline_mem_0016",
+            "kg_rag_outline_mem_0195"
+          ],
+          "weak": []
+        },
+        "raw_event": {
+          "event_id": "ch_05_ev_01",
+          "event_summary": "ロゼッタは拘束下で移送される中、敵の監視手順や拘束機構の癖を観察し、戦えないまでも逃げるための判断材料を蓄え始める。",
+          "event_role": "受動状態から能動状態への移行を進める",
+          "characters": [
+            "ロゼッタ"
+          ],
+          "related_memory_ids": {
+            "strong": [
+              "kg_rag_outline_mem_0004",
+              "kg_rag_outline_mem_0016",
+              "kg_rag_outline_mem_0195"
+            ],
+            "weak": []
+          }
+        },
+        "required": true,
+        "role_in_phase3": "main_event"
+      },
+      {
+        "event_id": "ch_05_ev_02",
+        "event_order": 2,
+        "event_summary": "ホーゲルは旧ネットワーク外の経路や帝国の索敵盲点を使って移送ルートに接近し、単独でも妨害可能な局所破壊や通信攪乱の準備を整える。",
+        "event_role": "救出作戦を実行段階へ進める",
+        "characters": [
+          "ホーゲル"
+        ],
+        "related_memory_ids": {
+          "strong": [
+            "kg_rag_outline_mem_0092",
+            "kg_rag_outline_mem_0138",
+            "kg_rag_outline_mem_0191"
+          ],
+          "weak": []
+        },
+        "raw_event": {
+          "event_id": "ch_05_ev_02",
+          "event_summary": "ホーゲルは旧ネットワーク外の経路や帝国の索敵盲点を使って移送ルートに接近し、単独でも妨害可能な局所破壊や通信攪乱の準備を整える。",
+          "event_role": "救出作戦を実行段階へ進める",
+          "characters": [
+            "ホーゲル"
+          ],
+          "related_memory_ids": {
+            "strong": [
+              "kg_rag_outline_mem_0092",
+              "kg_rag_outline_mem_0138",
+              "kg_rag_outline_mem_0191"
+            ],
+            "weak": []
+          }
+        },
+        "required": true,
+        "role_in_phase3": "main_event"
+      },
+      {
+        "event_id": "ch_05_ev_03",
+        "event_order": 3,
+        "event_summary": "ホーゲルの妨害をきっかけに移送隊列または中継施設に乱れが生じ、ロゼッタはその混乱の中で初めてスパルタカス抜きの判断で小規模な脱出行動を起こす。",
+        "event_role": "主人公と救出側の行動線を接続する",
+        "characters": [
+          "ロゼッタ",
+          "ホーゲル"
+        ],
+        "related_memory_ids": {
+          "strong": [
+            "kg_rag_outline_mem_0100",
+            "kg_rag_outline_mem_0149",
+            "kg_rag_outline_mem_0156"
+          ],
+          "weak": []
+        },
+        "raw_event": {
+          "event_id": "ch_05_ev_03",
+          "event_summary": "ホーゲルの妨害をきっかけに移送隊列または中継施設に乱れが生じ、ロゼッタはその混乱の中で初めてスパルタカス抜きの判断で小規模な脱出行動を起こす。",
+          "event_role": "主人公と救出側の行動線を接続する",
+          "characters": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "related_memory_ids": {
+            "strong": [
+              "kg_rag_outline_mem_0100",
+              "kg_rag_outline_mem_0149",
+              "kg_rag_outline_mem_0156"
+            ],
+            "weak": []
+          }
+        },
+        "required": true,
+        "role_in_phase3": "main_event"
+      }
+    ],
+    "conflict_or_turning_point": "ロゼッタは誰かに命じられてではなく自分で逃げる判断を下し、ホーゲルの救出も“助けられるだけ”の構図から変わり始める。",
+    "continuation_detail_candidates": [
+      {
+        "detail": "ロゼッタは右腕喪失のため、重心移動や足運びを以前と変えざるを得ない。",
+        "planned_use": "脱出行動の不完全さと工夫を具体的に描く",
+        "detail_type": "action",
+        "related_memory_ids": {
+          "strong": [
+            "kg_rag_outline_mem_0016",
+            "kg_rag_outline_mem_0017"
+          ],
+          "weak": []
+        }
+      },
+      {
+        "detail": "ホーゲルの妨害は大爆発ではなく、センサー誤作動や照明断、局所EMPなど修復士らしい手口に寄せる。",
+        "planned_use": "戦闘力不足を知恵で補う救出描写に使う",
+        "detail_type": "action",
+        "related_memory_ids": {
+          "strong": [
+            "kg_rag_outline_mem_0136",
+            "kg_rag_outline_mem_0149"
+          ],
+          "weak": [
+            "kg_rag_outline_mem_0048",
+            "kg_rag_outline_mem_0053",
+            "kg_rag_outline_mem_0057"
+          ]
+        }
+      }
+    ],
+    "chapter_consistency_notes": [
+      "ロゼッタの抵抗はまだ限定的で、完全戦闘復帰にはしない。",
+      "ホーゲルの介入は局所的妨害に留め、皇帝級戦力を直接打倒させない。",
+      "移送ルートや中継施設の混乱は、帝国の索敵網が万能ではないことを示す範囲で扱う。"
+    ],
+    "raw_chapter": {
+      "chapter_id": "ch_05",
+      "chapter_goal": "移送中または中継施設で、ロゼッタ自身の抵抗とホーゲルの接近を交差させる。",
+      "main_events": [
+        {
+          "event_id": "ch_05_ev_01",
+          "event_summary": "ロゼッタは拘束下で移送される中、敵の監視手順や拘束機構の癖を観察し、戦えないまでも逃げるための判断材料を蓄え始める。",
+          "event_role": "受動状態から能動状態への移行を進める",
+          "characters": [
+            "ロゼッタ"
+          ],
+          "related_memory_ids": {
+            "strong": [
+              "kg_rag_outline_mem_0004",
+              "kg_rag_outline_mem_0016",
+              "kg_rag_outline_mem_0195"
+            ],
+            "weak": []
+          }
+        },
+        {
+          "event_id": "ch_05_ev_02",
+          "event_summary": "ホーゲルは旧ネットワーク外の経路や帝国の索敵盲点を使って移送ルートに接近し、単独でも妨害可能な局所破壊や通信攪乱の準備を整える。",
+          "event_role": "救出作戦を実行段階へ進める",
+          "characters": [
+            "ホーゲル"
+          ],
+          "related_memory_ids": {
+            "strong": [
+              "kg_rag_outline_mem_0092",
+              "kg_rag_outline_mem_0138",
+              "kg_rag_outline_mem_0191"
+            ],
+            "weak": []
+          }
+        },
+        {
+          "event_id": "ch_05_ev_03",
+          "event_summary": "ホーゲルの妨害をきっかけに移送隊列または中継施設に乱れが生じ、ロゼッタはその混乱の中で初めてスパルタカス抜きの判断で小規模な脱出行動を起こす。",
+          "event_role": "主人公と救出側の行動線を接続する",
+          "characters": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "related_memory_ids": {
+            "strong": [
+              "kg_rag_outline_mem_0100",
+              "kg_rag_outline_mem_0149",
+              "kg_rag_outline_mem_0156"
+            ],
+            "weak": []
+          }
+        }
+      ],
+      "conflict_or_turning_point": "ロゼッタは誰かに命じられてではなく自分で逃げる判断を下し、ホーゲルの救出も“助けられるだけ”の構図から変わり始める。",
+      "continuation_detail_candidates": [
+        {
+          "detail": "ロゼッタは右腕喪失のため、重心移動や足運びを以前と変えざるを得ない。",
+          "planned_use": "脱出行動の不完全さと工夫を具体的に描く",
+          "detail_type": "action",
+          "related_memory_ids": {
+            "strong": [
+              "kg_rag_outline_mem_0016",
+              "kg_rag_outline_mem_0017"
+            ],
+            "weak": []
+          }
+        },
+        {
+          "detail": "ホーゲルの妨害は大爆発ではなく、センサー誤作動や照明断、局所EMPなど修復士らしい手口に寄せる。",
+          "planned_use": "戦闘力不足を知恵で補う救出描写に使う",
+          "detail_type": "action",
+          "related_memory_ids": {
+            "strong": [
+              "kg_rag_outline_mem_0136",
+              "kg_rag_outline_mem_0149"
+            ],
+            "weak": [
+              "kg_rag_outline_mem_0048",
+              "kg_rag_outline_mem_0053",
+              "kg_rag_outline_mem_0057"
+            ]
+          }
+        }
+      ],
+      "chapter_consistency_notes": [
+        "ロゼッタの抵抗はまだ限定的で、完全戦闘復帰にはしない。",
+        "ホーゲルの介入は局所的妨害に留め、皇帝級戦力を直接打倒させない。",
+        "移送ルートや中継施設の混乱は、帝国の索敵網が万能ではないことを示す範囲で扱う。"
+      ]
+    }
+  },
+  "story_bible_constraints": {
+    "characters": [
+      {
+        "match_score": 2,
+        "item": {
+          "name": "ロゼッタ",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。"
+            },
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "ロゼッタが目を覚ましてから数分。"
+            },
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "ロゼッタは息を呑んだ。"
+            },
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "ロゼッタは全身が凍りつくような感覚に襲われた。"
+            },
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "ロゼッタは息を荒げながら身を伏せた。"
+            },
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "ロゼッタはひんやりとした夜風を胸いっぱいに吸い込んだ。"
+            },
+            {
+              "chunk_id": "chunk_00008",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑥　代償と決意",
+              "text": "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。"
+            },
+            {
+              "chunk_id": "chunk_00009",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑦　“生きる”ための刃",
+              "text": "「ロゼッタ、お前の右腕はもう武器にはならん。"
+            },
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。"
+            },
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+            },
+            {
+              "chunk_id": "chunk_00012",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑩　闘士としての”本能”",
+              "text": "ロゼッタの背筋が凍る。"
+            },
+            {
+              "chunk_id": "chunk_00013",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑪　激突",
+              "text": "ロゼッタは、即席の盾を構えた。"
+            },
+            {
+              "chunk_id": "chunk_00014",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑫　スパルタカス・プログラム",
+              "text": "ロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。"
+            },
+            {
+              "chunk_id": "chunk_00015",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑬　帝国の計画",
+              "text": "ロゼッタはふらつきながら膝をついた。"
+            },
+            {
+              "chunk_id": "chunk_00016",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑭　決意",
+              "text": "ロゼッタはベッド代わりの金属板に腰を下ろしていた。"
+            },
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "不意にロゼッタがつぶやいた"
+            },
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "目覚めたロゼッタにホーゲルが言った"
+            },
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。"
+            },
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "ロゼッタの前に立つ黒鎧の皇帝"
+            },
+            {
+              "chunk_id": "chunk_00022",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑳　スパルタカスの声",
+              "text": "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。"
+            },
+            {
+              "chunk_id": "chunk_00023",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉑　侵食",
+              "text": "ロゼッタの視界は完全にひっくり返った。"
+            },
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。"
+            },
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。"
+            },
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。"
+            },
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。"
+            },
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "彼はロゼッタの前に身を投げ出した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "name": "ホーゲル",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」"
+            },
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。"
+            },
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "修復士ホーゲルが唸るように言った。"
+            },
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。"
+            },
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "ホーゲルの声が瓦礫の陰から響く。"
+            },
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。"
+            },
+            {
+              "chunk_id": "chunk_00008",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑥　代償と決意",
+              "text": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。"
+            },
+            {
+              "chunk_id": "chunk_00009",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑦　“生きる”ための刃",
+              "text": "ホーゲルのアジトの奥――薄暗い部屋のさらに奥にある、金属臭の濃い作業区画。"
+            },
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。"
+            },
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+            },
+            {
+              "chunk_id": "chunk_00012",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑩　闘士としての”本能”",
+              "text": "ホーゲルがぼそりと呟く。"
+            },
+            {
+              "chunk_id": "chunk_00013",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑪　激突",
+              "text": "ホーゲルが叫ぼうとした声は、爆音にかき消された。"
+            },
+            {
+              "chunk_id": "chunk_00014",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑫　スパルタカス・プログラム",
+              "text": "ホーゲルが息を呑む。"
+            },
+            {
+              "chunk_id": "chunk_00015",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑬　帝国の計画",
+              "text": "ホーゲルは駆け寄り、肩を支えた。"
+            },
+            {
+              "chunk_id": "chunk_00016",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑭　決意",
+              "text": "ホーゲルが古い工具箱を閉じ、ロゼッタの隣に座った。"
+            },
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "ホーゲルが小さく呟く"
+            },
+            {
+              "chunk_id": "chunk_00018",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+              "text": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。"
+            },
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "目覚めたロゼッタにホーゲルが言った"
+            },
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。"
+            },
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "ホーゲルが息を呑んだ。"
+            },
+            {
+              "chunk_id": "chunk_00023",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉑　侵食",
+              "text": "少し離れた位置で見ていたホーゲルが呟く。"
+            },
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "ロゼッタの背後でホーゲルが震えた声で叫ぶ。"
+            },
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "ホーゲルが遠くで呟く。"
+            },
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "声の主は、ホーゲル。"
+            },
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "ホーゲルは、迷わなかった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "name": "スパルタカス",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00023",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉑　侵食",
+              "text": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。"
+            },
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。"
+            },
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "ロゼッタの体内で“スパルタカス”が怒号のように響く。"
+            },
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "スパルタカスの声が、初めて混じりけのない焦りを帯びた。"
+            },
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "皇帝",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。"
+            },
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。"
+            },
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "ロゼッタの前に立つ黒鎧の皇帝"
+            },
+            {
+              "chunk_id": "chunk_00022",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑳　スパルタカスの声",
+              "text": "皇帝は、黒い影のように微動だにせず立っていた。"
+            },
+            {
+              "chunk_id": "chunk_00023",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉑　侵食",
+              "text": "皇帝だけはその場から動かない。"
+            },
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "赤い爪痕が皇帝に刻まれてた。"
+            },
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "皇帝は静かに立ち止まった。"
+            },
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "皇帝が片方の手をロゼッタへ向けて掲げていた。"
+            },
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。"
+            },
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "黒鎧の皇帝が一歩踏み出すよりも早く"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "白衣の人物",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "その時、皇帝の背後から、静かに近づく白衣の影があった。"
+            }
+          ]
+        }
+      }
+    ],
+    "organizations": [
+      {
+        "match_score": 1,
+        "item": {
+          "name": "帝国",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。"
+            },
+            {
+              "chunk_id": "chunk_00015",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑬　帝国の計画",
+              "text": "帝国の“大陸覇権”が生まれる。"
+            },
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "帝国はそれを隠して……兵をそのまま使ったのね"
+            },
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "普通の帝国兵が着る親衛装甲とは明らかに異なる"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "黒龍部隊",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "黒龍部隊の追撃は、想像以上に早かった。"
+            },
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。"
+            },
+            {
+              "chunk_id": "chunk_00009",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑦　“生きる”ための刃",
+              "text": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。"
+            },
+            {
+              "chunk_id": "chunk_00012",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑩　闘士としての”本能”",
+              "text": "黒龍部隊の精鋭兵。"
+            },
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "黒龍部隊の巡回が、この区域にも迫っている。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "皇帝直属親衛隊",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "皇帝直属親衛隊、第七分隊が皇城制圧を試みる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "帝国中央研究院",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00018",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+              "text": "【帝国中央研究院・極秘文書】"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "十二枢機軍評議会",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00018",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+              "text": "閲覧権限：十二枢機軍評議会のみ"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "黒衛兵",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "それが、旧帝国最強の親衛隊——〈黒衛兵〉。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "帝国軍",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "帝国正規の拘束部隊だ。"
+            }
+          ]
+        }
+      }
+    ],
+    "terms": [
+      {
+        "match_score": 1,
+        "item": {
+          "name": "機械化剣闘士",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00001",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む",
+              "text": "《機械化剣闘士》"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "テラフォーム",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00001",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む",
+              "text": "——テラフォーム。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "剣闘士",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "かつて大陸全体が熱狂した　”剣闘士”"
+            },
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "「……お前は本当に剣闘士のままだな」"
+            },
+            {
+              "chunk_id": "chunk_00015",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑬　帝国の計画",
+              "text": "剣闘士としての戦闘適応強化……"
+            },
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。"
+            },
+            {
+              "chunk_id": "chunk_00022",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑳　スパルタカスの声",
+              "text": "立てって言われたら立つんだよ、剣闘士ってのはなァ！"
+            },
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "元剣闘士としては惜しいが、実験体としての価値は依然として高い。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "自律兵器",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "自律兵器は暴走し、スカベンジャーは殺し合い、"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "スカベンジャー",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "自律兵器は暴走し、スカベンジャーは殺し合い、"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "機械獣",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "地下には機械獣がうろついている。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "機械棺桶",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "機械棺桶の再起動を成功させた張本人"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "処分者",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "機械兵《回収者》",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "黒竜回収者・壱式",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "あれは……《黒竜回収者・壱式》……！"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "覚醒候補",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "エネルギーブレード",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "人工心臓",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "限定モード",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "《感情値：閾値突破——限定モードへ移行》"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "EMP起爆器",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "黒竜回収者",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "監視ドローン",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "旧地下鉄メンテナンス区画",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "機械化兵",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "おそらく……機械化兵、あるいはそれに類する強化兵だ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "アジト",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "「もうすぐ俺のアジトがある。そこで一度休憩だ」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "戦闘モード",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "戦闘モードの警戒アルゴリズムが過敏に作動していた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "修復ベッド",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "中央には古い医療ユニットを改造した修復ベッド。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "再生薬",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "再生薬で筋繊維も部分的に再生中だ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "黒龍兵",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00008",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑥　代償と決意",
+              "text": "黒龍兵との戦闘で受けた損傷は想像以上に深く、"
+            },
+            {
+              "chunk_id": "chunk_00014",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑫　スパルタカス・プログラム",
+              "text": "黒龍兵が壊れた脚を使って最後の突進を行う。"
+            },
+            {
+              "chunk_id": "chunk_00016",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑭　決意",
+              "text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "旧帝国",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00008",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑥　代償と決意",
+              "text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "再構成試験区画《Re-Frame 07》",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00008",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑥　代償と決意",
+              "text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "ジャンク・ダーツ",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00009",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑦　“生きる”ための刃",
+              "text": "「最後は《ジャンク・ダーツ》だ」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "黒龍部隊",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00009",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑦　“生きる”ための刃",
+              "text": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。"
+            },
+            {
+              "chunk_id": "chunk_00012",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑩　闘士としての”本能”",
+              "text": "黒龍部隊の精鋭兵。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "スクラップ・ブレード",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "義手",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "弱い義手は、握った刃の重さだけでも手首が痛む。"
+            },
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。"
+            },
+            {
+              "chunk_id": "chunk_00016",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑭　決意",
+              "text": "弱い義手は完全に沈黙したまま。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "装甲外骨格",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "インパクト・ロッド",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "黒龍",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "黒龍はもう本格的に包囲網を敷いてきてる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "盾",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "「“盾”だ」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "対機械化特化",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00012",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑩　闘士としての”本能”",
+              "text": "“対機械化特化”の異能兵士黒龍特化異能兵。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "スクラップ・ブレード",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00013",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑪　激突",
+              "text": "手にしている“スクラップ・ブレードは”。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "スパルタカス・プログラム",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00014",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑫　スパルタカス・プログラム",
+              "text": "《SPARTACUS PROGRAM—FORBIDDEN SEAL LIFTED》"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "スパルタカス計画",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00015",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑬　帝国の計画",
+              "text": "【スパルタカス計画 ― 目的コード：機密指定】"
+            },
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "スパルタカス計画——。あれは、帝国が大陸を奪うための道具だった"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "スパルタカス・プログラム",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00016",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑭　決意",
+              "text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが"
+            },
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "——スパルタカス・プログラム：反乱因子稼働開始。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "帝国",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00016",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑭　決意",
+              "text": "帝国のためでも、誰のためでもない。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "極秘：帝国崩壊報告書",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "混植因子",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる……"
+            },
+            {
+              "chunk_id": "chunk_00018",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+              "text": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "深層因子抑制機構（DFI）",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00018",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+              "text": "“深層因子抑制機構（DFI）”を連続稼働。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "赤き皇印",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "胸に刻まれた“赤き皇印”。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "儀礼剣",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "源核",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "やがてあいつは“源核”に覚醒した。"
+            },
+            {
+              "chunk_id": "chunk_00022",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑳　スパルタカスの声",
+              "text": "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。"
+            },
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "彼らの胸の“種”が皇帝の源核に共鳴し、"
+            },
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "圧縮された闘争本能と“源核”の余波がまとわりついたそれは"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "適応型閃力",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "“適応型閃力”。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "黒衛兵",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "そして闇の中から、〈黒衛兵〉たちが歩み出た。"
+            },
+            {
+              "chunk_id": "chunk_00023",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉑　侵食",
+              "text": "黒衛兵たちの円陣が一歩、二歩と後退した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "オリジン",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "「くそっ……オリジンの制御波だ！"
+            },
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "“オリジン”が本気で取りに来てる！！"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "反逆者",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00022",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑳　スパルタカスの声",
+              "text": "てめぇの身体ん中に仕込まれた“反逆者”だよ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "黒剣",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00023",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉑　侵食",
+              "text": "皇帝が黒剣を横に流す。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "封印級の戦闘モード",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "“あれ”は……封印級の戦闘モードだ……！"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "帝国皇帝──コード：《皇帝威臨》",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "「帝国皇帝──コード：《皇帝威臨》」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "ナノマシン",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "千切れた筋肉がナノマシンに引き寄せられ、"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "覇王形態",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "覚醒体",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "「やはり……“覚醒体”は違う。"
+            },
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "あれは“覚醒体”を引き出すための過程にすぎん"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "制御領域",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "今は私の“制御領域”に入った。」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "意識世界",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "ロゼッタの意識世界が、突然、泥のように沈み込む。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "意識核",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "皇帝の手が、スパルタカスの“意識核”へと触れた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "オリジン・コア",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "帝国紋章",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "胸に輝く帝国紋章は、血のような赤。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "親衛隊",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "name": "スパルタカス",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "スパルタカスの意識は五つに分かれ、世界へ散った。"
+            }
+          ]
+        }
+      }
+    ],
+    "relations": [
+      {
+        "match_score": 4,
+        "item": {
+          "source": "ホーゲル",
+          "target": "ロゼッタ",
+          "relation": "ally",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "ホーゲルは彼女の手を引き、階段を駆け上がる。"
+            },
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」"
+            },
+            {
+              "chunk_id": "chunk_00008",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑥　代償と決意",
+              "text": "「俺は、お前を戦闘兵器に戻したい訳じゃない。ただ、生き延びてほしい。"
+            },
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "「──触るなァ！！　そいつは俺の　“患者”　だ！！」"
+            },
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "彼はロゼッタの前に身を投げ出した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 4,
+        "item": {
+          "source": "ロゼッタ",
+          "target": "ホーゲル",
+          "relation": "ally",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。"
+            },
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+            },
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "「前、頼んだ！」\n\n「任せて！」\n\nロゼッタが飛び出す。"
+            },
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "「……行こう、ホーゲル。包囲が来る前に抜ける」"
+            },
+            {
+              "chunk_id": "chunk_00012",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑩　闘士としての”本能”",
+              "text": "「……ロゼッタ。どうする？」"
+            },
+            {
+              "chunk_id": "chunk_00013",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑪　激突",
+              "text": "「ロゼッタ、無理はするな！」"
+            },
+            {
+              "chunk_id": "chunk_00014",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑫　スパルタカス・プログラム",
+              "text": "「ホーゲル逃げて！身体があなたを敵に！」"
+            },
+            {
+              "chunk_id": "chunk_00015",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑬　帝国の計画",
+              "text": "ホーゲルは駆け寄り、肩を支えた。"
+            },
+            {
+              "chunk_id": "chunk_00016",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑭　決意",
+              "text": "そのためなら……俺は手を貸す"
+            },
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "「……ありがとう。ホーゲル」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "帝国",
+          "target": "ロゼッタ",
+          "relation": "adversary",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "お前の中に眠る\"何か\"を帝国は今も狙っている。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "ロゼッタ",
+          "target": "機械兵《回収者》",
+          "relation": "adversary",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "ロゼッタ",
+          "target": "黒龍部隊",
+          "relation": "adversary",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "黒龍部隊の巡回が、この区域にも迫っている。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "ロゼッタ",
+          "target": "黒龍兵",
+          "relation": "adversary",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00012",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑩　闘士としての”本能”",
+              "text": "黒龍兵が再び動いた瞬間。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "ロゼッタ",
+          "target": "黒龍特化異能兵",
+          "relation": "adversary",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00013",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑪　激突",
+              "text": "黒龍特化異能兵の首が、カク、とロゼッタの方向へ傾いた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "ロゼッタ",
+          "target": "皇帝",
+          "relation": "adversary",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "「……来なさい、皇帝。」"
+            },
+            {
+              "chunk_id": "chunk_00022",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑳　スパルタカスの声",
+              "text": "赤い光の残像を引いて皇帝へ突進した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "皇帝",
+          "target": "ロゼッタ",
+          "relation": "adversary",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。"
+            },
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "皇帝が片方の手をロゼッタへ向けて掲げていた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "スパルタカス",
+          "target": "ロゼッタ",
+          "relation": "ally",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00022",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑳　スパルタカスの声",
+              "text": "『いいぞ！　そん調子だ、ロゼッタ！"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "ロゼッタ",
+          "target": "スパルタカス",
+          "relation": "adversary",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00023",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉑　侵食",
+              "text": "スパルタカスが完全に支配している。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "ロゼッタ",
+          "target": "スパルタカス",
+          "relation": "ally",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "オレとお前──二つの心臓でアイツをぶっ倒す！！"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "source": "皇帝",
+          "target": "ロゼッタ",
+          "relation": "target",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "「連れていけ」"
+            },
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "対象確認。コード：ロゼッタ。生存。捕獲フェーズに移行"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "source": "皇帝",
+          "target": "黒衛兵",
+          "relation": "authority",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。"
+            },
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "黒衛兵たちが膝をつく。"
+            }
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタに話しかける",
+          "participants": [
+            "ホーゲル",
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタを連れて逃げる",
+          "participants": [
+            "ホーゲル",
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "ホーゲルは彼女の手を引き、階段を駆け上がる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル",
+            "機械兵《回収者》"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタを守るために体当たりをする。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "ロゼッタはホーゲルを支え、夜の廃都市を走り出した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "二人は崩壊した高架道路の影を縫うように進む。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタに新しい義手を装着する",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00008",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑥　代償と決意",
+              "text": "ホーゲルは慎重に接続作業を始めた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタのために武器を作る",
+          "participants": [
+            "ホーゲル",
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00009",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑦　“生きる”ための刃",
+              "text": "ホーゲルはスクラップの山をかき分けながら言った。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル",
+            "黒龍部隊"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが撤退する",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "「撤退だ、ロゼッタ！」\n\n「……わかった！　ルートは！」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタの壊れた義手を修理する。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "ホーゲルは壊れた義手を切開し、まだ生きている神経接続ケーブルを探った。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタのために即席の盾を作る。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "ホーゲルは壊れた自走砲の内部から、衝撃吸収材と古い装甲板を引きずり出す。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "「……行こう、ホーゲル。包囲が来る前に抜ける」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00012",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑩　闘士としての”本能”",
+              "text": "ふたりは崩れた階段へ走り込み、下層街区へと消えていった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00016",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑭　決意",
+              "text": "２人は下層の小さな部屋へ逃げ込んだ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタを発見し蘇らせた",
+          "participants": [
+            "ホーゲル",
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00018",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+              "text": "ホーゲルがその遺構を見つけて、彼女は蘇った。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが装甲車に向かう",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "二人は走り大通りの近くまでたどり着いた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "鎧の男が現れる",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "次の瞬間、廃ビルの影から“それ”が姿を現した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ロゼッタとホーゲルが皇帝と対峙する。",
+          "participants": [
+            "ロゼッタ",
+            "ホーゲル",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタを守るために現れる。",
+          "participants": [
+            "ホーゲル",
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "「──触るなァ！！　そいつは俺の　“患者”　だ！！」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 3,
+        "item": {
+          "description": "ホーゲルがロゼッタを守ろうとする",
+          "participants": [
+            "ホーゲル",
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "彼はロゼッタの前に身を投げ出した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが機械棺桶から目覚める",
+          "participants": [
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "白い蒸気が舞い散り、その中心に少女の姿があった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが目を覚ます",
+          "participants": [
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "ロゼッタが目を覚ましてから数分。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが衝撃波を放つ",
+          "participants": [
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "衝撃波が放たれ、回収者の脚部を斜めに裂いた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが“覚醒の片鱗”を発動させる。",
+          "participants": [
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "ロゼッタは初めて　“覚醒の片鱗”　を発動させる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+          "participants": [
+            "ロゼッタ",
+            "壱式"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "ロゼッタは刃の軌道を予測し、紙一重で回避した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+          "participants": [
+            "ホーゲル",
+            "壱式"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタの右腕ユニットが再生不能になる",
+          "participants": [
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00008",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑥　代償と決意",
+              "text": "《右腕ユニット：再生不能》"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが黒龍兵と戦う。",
+          "participants": [
+            "ロゼッタ",
+            "黒龍兵"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00012",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑩　闘士としての”本能”",
+              "text": "黒龍兵が再び動いた瞬間。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが黒龍特化異能兵と戦う",
+          "participants": [
+            "ロゼッタ",
+            "黒龍特化異能兵"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00013",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑪　激突",
+              "text": "ロゼッタは盾を前に突き出した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタと皇帝のデュエルが始まる。",
+          "participants": [
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "いよいよ皇帝とのデュエルです。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "黒衛兵がロゼッタと皇帝を囲む。",
+          "participants": [
+            "黒衛兵",
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "無言のままロゼッタと皇帝の周囲を囲み、円を描く。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタのスパルタカス・プログラムが起動する。",
+          "participants": [
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "——スパルタカス・プログラム：反乱因子稼働開始。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+          "participants": [
+            "皇帝",
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "ロゼッタは咄嗟に盾で受けた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+          "participants": [
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00022",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑳　スパルタカスの声",
+              "text": "赤い光の残像を引いて皇帝へ突進した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが皇帝に傷を負わせる。",
+          "participants": [
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00023",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉑　侵食",
+              "text": "皇帝の頬を、わずかに血が伝う。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+          "participants": [
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00023",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉑　侵食",
+              "text": "ロゼッタの身体は最後の跳躍に入る。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが皇帝に挑む",
+          "participants": [
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "もっと来いよ皇帝ェ！"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが吹き飛ばされる",
+          "participants": [
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "ロゼッタの身体が後ろへ大きく吹き飛ぶ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタの身体が再生する",
+          "participants": [
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "折れた足が、強引に再生し、"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが皇帝に蹴撃を放つ",
+          "participants": [
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが皇帝に突撃する",
+          "participants": [
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "ロゼッタは地面をえぐる勢いで加速し、皇帝へ突撃した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+          "participants": [
+            "皇帝",
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "皇帝の巨剣が、無音で振り上げられていた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+          "participants": [
+            "ロゼッタ",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "皇帝がロゼッタを連れて行こうとする。",
+          "participants": [
+            "皇帝",
+            "ロゼッタ"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "「連れていけ」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "皇帝がホーゲルを攻撃する",
+          "participants": [
+            "皇帝",
+            "ホーゲル"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "皇帝の拳は、ただの打撃ではなかった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 2,
+        "item": {
+          "description": "ロゼッタが帝国軍に捕獲される",
+          "participants": [
+            "ロゼッタ",
+            "帝国軍"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "ロゼッタは抵抗できないまま、引きずられるようにその場を離れていく。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "旧時代の自律兵器が復活する",
+          "participants": [],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "旧時代の自律兵器が起きたらしい。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+          "participants": [
+            "黒龍部隊"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "黒龍部隊は、廃線地下道そのものを“地形ごと”破壊して追い詰めるつもりだった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "帝国が滅びた。",
+          "participants": [
+            "帝国"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "「滅びたよ‥」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "剣闘士反乱が制御不能化した。",
+          "participants": [],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "第一段階：〈波及〉—剣闘士反乱の制御不能化"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "帝国の中枢が崩壊した。",
+          "participants": [
+            "帝国"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "第四段階：〈自己破壊〉—帝国の中枢崩壊"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "皇帝が初めての痛みを感じる",
+          "participants": [
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "皇帝にとっては“初めての痛み”だった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "皇帝がコード《皇帝威臨》を起動する",
+          "participants": [
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "「帝国皇帝──コード：《皇帝威臨》」"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "皇帝が覇王形態に変化する",
+          "participants": [
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "皇帝の身体表面に走るラインが逆流し、深紅から“光を吸い込む黒”へと反転。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "皇帝がスパルタカスを制御できないことを明かす",
+          "participants": [
+            "皇帝",
+            "スパルタカス"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00025",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉓　皇帝から覇王へ",
+              "text": "“覚醒したスパルタカスの人格”だ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "スパルタカスが皇帝の影と戦う。",
+          "participants": [
+            "スパルタカス",
+            "皇帝"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "スパルタカスが地を踏み鳴らすと、精神世界の砂が爆ぜる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "description": "スパルタカスの意識核が五方向へ裂ける。",
+          "participants": [
+            "スパルタカス"
+          ],
+          "evidence": [
+            {
+              "chunk_id": "chunk_00026",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉔　どんなにあがいても、生きろ",
+              "text": "スパルタカスの意識核が五方向へ裂けた。"
+            }
+          ]
+        }
+      }
+    ],
+    "unresolved_mentions": [
+      {
+        "match_score": 1,
+        "item": {
+          "mention": "あるもの",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00002",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "序章　崩壊都市に咲く深紅",
+              "text": "廃都市を一人の男が　”あるもの”　を探してさまよっていた"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "mention": "赤髪の少女",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "mention": "《ドラグネット》",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "高架下へ《ドラグネット》が降りてきた瞬間、"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "mention": "《ジャンク・ダーツ》",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "ロゼッタが《ジャンク・ダーツ》を投げ込む。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "mention": "静域の室",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00018",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+              "text": "廃都圏地下第七区画に封印施設“静域の室”を設置。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "mention": "黒い鎧",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "重厚な黒い鎧。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "mention": "ミスター・ワン",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "……ミスター・ワンに連絡を"
+            }
+          ]
+        }
+      }
+    ],
+    "world_constraints": [
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "人類は宇宙へと進出し、進化した。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00001",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む",
+              "text": "人類が宇宙へと歩み出したのは、進化の必然だった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "人類は星の環境に合わせて変質することを恐れなくなった。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00001",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む",
+              "text": "星の環境に合わせて、己を変質させることを恐れなくなった。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "機械化剣闘士は命を失わない闘争の器として造られた。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00001",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "エピローグ　機械化剣闘士　星々の果てへ、人はなお闘いを求む",
+              "text": "“命を失わない闘争の器”として造られた戦士たち。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00003",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章　廃都市からの逃走",
+              "text": "帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00004",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー②　黒竜部隊の初戦闘",
+              "text": "奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "ロゼッタは人工心臓を持っている。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00005",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー③　護るために",
+              "text": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "黒龍部隊は機械化兵を使用している可能性がある。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00006",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー④　心を持つもの",
+              "text": "おそらく……機械化兵、あるいはそれに類する強化兵だ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "旧区画は旧ネットワークから外れている。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00007",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑤　希望の灯り",
+              "text": "そもそもこの区画は旧ネットワークから外れてる。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "ロゼッタの義手は旧世界の遺物であり、現在の設備では部品の互換性がない。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00008",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑥　代償と決意",
+              "text": "お前の義手は、特にその右手は言ってしまえば旧世界の遺物だ。今の俺の設備でも部品の互換性がない。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00010",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑧　死線",
+              "text": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "廃都市南部に旧式自走砲基地跡が存在する。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00011",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑨　生き延びるために",
+              "text": "廃都市南部にある旧式自走砲基地跡は、コンクリートの装甲壁にひびが走り、天井の穴から月光が漏れていた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "剣闘士は“興行”のため国境を越えて移動することもある。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00015",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑬　帝国の計画",
+              "text": "剣闘士は“興行”のため国境を越えて移動することもある"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "ロゼッタは誰かの指示に従って生きてきた。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00016",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑭　決意",
+              "text": "お前は……ずっと、誰かの指示に従って生きてきた。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "帝国は大陸を統一した。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00017",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑮　極秘：帝国崩壊報告書",
+              "text": "帝国は反乱を“敵国煽動工作”と偽装したまま、大陸を統一した。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00018",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑯　ロゼッタ封印の真相 — 帝国が恐れたもの",
+              "text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00019",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑰　絶対者",
+              "text": "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "皇帝はかつて闘技場で最強の剣闘士だった。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00020",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑱　剣闘士皇帝",
+              "text": "皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "黒衛兵は言葉を話さない。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00021",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑲　黒き王と深紅の剣闘士",
+              "text": "黒衛兵は決して言葉を話さない。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "ロゼッタの身体にはスパルタカスの声が仕込まれている。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00022",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー⑳　スパルタカスの声",
+              "text": "てめぇの身体ん中に仕込まれた“反逆者”だよ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "皇帝は痛覚を感じることができる",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "痛覚というものを感じたのは、いつ以来か。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "皇帝の存在は圧として周囲に影響を与える",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00024",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉒　皇帝の威光",
+              "text": "彼の存在は、声より先に“圧”として襲う。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "皇帝の命令は絶対の律法である。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00027",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー㉕　俺の　“患者”",
+              "text": "皇帝の命令は絶対の律法だ。"
+            }
+          ]
+        }
+      },
+      {
+        "match_score": 1,
+        "item": {
+          "rule": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+          "evidence": [
+            {
+              "chunk_id": "chunk_00028",
+              "chapter": "第１章　廃都市脱出編",
+              "title": "第１章ー最終話　運命の歯車",
+              "text": "スパルタカスの意識は五つに分かれ、世界へ散った。"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "story_bible_usage_rule": {
+    "scope": "chapter_matched_subset",
+    "hard_limit": false,
+    "limit_value": null,
+    "instruction": "Use relevant Story Bible facts naturally. Do not force all matched items into prose."
+  },
+  "related_memory_ids_from_outline": {
+    "main_event_strong": [
+      "kg_rag_outline_mem_0004",
+      "kg_rag_outline_mem_0016",
+      "kg_rag_outline_mem_0195",
+      "kg_rag_outline_mem_0092",
+      "kg_rag_outline_mem_0138",
+      "kg_rag_outline_mem_0191",
+      "kg_rag_outline_mem_0100",
+      "kg_rag_outline_mem_0149",
+      "kg_rag_outline_mem_0156"
+    ],
+    "main_event_weak_policy_violation": [],
+    "detail_strong": [
+      "kg_rag_outline_mem_0016",
+      "kg_rag_outline_mem_0017",
+      "kg_rag_outline_mem_0136",
+      "kg_rag_outline_mem_0149"
+    ],
+    "detail_weak": [
+      "kg_rag_outline_mem_0048",
+      "kg_rag_outline_mem_0053",
+      "kg_rag_outline_mem_0057"
+    ],
+    "strong_all": [
+      "kg_rag_outline_mem_0004",
+      "kg_rag_outline_mem_0016",
+      "kg_rag_outline_mem_0195",
+      "kg_rag_outline_mem_0092",
+      "kg_rag_outline_mem_0138",
+      "kg_rag_outline_mem_0191",
+      "kg_rag_outline_mem_0100",
+      "kg_rag_outline_mem_0149",
+      "kg_rag_outline_mem_0156",
+      "kg_rag_outline_mem_0017",
+      "kg_rag_outline_mem_0136"
+    ],
+    "weak_allowed_detail_only": [
+      "kg_rag_outline_mem_0048",
+      "kg_rag_outline_mem_0053",
+      "kg_rag_outline_mem_0057"
+    ]
+  },
+  "strong_memory": [
+    {
+      "memory_id": "kg_rag_outline_mem_0004",
+      "item_type": "character",
+      "content": "ロゼッタ、お前の右腕はもう武器にはならん",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "「ロゼッタ、お前の右腕はもう武器にはならん。"
+      ],
+      "evidence": [
+        {
+          "text": "「ロゼッタ、お前の右腕はもう武器にはならん。",
+          "source_paragraph": "「ロゼッタ、お前の右腕はもう武器にはならん。\nだから――武器は別に持て。\n軽くて、扱いやすくて、壊れても代わりが作れるものを」"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0016",
+      "item_type": "character",
+      "content": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+        "ロゼッタの身体は硬直したまま、声すら出せない。"
+      ],
+      "evidence": [
+        {
+          "text": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+          "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n少し長めになってますがお楽しみください\n右腕を失ったロゼッタの身体が、突然、石像のように硬直した。\n筋肉が凍りついたように動かず、赤い視界が暗転していく。"
+        },
+        {
+          "text": "ロゼッタの身体は硬直したまま、声すら出せない。",
+          "source_paragraph": "皇帝の影の指先が、スパルタカスの“意識核”へ触れる。\n深紅の火が凍り、精神世界が軋む。\nロゼッタの身体は硬直したまま、声すら出せない。"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0195",
+      "item_type": "world_constraint",
+      "content": "ロゼッタは誰かの指示に従って生きてきた。",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "お前は……ずっと、誰かの指示に従って生きてきた。"
+      ],
+      "evidence": [
+        {
+          "text": "お前は……ずっと、誰かの指示に従って生きてきた。",
+          "source_paragraph": "「ロゼッタ。\nお前は……ずっと、誰かの指示に従って生きてきた。\n剣闘士の檻でも、帝国の機械棺桶でも……だ」"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0092",
+      "item_type": "organization",
+      "content": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。",
+        "それを高速で投げれば、センサー部に刺さる」",
+        "「止まる。強化兵の弱点は“視覚センサーの露出”だからな」"
+      ],
+      "evidence": [
+        {
+          "text": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。",
+          "source_paragraph": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。\n小さくて軽い金属を束ねて、バランスを取る。\nそれを高速で投げれば、センサー部に刺さる」"
+        },
+        {
+          "text": "それを高速で投げれば、センサー部に刺さる」",
+          "source_paragraph": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。\n小さくて軽い金属を束ねて、バランスを取る。\nそれを高速で投げれば、センサー部に刺さる」"
+        },
+        {
+          "text": "「止まる。強化兵の弱点は“視覚センサーの露出”だからな」",
+          "source_paragraph": "ロゼッタは驚く。\n「そんな即席の武器でセンサーが止まるの？」\n「止まる。強化兵の弱点は“視覚センサーの露出”だからな」"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0138",
+      "item_type": "term",
+      "content": "市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+      ],
+      "evidence": [
+        {
+          "text": "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+          "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n崩れ落ちた歩道橋の下で、ロゼッタは息を荒げながら身を伏せた。胸の内部ユニットがわずかに過熱し、機械の唸りが鼓動のように全身へ伝わる。\n黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0191",
+      "item_type": "world_constraint",
+      "content": "旧区画は旧ネットワークから外れている。",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "「来にくい、が正確だな。そもそもこの区画は旧ネットワークから外れてる。廃棄された古い都市インフラの盲点だ。奴らの検索パターンじゃ辿り着けん」"
+      ],
+      "evidence": [
+        {
+          "text": "「来にくい、が正確だな。そもそもこの区画は旧ネットワークから外れてる。廃棄された古い都市インフラの盲点だ。奴らの検索パターンじゃ辿り着けん」",
+          "source_paragraph": "「ここにいれば、黒龍部隊は来ない？」\n「来にくい、が正確だな。そもそもこの区画は旧ネットワークから外れてる。廃棄された古い都市インフラの盲点だ。奴らの検索パターンじゃ辿り着けん」"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0100",
+      "item_type": "relation",
+      "content": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」"
+      ],
+      "evidence": [
+        {
+          "text": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」",
+          "source_paragraph": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0149",
+      "item_type": "term",
+      "content": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。"
+      ],
+      "evidence": [
+        {
+          "text": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。",
+          "source_paragraph": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。\n小さくて軽い金属を束ねて、バランスを取る。\nそれを高速で投げれば、センサー部に刺さる」"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0156",
+      "item_type": "term",
+      "content": "黒龍はもう本格的に包囲網を敷いてきてる。",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "「武器だ。次は逃げ切れねぇ。黒龍はもう本格的に包囲網を敷いてきてる。ここで最低限の戦力にしておかないと……死ぬ」",
+        "「黒龍の索敵網が広がってる。基地の北側に軍用ドローンが集まり始めてる」",
+        "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。"
+      ],
+      "evidence": [
+        {
+          "text": "「武器だ。次は逃げ切れねぇ。黒龍はもう本格的に包囲網を敷いてきてる。ここで最低限の戦力にしておかないと……死ぬ」",
+          "source_paragraph": "「武器だ。次は逃げ切れねぇ。黒龍はもう本格的に包囲網を敷いてきてる。ここで最低限の戦力にしておかないと……死ぬ」"
+        },
+        {
+          "text": "「黒龍の索敵網が広がってる。基地の北側に軍用ドローンが集まり始めてる」",
+          "source_paragraph": "「黒龍の索敵網が広がってる。基地の北側に軍用ドローンが集まり始めてる」"
+        },
+        {
+          "text": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。",
+          "source_paragraph": "二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。\n地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。\nロゼッタは無意識に周囲の音へ反応し、戦闘モードの警戒アルゴリズムが過敏に作動していた。"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0017",
+      "item_type": "character",
+      "content": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。"
+      ],
+      "evidence": [
+        {
+          "text": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+          "source_paragraph": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。\nだが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0136",
+      "item_type": "term",
+      "content": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+      "status": "supported",
+      "memory_strength": "strong",
+      "outline_usage": "must_use_as_consistency_constraint",
+      "selected_evidence_texts": [
+        "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+        "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。"
+      ],
+      "evidence": [
+        {
+          "text": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+          "source_paragraph": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。"
+        },
+        {
+          "text": "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。",
+          "source_paragraph": "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。"
+        }
+      ],
+      "usage_instruction": "must_follow",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    }
+  ],
+  "weak_memory": [
+    {
+      "memory_id": "kg_rag_outline_mem_0048",
+      "item_type": "event",
+      "content": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+      "status": "partially_supported",
+      "memory_strength": "weak",
+      "outline_usage": "may_use_as_reference_with_caution",
+      "selected_evidence_texts": [
+        "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。",
+        "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+      ],
+      "evidence": [
+        {
+          "text": "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。",
+          "source_paragraph": "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。"
+        },
+        {
+          "text": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+          "source_paragraph": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+        }
+      ],
+      "usage_instruction": "optional_local_detail_only",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0053",
+      "item_type": "event",
+      "content": "ホーゲルがロゼッタのために武器を作る",
+      "status": "partially_supported",
+      "memory_strength": "weak",
+      "outline_usage": "may_use_as_reference_with_caution",
+      "selected_evidence_texts": [
+        "ホーゲルはロゼッタに即席盾を手渡した。"
+      ],
+      "evidence": [
+        {
+          "text": "ホーゲルはロゼッタに即席盾を手渡した。",
+          "source_paragraph": "ホーゲルはロゼッタに即席盾を手渡した。\n金属板と衝撃材を合わせた、粗いが強固な盾。"
+        }
+      ],
+      "usage_instruction": "optional_local_detail_only",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    },
+    {
+      "memory_id": "kg_rag_outline_mem_0057",
+      "item_type": "event",
+      "content": "ホーゲルがロゼッタのために即席の盾を作る。",
+      "status": "partially_supported",
+      "memory_strength": "weak",
+      "outline_usage": "may_use_as_reference_with_caution",
+      "selected_evidence_texts": [
+        "ホーゲルはロゼッタに即席盾を手渡した。"
+      ],
+      "evidence": [
+        {
+          "text": "ホーゲルはロゼッタに即席盾を手渡した。",
+          "source_paragraph": "ホーゲルはロゼッタに即席盾を手渡した。\n金属板と衝撃材を合わせた、粗いが強固な盾。"
+        }
+      ],
+      "usage_instruction": "optional_local_detail_only",
+      "match_method": "exact_related_memory_id",
+      "match_score": 999
+    }
+  ],
+  "memory_usage_rules": {
+    "strong_memory": {
+      "role": "content_consistency_constraint",
+      "allowed_scope": [
+        "main_events",
+        "continuation_detail_candidates",
+        "chapter_consistency_notes"
+      ],
+      "hard_limit": false,
+      "limit_value": null,
+      "must_follow": true,
+      "instruction": "All explicitly linked strong memory is available. Use it as content consistency constraints."
+    },
+    "weak_memory": {
+      "role": "optional_local_detail",
+      "allowed_scope": [
+        "continuation_detail_candidates"
+      ],
+      "hard_limit": false,
+      "limit_value": null,
+      "must_not_drive_main_events": true,
+      "must_not_change_event_order": true,
+      "must_not_create_new_main_plot": true,
+      "must_not_override_strong_memory": true,
+      "use_only_if_naturally_helpful_for_prose": true,
+      "instruction": "All explicitly linked weak memory is available, but it must be used only as optional local detail."
+    }
+  },
+  "unresolved_context_candidates": [],
+  "unresolved_usage_rule": {
+    "source": "global_unresolved_pool",
+    "role": "optional_auxiliary_context",
+    "hard_limit_per_chapter": false,
+    "limit_value": null,
+    "all_unresolved_available_globally": true,
+    "use_only_if_naturally_relevant_to_current_outline": true,
+    "must_not_drive_chapter_plot": true,
+    "must_not_change_event_order": true,
+    "must_not_resolve_without_outline_support": true,
+    "must_not_force_usage": true
+  },
+  "chapter_generation_rules": {
+    "must_follow_outline": true,
+    "must_preserve_event_order": true,
+    "main_events_are_core_outline": true,
+    "continuation_detail_candidates_are_optional": true,
+    "must_not_create_new_main_plot": true,
+    "strong_memory_must_be_respected": true,
+    "weak_memory_detail_only": true,
+    "weak_memory_must_not_drive_main_events": true,
+    "story_bible_available_without_hard_limit": true,
+    "story_bible_must_be_used_reasonably": true,
+    "unresolved_available_without_hard_limit": true,
+    "unresolved_must_be_used_reasonably": true,
+    "final_chapter_title_should_be_generated_after_prose": true,
+    "must_not_resolve_unrelated_unresolved": true,
+    "must_not_force_unresolved_usage": true,
+    "must_not_treat_unresolved_as_solved": true,
+    "must_not_use_limited_context_as_main_plot": true,
+    "must_output_json": true
+  }
+}

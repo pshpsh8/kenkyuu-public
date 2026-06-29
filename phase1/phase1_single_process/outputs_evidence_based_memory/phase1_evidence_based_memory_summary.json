@@ -1,0 +1,102 @@
+{
+  "name": "phase1_evidence_based_memory_for_outline",
+  "source": "Phase1 final revised baseline",
+  "role": "Input memory for Phase2 continuation outline generation",
+  "description": "Evidence-based memory for Phase2 continuation outline generation. This memory set is built from Phase1 item-level evidence verification. Supported items are used as strong memory, partially_supported items are used as weak memory, and unsupported items are excluded from outline generation.",
+  "input_files": {
+    "strong_memory_source": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_memory\\phase1_core_memory_supported.json",
+    "weak_memory_source": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_memory\\phase1_candidate_memory_partially_supported.json",
+    "excluded_memory_source": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_memory\\phase1_excluded_memory_unsupported.json"
+  },
+  "output_files": {
+    "outline_memory": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_evidence_based_memory\\phase1_evidence_based_memory_for_outline.json",
+    "memory_by_type": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_evidence_based_memory\\phase1_evidence_based_memory_by_type.json",
+    "summary": "D:\\VS code\\code\\kenkyuu\\phase1\\phase1_single_process\\outputs_evidence_based_memory\\phase1_evidence_based_memory_summary.json"
+  },
+  "total_outline_memory_items": 199,
+  "strong_memory_count": 143,
+  "weak_memory_count": 56,
+  "excluded_memory_count": 26,
+  "memory_strength_counts": {
+    "strong": 143,
+    "weak": 56
+  },
+  "item_type_counts_in_outline_memory": {
+    "character": 36,
+    "organization": 12,
+    "term": 66,
+    "relation": 22,
+    "event": 43,
+    "world_constraint": 20
+  },
+  "excluded_item_type_counts": {
+    "character": 2,
+    "organization": 1,
+    "term": 1,
+    "relation": 2,
+    "event": 17,
+    "unresolved": 2,
+    "world_constraint": 1
+  },
+  "item_type_breakdown": {
+    "character": {
+      "outline_usable_total": 36,
+      "strong_memory": 34,
+      "weak_memory": 2,
+      "excluded_memory": 2
+    },
+    "event": {
+      "outline_usable_total": 43,
+      "strong_memory": 9,
+      "weak_memory": 34,
+      "excluded_memory": 17
+    },
+    "organization": {
+      "outline_usable_total": 12,
+      "strong_memory": 10,
+      "weak_memory": 2,
+      "excluded_memory": 1
+    },
+    "relation": {
+      "outline_usable_total": 22,
+      "strong_memory": 9,
+      "weak_memory": 13,
+      "excluded_memory": 2
+    },
+    "term": {
+      "outline_usable_total": 66,
+      "strong_memory": 64,
+      "weak_memory": 2,
+      "excluded_memory": 1
+    },
+    "unresolved": {
+      "outline_usable_total": 0,
+      "strong_memory": 0,
+      "weak_memory": 0,
+      "excluded_memory": 2
+    },
+    "world_constraint": {
+      "outline_usable_total": 20,
+      "strong_memory": 17,
+      "weak_memory": 3,
+      "excluded_memory": 1
+    }
+  },
+  "outline_usage_policy": {
+    "strong_memory": {
+      "source": "supported",
+      "usage": "hard_constraint",
+      "description": "Strong memory is treated as verified information. Phase2 continuation outline generation should preserve it and avoid contradictions."
+    },
+    "weak_memory": {
+      "source": "partially_supported",
+      "usage": "soft_reference",
+      "description": "Weak memory is treated as optional contextual information. It can be used when relevant, but must not override strong memory."
+    },
+    "excluded_memory": {
+      "source": "unsupported",
+      "usage": "not_used_in_outline_generation",
+      "description": "Excluded memory is not used for Phase2 continuation outline generation. It is kept only for error analysis."
+    }
+  }
+}

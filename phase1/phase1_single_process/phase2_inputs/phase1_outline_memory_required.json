@@ -1,0 +1,1793 @@
+[
+  {
+    "memory_id": "mem_000001",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。",
+    "evidence_summary": "少女――ロゼッタ は、ゆっくりと呼吸を始めた。"
+  },
+  {
+    "memory_id": "mem_000003",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。",
+    "evidence_summary": "ホーゲルのアジトでひとまず身を落ち着けたロゼッタは、修復ベッドの上で静かに横たわっていた。"
+  },
+  {
+    "memory_id": "mem_000004",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタ、お前の右腕はもう武器にはならん",
+    "evidence_summary": "「ロゼッタ、お前の右腕はもう武器にはならん。"
+  },
+  {
+    "memory_id": "mem_000005",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+    "evidence_summary": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。"
+  },
+  {
+    "memory_id": "mem_000006",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "evidence_summary": "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+  },
+  {
+    "memory_id": "mem_000007",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタは、即席の盾を構えた。",
+    "evidence_summary": "ロゼッタは、即席の盾を構えた。"
+  },
+  {
+    "memory_id": "mem_000008",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。",
+    "evidence_summary": "それはロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。"
+  },
+  {
+    "memory_id": "mem_000009",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタはふらつきながら膝をついた。",
+    "evidence_summary": "ロゼッタはふらつきながら膝をついた。"
+  },
+  {
+    "memory_id": "mem_000011",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+    "evidence_summary": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。"
+  },
+  {
+    "memory_id": "mem_000012",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。",
+    "evidence_summary": "ロゼッタの視界は揺れ、呼吸は熱だけが残って荒れ切っている。 / ロゼッタの視界は揺れていた。 / ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。"
+  },
+  {
+    "memory_id": "mem_000013",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタの視界は完全にひっくり返った。",
+    "evidence_summary": "ロゼッタの視界は完全にひっくり返った。"
+  },
+  {
+    "memory_id": "mem_000014",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+    "evidence_summary": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。 / ロゼッタは肩で息をしながらも、笑った。"
+  },
+  {
+    "memory_id": "mem_000015",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。",
+    "evidence_summary": "暴走状態のロゼッタが放った蹴撃が、皇帝の黒鎧にわずかな傷を刻む。"
+  },
+  {
+    "memory_id": "mem_000016",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。",
+    "evidence_summary": "右腕を失ったロゼッタの身体が、突然、石像のように硬直した。 / ロゼッタの身体は硬直したまま、声すら出せない。"
+  },
+  {
+    "memory_id": "mem_000017",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。",
+    "evidence_summary": "ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。 / ロゼッタの身体は地面に片膝をついたまま、動かない。"
+  },
+  {
+    "memory_id": "mem_000018",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "彼はロゼッタの前に身を投げ出した。",
+    "evidence_summary": "黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。"
+  },
+  {
+    "memory_id": "mem_000019",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」",
+    "evidence_summary": "「警戒しなくていい。俺はホーゲル。ただの修理屋だ。」"
+  },
+  {
+    "memory_id": "mem_000020",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。",
+    "evidence_summary": "機械棺桶の再起動を成功させた張本人、修復士ホーゲル が彼女の腕を取り、崩れた通路へと急いだ。 / ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+  },
+  {
+    "memory_id": "mem_000021",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。",
+    "evidence_summary": "倒れ伏したホーゲルは左肩を押さえながら、ロゼッタに目を向ける。"
+  },
+  {
+    "memory_id": "mem_000022",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。",
+    "evidence_summary": "ホーゲルは肩で息をしながら、手首の古い端末で周囲の探知状況を確認する。 / ホーゲルが錆びた端末でレーダーを確認しながら低く言う。"
+  },
+  {
+    "memory_id": "mem_000023",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。",
+    "evidence_summary": "ホーゲルが作業台から戻り、重い足取りでロゼッタの側に立った。"
+  },
+  {
+    "memory_id": "mem_000024",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "evidence_summary": "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+  },
+  {
+    "memory_id": "mem_000025",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ホーゲルは駆け寄り、肩を支えた。",
+    "evidence_summary": "ホーゲルは駆け寄り、肩を支えた。"
+  },
+  {
+    "memory_id": "mem_000026",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。",
+    "evidence_summary": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。"
+  },
+  {
+    "memory_id": "mem_000027",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。",
+    "evidence_summary": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。"
+  },
+  {
+    "memory_id": "mem_000028",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "声の主は、ホーゲル。",
+    "evidence_summary": "声の主は、ホーゲル。 / ホーゲルの声がかすれる。 / ホーゲルが遠くで呟く。"
+  },
+  {
+    "memory_id": "mem_000031",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタとホーゲルが対峙した黒鎧の巨影皇帝",
+    "evidence_summary": "ロゼッタとホーゲルが対峙した黒鎧の巨影——皇帝。その存在は、ただそこに立つだけで世界の軸をねじ曲げるような威圧感を放っていた。"
+  },
+  {
+    "memory_id": "mem_000032",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "赤い爪痕が皇帝に刻まれてた。",
+    "evidence_summary": "赤い爪痕が皇帝に刻まれてた。 / 皇帝にとっては“初めての痛み”だった。"
+  },
+  {
+    "memory_id": "mem_000033",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+    "evidence_summary": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。 / 彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。"
+  },
+  {
+    "memory_id": "mem_000034",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。",
+    "evidence_summary": "スパルタカスの声が、完全に“外側”に漏れ出すほど巨大になった。 / スパルタカスの咆哮が全てを上塗りしていく。"
+  },
+  {
+    "memory_id": "mem_000035",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。",
+    "evidence_summary": "ロゼッタ（スパルタカス）は肩で息をしながら笑った。 / ロゼッタは肩で息をしながらも、笑った。"
+  },
+  {
+    "memory_id": "mem_000036",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタの体内で“スパルタカス”が怒号のように響く。",
+    "evidence_summary": "スパルタカスの怒号が、制御波を吹き飛ばすように胸の内側から爆ぜた。 / スパルタカス・プログラムが抵抗し、ロゼッタの中で暴れようとする。"
+  },
+  {
+    "memory_id": "mem_000037",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。",
+    "evidence_summary": "だが、それ以上に致命的だったのは──胸奥に宿っていたスパルタカスの「魂」が消え失せてしまったことだった。"
+  },
+  {
+    "memory_id": "mem_000038",
+    "item_type": "character",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "その時、皇帝の背後から、静かに近づく白衣の影があった。",
+    "evidence_summary": "その時、皇帝の背後から、静かに近づく白衣の影があった。"
+  },
+  {
+    "memory_id": "mem_000039",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。",
+    "evidence_summary": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」 / 対象処分は “帝国中枢が自壊する引き金となる” と判断された。"
+  },
+  {
+    "memory_id": "mem_000040",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "帝国の大陸覇権が生まれる",
+    "evidence_summary": "その隙を突いた帝国の“大陸覇権”が生まれる。 / そして帝国の軍が介入し、“支援”と称して各地を制圧した。 / 大陸は帝国の旗色へと染まっていった。"
+  },
+  {
+    "memory_id": "mem_000042",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "普通の帝国兵が着る親衛装甲とは明らかに異なる",
+    "evidence_summary": "普通の帝国兵が着る親衛装甲とは明らかに異なる、異様な密度を持つ板金。"
+  },
+  {
+    "memory_id": "mem_000043",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "黒龍部隊の追撃は、想像以上に早かった。",
+    "evidence_summary": "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。 / 黒龍部隊の追撃部隊が到達したのだ。"
+  },
+  {
+    "memory_id": "mem_000044",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。",
+    "evidence_summary": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。 / 黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+  },
+  {
+    "memory_id": "mem_000045",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+    "evidence_summary": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。 / それを高速で投げれば、センサー部に刺さる」 / 「止まる。強化兵の弱点は“視覚センサーの露出”だからな」"
+  },
+  {
+    "memory_id": "mem_000046",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "黒龍部隊の精鋭兵。",
+    "evidence_summary": "黒龍部隊の精鋭兵。"
+  },
+  {
+    "memory_id": "mem_000048",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+    "evidence_summary": "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。"
+  },
+  {
+    "memory_id": "mem_000049",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "閲覧権限：十二枢機軍評議会のみ",
+    "evidence_summary": "閲覧権限：十二枢機軍評議会のみ"
+  },
+  {
+    "memory_id": "mem_000050",
+    "item_type": "organization",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "それが、旧帝国最強の親衛隊〈黒衛兵〉",
+    "evidence_summary": "それが、旧帝国最強の親衛隊——〈黒衛兵〉。"
+  },
+  {
+    "memory_id": "mem_000052",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "かつて大陸全体が熱狂した　”剣闘士”",
+    "evidence_summary": "かつて大陸全体が熱狂した　”剣闘士”　ある事件においてそれは人々の記憶から消えていった / そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた"
+  },
+  {
+    "memory_id": "mem_000053",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "「……お前は本当に剣闘士のままだな」",
+    "evidence_summary": "「……お前は本当に剣闘士のままだな」 / 「理由は簡単だよ……“あいつが一番強い剣闘士だからだ”。」"
+  },
+  {
+    "memory_id": "mem_000055",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。",
+    "evidence_summary": "「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で / “戦って勝ったから”皇帝になったんだ。」"
+  },
+  {
+    "memory_id": "mem_000056",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "立てって言われたら立つんだよ、剣闘士ってのはなァ！",
+    "evidence_summary": "立てって言われたら立つんだよ、剣闘士ってのはなァ！』"
+  },
+  {
+    "memory_id": "mem_000057",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "元剣闘士としては惜しいが、実験体としての価値は依然として高い。",
+    "evidence_summary": "「元剣闘士としては惜しいが、実験体としての価値は依然として高い。 / 剣闘士としての自分にとって“片腕が使えない”という事実は致命的だった。 / 握力も反応速度も、元・剣闘士としては笑うしかないほど低い。"
+  },
+  {
+    "memory_id": "mem_000058",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+    "evidence_summary": "自律兵器は暴走し、スカベンジャーは殺し合い、 / 「マズい。復活反応を察知して、旧時代の自律兵器が起きたらしい。"
+  },
+  {
+    "memory_id": "mem_000059",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "自律兵器は暴走し、スカベンジャーは殺し合い、",
+    "evidence_summary": "自律兵器は暴走し、スカベンジャーは殺し合い、"
+  },
+  {
+    "memory_id": "mem_000060",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "地下には機械獣がうろついている。",
+    "evidence_summary": "地下には機械獣がうろついている。"
+  },
+  {
+    "memory_id": "mem_000061",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "処分者だ。帝国が旧世代機械兵を再起動し危険因子を処分するために放っている",
+    "evidence_summary": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」"
+  },
+  {
+    "memory_id": "mem_000062",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+    "evidence_summary": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。 / しかし三体の黒竜回収者は、寸分違わぬ連携で追撃してくる。"
+  },
+  {
+    "memory_id": "mem_000063",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "あれは……《黒竜回収者・壱式》……！",
+    "evidence_summary": "「あれは……《黒竜回収者・壱式》……！"
+  },
+  {
+    "memory_id": "mem_000064",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "evidence_summary": "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。"
+  },
+  {
+    "memory_id": "mem_000065",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——",
+    "evidence_summary": "壱式のエネルギーブレードがホーゲルの肩当てを叩き割った瞬間——"
+  },
+  {
+    "memory_id": "mem_000066",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、",
+    "evidence_summary": "胸腔の奥、人工心臓の鼓動がひときわ強く跳ねた瞬間、 / 彼女はまだ自分の身体の変化に慣れていなかった。四肢に走る微細な振動、視界の端で勝手に調整される焦点、胸奥で金属が鳴らす規則的な脈動。"
+  },
+  {
+    "memory_id": "mem_000067",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "感情値閾値突破限定モードへ移行",
+    "evidence_summary": "《感情値：閾値突破——限定モードへ移行》"
+  },
+  {
+    "memory_id": "mem_000068",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。",
+    "evidence_summary": "ホーゲルはふらつきながら工具袋を漁り、小型EMP起爆器を取り出した。"
+  },
+  {
+    "memory_id": "mem_000069",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。",
+    "evidence_summary": "黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+  },
+  {
+    "memory_id": "mem_000070",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。",
+    "evidence_summary": "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+  },
+  {
+    "memory_id": "mem_000071",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。",
+    "evidence_summary": "やがて、ビルの地下駐車場跡へのスロープが見えた。入口は半ば崩落していたが、奥に“旧地下鉄メンテナンス区画”へと続く脇道が残っている。 / 「そうだ。旧地下鉄網のメンテナンス用入口が近くにある。あそこなら、奴らの探知網をかいくぐれる可能性がある」"
+  },
+  {
+    "memory_id": "mem_000072",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "おそらく……機械化兵、あるいはそれに類する強化兵だ。",
+    "evidence_summary": "「さっき戦った奴ら、動きが機械仕掛けに近すぎるが、あれは普通の兵士じゃない。おそらく……機械化兵、あるいはそれに類する強化兵だ。君の復活と同じ技術の延長線上にある可能性が高い」 / 機械化兵士たちは、もはや“人を捕らえる”動作に感情を伴っていない。"
+  },
+  {
+    "memory_id": "mem_000073",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "「もうすぐ俺のアジトがある。そこで一度休憩だ」",
+    "evidence_summary": "「もうすぐ俺のアジトがある。そこで一度休憩だ」 / 「ああ、廃都市を探索するため、少しずつ物資などを運び込んだ。あそこなら機材や作業台、簡単なメンテナンスもできる」"
+  },
+  {
+    "memory_id": "mem_000074",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "戦闘モードの警戒アルゴリズムが過敏に作動していた。",
+    "evidence_summary": "ロゼッタは無意識に周囲の音へ反応し、戦闘モードの警戒アルゴリズムが過敏に作動していた。"
+  },
+  {
+    "memory_id": "mem_000075",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "中央には古い医療ユニットを改造した修復ベッド。",
+    "evidence_summary": "壁際には作業台、中央には古い医療ユニットを改造した修復ベッド。"
+  },
+  {
+    "memory_id": "mem_000076",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "再生薬で筋繊維も部分的に再生中だ。",
+    "evidence_summary": "「心配するな。骨は折れてないし、再生薬で筋繊維も部分的に再生中だ。応急処置は済ませてある。だが、少し休ませてやらんとな」"
+  },
+  {
+    "memory_id": "mem_000078",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+    "evidence_summary": "スパルタカスプログラムの発動により辛くも黒龍兵を退けたが / 初めて、黒龍兵の動きが止まった。"
+  },
+  {
+    "memory_id": "mem_000079",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "evidence_summary": "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。"
+  },
+  {
+    "memory_id": "mem_000080",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。",
+    "evidence_summary": "「旧帝国の中枢工房　通称「再構成試験区画《Re-Frame 07》」だ。"
+  },
+  {
+    "memory_id": "mem_000081",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ",
+    "evidence_summary": "「遠距離攻撃はリスクが高いが、黒龍部隊のセンサーを壊すには有効だ。"
+  },
+  {
+    "memory_id": "mem_000082",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "黒龍部隊の精鋭兵。",
+    "evidence_summary": "黒龍部隊の精鋭兵。"
+  },
+  {
+    "memory_id": "mem_000083",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。",
+    "evidence_summary": "ロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。 / ロゼッタが飛び出す。スクラップ・ブレードを構える。"
+  },
+  {
+    "memory_id": "mem_000084",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "弱い義手は、握った刃の重さだけでも手首が痛む。",
+    "evidence_summary": "弱い義手は、握った刃の重さだけでも手首が痛む。 / 弱い義手は、彼女の動きのほとんどを制限する。 / 右義手は、弱い。出力は本来より程遠い。"
+  },
+  {
+    "memory_id": "mem_000085",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "弱い義手は完全に沈黙したまま。",
+    "evidence_summary": "弱い義手は完全に沈黙したまま。 / 弱い義手は、彼女の動きのほとんどを制限する。"
+  },
+  {
+    "memory_id": "mem_000086",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+    "evidence_summary": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+  },
+  {
+    "memory_id": "mem_000087",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、",
+    "evidence_summary": "ロゼッタは反射的に、腰に差してあったインパクト・ロッドを握り、"
+  },
+  {
+    "memory_id": "mem_000088",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "黒龍はもう本格的に包囲網を敷いてきてる。",
+    "evidence_summary": "「武器だ。次は逃げ切れねぇ。黒龍はもう本格的に包囲網を敷いてきてる。ここで最低限の戦力にしておかないと……死ぬ」 / 「黒龍の索敵網が広がってる。基地の北側に軍用ドローンが集まり始めてる」 / 黒龍部隊の巡回が、この区域にも迫っている。"
+  },
+  {
+    "memory_id": "mem_000089",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "“対機械化特化”の異能兵士黒龍特化異能兵。",
+    "evidence_summary": "“対機械化特化”の異能兵士黒龍特化異能兵。 / 装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+  },
+  {
+    "memory_id": "mem_000090",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "スパルタカス計画あれは、帝国が大陸を奪うための道具だった",
+    "evidence_summary": "「スパルタカス計画——。あれは、帝国が大陸を奪うための道具だった」 / スパルタカス計画の目的："
+  },
+  {
+    "memory_id": "mem_000091",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "スパルタカス・プログラムの発動により辛くも黒龍兵を退けたが",
+    "evidence_summary": "スパルタカスプログラムの発動により辛くも黒龍兵を退けたが / スパルタカスプログラムが起動しようとするが、"
+  },
+  {
+    "memory_id": "mem_000092",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "スパルタカス・プログラム：反乱因子稼働開始",
+    "evidence_summary": "——スパルタカスプログラム：反乱因子稼働開始。"
+  },
+  {
+    "memory_id": "mem_000093",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+    "evidence_summary": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。"
+  },
+  {
+    "memory_id": "mem_000094",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる",
+    "evidence_summary": "「混植因子は、剣闘士の“戦闘欲求と連帯衝動”を増幅させる……"
+  },
+  {
+    "memory_id": "mem_000095",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。",
+    "evidence_summary": "〈混植因子〉の“完全発現型”として作成された唯一の成功例である。"
+  },
+  {
+    "memory_id": "mem_000096",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "深層因子抑制機構（DFI）を連続稼働。",
+    "evidence_summary": "“深層因子抑制機構（DFI）”を連続稼働。"
+  },
+  {
+    "memory_id": "mem_000097",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "胸に刻まれた赤き皇印",
+    "evidence_summary": "胸に刻まれた“赤き皇印”。"
+  },
+  {
+    "memory_id": "mem_000098",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。",
+    "evidence_summary": "その刃は、かつて帝国皇帝が用いた“儀礼剣”を思わせる形状だった。"
+  },
+  {
+    "memory_id": "mem_000099",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "やがてあいつは“源核”に覚醒した。",
+    "evidence_summary": "「やがてあいつは“源核”に覚醒した。 / だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」 / 私は《源核》……"
+  },
+  {
+    "memory_id": "mem_000100",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。",
+    "evidence_summary": "“源核”の制御波が一気に放たれ、ロゼッタの体を押し潰す。"
+  },
+  {
+    "memory_id": "mem_000101",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "彼らの胸の“種”が皇帝の源核に共鳴し、",
+    "evidence_summary": "彼らの胸の“種”が皇帝の源核に共鳴し、強制的に沈黙した。 / すべての剣闘士の種を制御できる唯一の個体だ。」"
+  },
+  {
+    "memory_id": "mem_000102",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "そして闇の中から、〈黒衛兵〉たちが歩み出た。",
+    "evidence_summary": "そして闇の中から、〈黒衛兵〉たちが歩み出た。 / 黒衛兵たちが膝をつく。"
+  },
+  {
+    "memory_id": "mem_000103",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "くそっ……オリジンの制御波だ",
+    "evidence_summary": "「くそっ……オリジンの制御波だ！ / 皇帝のオリジンがそれを押さえつけている。"
+  },
+  {
+    "memory_id": "mem_000105",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "てめぇの身体ん中に仕込まれた“反逆者”だよ。",
+    "evidence_summary": "てめぇの身体ん中に仕込まれた“反逆者”だよ。"
+  },
+  {
+    "memory_id": "mem_000106",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "“あれ”は……封印級の戦闘モードだ……！",
+    "evidence_summary": "“あれ”は……封印級の戦闘モードだ……！」 / 「……まずい……ロゼッタ……あれは……"
+  },
+  {
+    "memory_id": "mem_000107",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "帝国皇帝──コード：《皇帝威臨》",
+    "evidence_summary": "「帝国皇帝──コード：《皇帝威臨》」"
+  },
+  {
+    "memory_id": "mem_000108",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "千切れた筋肉がナノマシンに引き寄せられ、",
+    "evidence_summary": "千切れた筋肉がナノマシンに引き寄せられ、"
+  },
+  {
+    "memory_id": "mem_000109",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……",
+    "evidence_summary": "「……まずい……ロゼッタ……あれは…… / 統一戦争のとき、一夜で街を消し飛ばしたと言われる　“《覇王形態》”だ……」"
+  },
+  {
+    "memory_id": "mem_000110",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "やはり……覚醒体は違う",
+    "evidence_summary": "「やはり……“覚醒体”は違う。"
+  },
+  {
+    "memory_id": "mem_000111",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "あれは“覚醒体”を引き出すための過程にすぎん",
+    "evidence_summary": "あれは“覚醒体”を引き出すための過程にすぎん」"
+  },
+  {
+    "memory_id": "mem_000112",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "今は私の制御領域に入った",
+    "evidence_summary": "「だがその肉体……今は私の“制御領域”に入った。」"
+  },
+  {
+    "memory_id": "mem_000113",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタの意識世界が、突然、泥のように沈み込む。",
+    "evidence_summary": "ロゼッタの意識世界が、突然、泥のように沈み込む。"
+  },
+  {
+    "memory_id": "mem_000114",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝の手が、スパルタカスの“意識核”へと触れた。",
+    "evidence_summary": "皇帝の手が、スパルタカスの“意識核”へと触れた。 / 皇帝の影の指先が、スパルタカスの“意識核”へ触れる。"
+  },
+  {
+    "memory_id": "mem_000115",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。",
+    "evidence_summary": "皇帝のオリジン・コアが作り出す威圧感は、先ほどまで闘技場で感じていたものの数倍に膨れ上がっていた。"
+  },
+  {
+    "memory_id": "mem_000116",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "胸に輝く帝国紋章は、血のような赤。",
+    "evidence_summary": "胸に輝く帝国紋章は、血のような赤。"
+  },
+  {
+    "memory_id": "mem_000117",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。",
+    "evidence_summary": "周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。"
+  },
+  {
+    "memory_id": "mem_000118",
+    "item_type": "term",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+    "evidence_summary": "「スパルタカスの意識は五つに分かれ、世界へ散った。 / 五つに分かれたスパルタカスを、必ず見つけ出すだろう」 / スパルタカスの核も、散り散りになって失われた。"
+  },
+  {
+    "memory_id": "mem_000120",
+    "item_type": "relation",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」",
+    "evidence_summary": "「生きたければ、戦う前に直すんだロゼッタ。これは修復士としての忠告じゃない。仲間としての頼みだ」 / 「ロゼッタ！　お前は“そっち側”じゃない！　“心を持つもの”だ……迷うな！」"
+  },
+  {
+    "memory_id": "mem_000124",
+    "item_type": "relation",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "お前の中に眠る\"何か\"を帝国は今も狙っている。",
+    "evidence_summary": "「お前の中に眠る\"何か\"を帝国は今も狙っている。 / 俺が蘇らせた理由も……帝国に渡さない為だ」"
+  },
+  {
+    "memory_id": "mem_000125",
+    "item_type": "relation",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。",
+    "evidence_summary": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。 / 敵が体勢を持ち直し、腕部のスタン槍をロゼッタへ向ける。"
+  },
+  {
+    "memory_id": "mem_000126",
+    "item_type": "relation",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+  },
+  {
+    "memory_id": "mem_000130",
+    "item_type": "relation",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "「ホーゲル逃げて！身体があなたを敵に！」",
+    "evidence_summary": "「ホーゲル逃げて！身体があなたを敵に！」 / 刀の切っ先が、ホーゲルの方向へわずかに傾く。"
+  },
+  {
+    "memory_id": "mem_000133",
+    "item_type": "relation",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。",
+    "evidence_summary": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。 / ロゼッタは転がりながら距離を取る。"
+  },
+  {
+    "memory_id": "mem_000137",
+    "item_type": "relation",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。",
+    "evidence_summary": "だから親衛隊は“忠誠”じゃなく“本能”であいつに従う。引き寄せられるんだよ。」 / 「やがてあいつは“源核”に覚醒した。"
+  },
+  {
+    "memory_id": "mem_000139",
+    "item_type": "relation",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+    "evidence_summary": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。"
+  },
+  {
+    "memory_id": "mem_000141",
+    "item_type": "relation",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "オレとお前──二つの心臓でアイツをぶっ倒す！！",
+    "evidence_summary": "『ブチかますぞロゼッタ！！ / 『いいぞ！　そん調子だ、ロゼッタ！"
+  },
+  {
+    "memory_id": "mem_000150",
+    "item_type": "event",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ホーゲルがロゼッタを守るために体当たりをする。",
+    "evidence_summary": "ホーゲルが体当たりでロゼッタを突き飛ばし、代わりにブレードを受けた。 / 黒鎧の皇帝が一歩踏み出すよりも早く、彼はロゼッタの前に身を投げ出した。"
+  },
+  {
+    "memory_id": "mem_000151",
+    "item_type": "event",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタが“覚醒の片鱗”を発動させる。",
+    "evidence_summary": "ロゼッタは初めて　“覚醒の片鱗”　を発動させる。"
+  },
+  {
+    "memory_id": "mem_000170",
+    "item_type": "event",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタとホーゲルが下層の小さな部屋へ逃げ込む。",
+    "evidence_summary": "２人は下層の小さな部屋へ逃げ込んだ。"
+  },
+  {
+    "memory_id": "mem_000179",
+    "item_type": "event",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "黒衛兵がロゼッタと皇帝を囲む。",
+    "evidence_summary": "そして闇の中から、〈黒衛兵〉たちが歩み出た。 / 無言のままロゼッタと皇帝の周囲を囲み、円を描く。"
+  },
+  {
+    "memory_id": "mem_000185",
+    "item_type": "event",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝が初めての痛みを感じる",
+    "evidence_summary": "皇帝にとっては“初めての痛み”だった。 / 赤い爪痕が皇帝に刻まれてた。"
+  },
+  {
+    "memory_id": "mem_000188",
+    "item_type": "event",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタが吹き飛ばされる",
+    "evidence_summary": "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+  },
+  {
+    "memory_id": "mem_000189",
+    "item_type": "event",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタの身体が再生する",
+    "evidence_summary": "ロゼッタの身体に再び赤光が走る。"
+  },
+  {
+    "memory_id": "mem_000196",
+    "item_type": "event",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "スパルタカスが皇帝の影と戦う。",
+    "evidence_summary": "皇帝の影は、スパルタカスを地面に叩きつけた。 / スパルタカスが最後の力を振り絞り、皇帝の影を押し返す。 / 皇帝の影が、スパルタカスの腕を素手で掴んだ。"
+  },
+  {
+    "memory_id": "mem_000197",
+    "item_type": "event",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "スパルタカスの意識核が五方向へ裂ける。",
+    "evidence_summary": "瞬間、スパルタカスの意識核が五方向へ裂けた。"
+  },
+  {
+    "memory_id": "mem_000206",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "人類は星の環境に合わせて変質することを恐れなくなった。",
+    "evidence_summary": "星の環境に合わせて、己を変質させることを恐れなくなった。 / 彼らは進化した。 / 遺伝子を編み替え、肉体を鍛え、精神を拡張し――"
+  },
+  {
+    "memory_id": "mem_000207",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "機械化剣闘士は命を失わない闘争の器として造られた。",
+    "evidence_summary": "“命を失わない闘争の器”として造られた戦士たち。 / そこに立つ機械化剣闘士たちに、人々は熱狂し、心を奪われた"
+  },
+  {
+    "memory_id": "mem_000208",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "帝国は旧世代機械兵を再起動し、危険因子を処分するために放っている。",
+    "evidence_summary": "「《処分者》だ。帝国が旧世代機械兵を再起動し、危険因子を“処分”するために放っている。君の蘇生も……検知された」"
+  },
+  {
+    "memory_id": "mem_000209",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "機械兵《回収者》は“覚醒候補”を認識した瞬間から優先追跡に入る。",
+    "evidence_summary": "「奴らは“覚醒候補”を認識した瞬間から優先追跡に入る。"
+  },
+  {
+    "memory_id": "mem_000211",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "旧区画は旧ネットワークから外れている。",
+    "evidence_summary": "「来にくい、が正確だな。そもそもこの区画は旧ネットワークから外れてる。廃棄された古い都市インフラの盲点だ。奴らの検索パターンじゃ辿り着けん」 / 「ここにいれば、黒龍部隊は来ない？」"
+  },
+  {
+    "memory_id": "mem_000212",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "装甲外骨格は赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している",
+    "evidence_summary": "装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+  },
+  {
+    "memory_id": "mem_000213",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "廃都市南部に旧式自走砲基地跡が存在する。",
+    "evidence_summary": "廃都市南部にある旧式自走砲基地跡は、コンクリートの装甲壁にひびが走り、天井の穴から月光が漏れていた。 / 「南の廃自走砲基地跡。まだギリ逃げ道が残ってる！」"
+  },
+  {
+    "memory_id": "mem_000214",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "剣闘士は“興行”のため国境を越えて移動することもある。",
+    "evidence_summary": "剣闘士は“興行”のため国境を越えて移動することもある"
+  },
+  {
+    "memory_id": "mem_000215",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "ロゼッタは誰かの指示に従って生きてきた。",
+    "evidence_summary": "お前は……ずっと、誰かの指示に従って生きてきた。 / ロゼッタは黙ってうなずいた。"
+  },
+  {
+    "memory_id": "mem_000216",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "帝国は大陸を統一した。",
+    "evidence_summary": "帝国は反乱を“敵国煽動工作”と偽装したまま、大陸を統一した。 / 大陸は帝国の旗色へと染まっていった。 / そして帝国の軍が介入し、“支援”と称して各地を制圧した。"
+  },
+  {
+    "memory_id": "mem_000217",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった。",
+    "evidence_summary": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった / 帝国は崩壊していった。"
+  },
+  {
+    "memory_id": "mem_000218",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "帝国の歴史上、赤き皇印を身につける資格を持つ者はただ一人。",
+    "evidence_summary": "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。"
+  },
+  {
+    "memory_id": "mem_000219",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝はかつて闘技場で最強の剣闘士だった。",
+    "evidence_summary": "「皇帝は昔、闘技場にいた最強の剣闘士だったんだよ。まだ帝国が大陸統一前、皇帝自身が闘技場で / 皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。"
+  },
+  {
+    "memory_id": "mem_000220",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "黒衛兵は言葉を話さない。",
+    "evidence_summary": "黒衛兵は決して言葉を話さない。"
+  },
+  {
+    "memory_id": "mem_000222",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝は痛覚を感じることができる",
+    "evidence_summary": "皇帝にとっては“初めての痛み”だった。 / 赤い爪痕が皇帝に刻まれてた。"
+  },
+  {
+    "memory_id": "mem_000224",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "皇帝の命令は絶対の律法である。",
+    "evidence_summary": "絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。"
+  },
+  {
+    "memory_id": "mem_000225",
+    "item_type": "world_constraint",
+    "memory_strength": "strong",
+    "confidence": "high",
+    "outline_usage": "hard_constraint",
+    "memory_text": "スパルタカスの意識は五つに分かれ、世界へ散った。",
+    "evidence_summary": "「スパルタカスの意識は五つに分かれ、世界へ散った。 / 五つに分かれたスパルタカスを、必ず見つけ出すだろう」"
+  },
+  {
+    "memory_id": "mem_000002",
+    "item_type": "character",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタは息を荒げながら身を伏せた。",
+    "evidence_summary": "ロゼッタは息を荒げながら、ただ一言。 / ロゼッタは肩で息をしながらも、笑った。 / ロゼッタは目を伏せた。"
+  },
+  {
+    "memory_id": "mem_000010",
+    "item_type": "character",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "目覚めたロゼッタにホーゲルが言った",
+    "evidence_summary": "ロゼッタの右腕が震える。 / 動けるか、ロゼッタ！」"
+  },
+  {
+    "memory_id": "mem_000041",
+    "item_type": "organization",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "帝国はそれを隠して……兵をそのまま使ったのね",
+    "evidence_summary": "でも、それが帝国の思惑に使われた」 / 「帝国が作った剣闘士も、帝国の兵も……"
+  },
+  {
+    "memory_id": "mem_000047",
+    "item_type": "organization",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "黒龍部隊の巡回が、この区域にも迫っている。",
+    "evidence_summary": "黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。 / 黒龍部隊の追撃部隊が到達したのだ。 / 地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。"
+  },
+  {
+    "memory_id": "mem_000077",
+    "item_type": "term",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "黒龍兵が壊れた脚を使って最後の突進を行う。",
+    "evidence_summary": "黒龍兵の半分切れかけた脚部を左足で踏みつける。 / それでも、黒龍兵の推力の軌道を逸らすことに成功する。 / 初めて、黒龍兵の動きが止まった。"
+  },
+  {
+    "memory_id": "mem_000104",
+    "item_type": "term",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "“オリジン”が本気で取りに来てる！！",
+    "evidence_summary": "皇帝のオリジンがそれを押さえつけている。 / スパルタカスプログラムが起動しようとするが、"
+  },
+  {
+    "memory_id": "mem_000119",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ホーゲルは彼女の手を引き、階段を駆け上がる。",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。 / ホーゲルはロゼッタの手を握った。"
+  },
+  {
+    "memory_id": "mem_000121",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "「俺は、お前を戦闘兵器に戻したい訳じゃない。ただ、生き延びてほしい。",
+    "evidence_summary": "「ロゼッタ！　お前は“そっち側”じゃない！　“心を持つもの”だ……迷うな！」 / 「ロゼッタ！　近接は絶対に不利だ！　あいつは——」 / どれも“自分の選択だ”とホーゲルは言ってくれたが、その確信は揺れていた。"
+  },
+  {
+    "memory_id": "mem_000122",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "「──触るなァ！！　そいつは俺の　“患者”　だ！！」",
+    "evidence_summary": "「ロゼッタ！　近接は絶対に不利だ！　あいつは——」 / 「ロゼッタ！　お前は“そっち側”じゃない！　“心を持つもの”だ……迷うな！」 / 「ロゼッタ！　限界だ、戻れ！」"
+  },
+  {
+    "memory_id": "mem_000123",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "彼はロゼッタの前に身を投げ出した。",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。 / ホーゲルはロゼッタの手を握った。 / 「ホーゲル逃げて！身体があなたを敵に！」"
+  },
+  {
+    "memory_id": "mem_000127",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "「前、頼んだ！」\n\n「任せて！」\n\nロゼッタが飛び出す。",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。 / 「ホーゲル逃げて！身体があなたを敵に！」 / 「ロゼッタ！　限界だ、戻れ！」"
+  },
+  {
+    "memory_id": "mem_000129",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "「ロゼッタ、無理はするな！」",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。 / 「ロゼッタ！　近接は絶対に不利だ！　あいつは——」"
+  },
+  {
+    "memory_id": "mem_000131",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ホーゲルは駆け寄り、肩を支えた。",
+    "evidence_summary": "ホーゲルがロゼッタの肩に手を置いた。 / ロゼッタは息を吐き、ホーゲルのもとへ駆け寄った。"
+  },
+  {
+    "memory_id": "mem_000134",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "黒龍部隊の巡回が、この区域にも迫っている。",
+    "evidence_summary": "地上に戻ったとはいえ、黒龍部隊の索敵網が完成するのは時間の問題だ。 / ロゼッタは瓦礫を跳び越え、ホーゲルの背後に滑り込む。直後、上空を黒龍部隊の装甲艇が通過し、スポットライトが地表を横薙ぎに照らした。 / 装甲外骨格は、赤外線視認と衝撃耐性に優れ、対機械化戦闘に特化している――ロゼッタが逃亡者として蘇った今、最も相性の悪い敵だ。"
+  },
+  {
+    "memory_id": "mem_000135",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "「……来なさい、皇帝。」",
+    "evidence_summary": "「……来なさい、皇帝。」"
+  },
+  {
+    "memory_id": "mem_000136",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "赤い光の残像を引いて皇帝へ突進した。",
+    "evidence_summary": "ロゼッタの身体が地面を蹴るでもなく、 / 宙で方向転換し、獣のように皇帝の懐へ潜り込む。"
+  },
+  {
+    "memory_id": "mem_000138",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "黒衛兵たちが膝をつく。",
+    "evidence_summary": "絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。 / 黒衛兵たちが皇帝の覚醒に反応し、全員が一斉に立ち上がる。"
+  },
+  {
+    "memory_id": "mem_000140",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "『いいぞ！　そん調子だ、ロゼッタ！",
+    "evidence_summary": "『いいぞ！　そん調子だ、ロゼッタ！ / ロゼッタ（の中のスパルタカス）は笑う。"
+  },
+  {
+    "memory_id": "mem_000142",
+    "item_type": "relation",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "対象確認。コード：ロゼッタ。生存。捕獲フェーズに移行",
+    "evidence_summary": "「対象確認。コード：ロゼッタ。生存。捕獲フェーズに移行」 / “共生”という言葉が、皇帝の異常性を際立たせる。"
+  },
+  {
+    "memory_id": "mem_000143",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタが機械棺桶から目覚める",
+    "evidence_summary": "ロゼッタの義眼が微かに光を宿した。 / ロゼッタの身体が勝手に立ち上がる。 / ロゼッタの胸部コアが脈動を早める。"
+  },
+  {
+    "memory_id": "mem_000145",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "旧時代の自律兵器が復活する",
+    "evidence_summary": "「マズい。復活反応を察知して、旧時代の自律兵器が起きたらしい。"
+  },
+  {
+    "memory_id": "mem_000147",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ホーゲルがロゼッタを連れて逃げる",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+  },
+  {
+    "memory_id": "mem_000149",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタとホーゲルが機械兵《回収者》に囲まれる。",
+    "evidence_summary": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。"
+  },
+  {
+    "memory_id": "mem_000152",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタが壱式の攻撃を回避し、反撃する。",
+    "evidence_summary": "ロゼッタは地面を滑り込むように回避し、壱式の足下に入り込んだ。 / 壱式が跳躍し、ロゼッタに向けてブレードを突き出す。 / ロゼッタは刃の軌道を予測し、紙一重で回避した。"
+  },
+  {
+    "memory_id": "mem_000153",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ホーゲルがEMP起爆器を使って壱式を停止させる。",
+    "evidence_summary": "同時にホーゲルがEMP起爆器を投げ込み、叫ぶ。 / 黒竜回収者・壱式は停止したと同時にロゼッタの全身から光が消えた。"
+  },
+  {
+    "memory_id": "mem_000154",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタとホーゲルが廃都市から逃げ出す。",
+    "evidence_summary": "ロゼッタはホーゲルを支え、夜の廃都市を走り出した。 / ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+  },
+  {
+    "memory_id": "mem_000155",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタとホーゲルが黒龍部隊から逃げる。",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。 / ロゼッタとホーゲルはその陰に身を滑り込ませた。 / 黒龍兵は静かだった。"
+  },
+  {
+    "memory_id": "mem_000156",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "黒龍部隊が廃線地下道を破壊して追い詰める。",
+    "evidence_summary": "黒龍部隊は、廃線地下道そのものを“地形ごと”破壊して追い詰めるつもりだった。 / 黒龍部隊の追撃は、想像以上に早かった。市街地に散らばる監視ドローンが、たった一度の戦闘でロゼッタの存在を“優先捕獲対象”としてネットワークに流布したのだ。"
+  },
+  {
+    "memory_id": "mem_000157",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタとホーゲルが廃都市を移動し、ホーゲルのアジトに到着する。",
+    "evidence_summary": "二人は廃ビルの隙間を縫うように移動しながら、旧区画の路地へ降りていく。 / ２人は下層の小さな部屋へ逃げ込んだ。"
+  },
+  {
+    "memory_id": "mem_000161",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタとホーゲルが黒龍部隊と戦闘する",
+    "evidence_summary": "機械兵《回収者》が三体、ロゼッタとホーゲルを中心に円を描くように歩み寄ってくる。 / ロゼッタは瓦礫を跳び越え、ホーゲルの背後に滑り込む。直後、上空を黒龍部隊の装甲艇が通過し、スポットライトが地表を横薙ぎに照らした。 / 黒龍兵は静かだった。"
+  },
+  {
+    "memory_id": "mem_000162",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタとホーゲルが撤退する",
+    "evidence_summary": "ロゼッタはホーゲルを支え、夜の廃都市を走り出した。 / ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+  },
+  {
+    "memory_id": "mem_000164",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ホーゲルがロゼッタの壊れた義手を修理する。",
+    "evidence_summary": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。 / ホーゲルは壊れた義手を切開し、まだ生きている神経接続ケーブルを探った。 / ホーゲルが古い工具箱を閉じ、ロゼッタの隣に座った。"
+  },
+  {
+    "memory_id": "mem_000165",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ホーゲルがロゼッタのために即席の盾を作る。",
+    "evidence_summary": "ホーゲルはロゼッタに即席盾を手渡した。"
+  },
+  {
+    "memory_id": "mem_000166",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタとホーゲルが基地からの脱出を決意する。",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。"
+  },
+  {
+    "memory_id": "mem_000167",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタとホーゲルが旧自走砲基地から逃げ出す。",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。 / ロゼッタはホーゲルを支え、夜の廃都市を走り出した。"
+  },
+  {
+    "memory_id": "mem_000168",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタが黒龍兵と戦う。",
+    "evidence_summary": "黒龍兵は静かだった。 / 音を出さず、ただロゼッタの前に立つ。 / 黒龍特化異能兵の首が、カク、とロゼッタの方向へ傾いた。"
+  },
+  {
+    "memory_id": "mem_000169",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタが黒龍特化異能兵と戦う",
+    "evidence_summary": "黒龍特化異能兵の首が、カク、とロゼッタの方向へ傾いた。 / ロゼッタは初めて　“覚醒の片鱗”　を発動させる。"
+  },
+  {
+    "memory_id": "mem_000171",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "帝国が滅びた。",
+    "evidence_summary": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった / 「滅びたよ‥」"
+  },
+  {
+    "memory_id": "mem_000172",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "剣闘士反乱が制御不能化した。",
+    "evidence_summary": "第一段階：〈波及〉—剣闘士反乱の制御不能化 / 大陸全域に小規模反乱を連鎖的に発生させる。"
+  },
+  {
+    "memory_id": "mem_000173",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "帝国の中枢が崩壊した。",
+    "evidence_summary": "第四段階：〈自己破壊〉—帝国の中枢崩壊"
+  },
+  {
+    "memory_id": "mem_000174",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ホーゲルがロゼッタを発見し蘇らせた",
+    "evidence_summary": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。 / ロゼッタの義眼が微かに光を宿した。 / その時、ロゼッタの胸ユニット内部で、微細な光が明滅した。"
+  },
+  {
+    "memory_id": "mem_000176",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "鎧の男が現れる",
+    "evidence_summary": "扉を蹴り開け、そこから現れた男が叫ぶ。 / 鎧の男が一歩、こちらへ踏み出す。"
+  },
+  {
+    "memory_id": "mem_000177",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタとホーゲルが皇帝と対峙する。",
+    "evidence_summary": "皇帝が黒剣を横に流す。 / ロゼッタの前で皇帝が立ち止まり、静かに呟く。 / 皇帝の握る黒手が、ロゼッタの腕を掴む。"
+  },
+  {
+    "memory_id": "mem_000180",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタのスパルタカス・プログラムが起動する。",
+    "evidence_summary": "スパルタカスプログラムが起動しようとするが、"
+  },
+  {
+    "memory_id": "mem_000181",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "皇帝がロゼッタを攻撃し、ロゼッタが防御する。",
+    "evidence_summary": "皇帝の握る黒手が、ロゼッタの腕を掴む。 / 精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+  },
+  {
+    "memory_id": "mem_000184",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタが皇帝に最後の攻撃を仕掛ける。",
+    "evidence_summary": "ロゼッタの身体が地面を蹴るでもなく、 / 皇帝の握る黒手が、ロゼッタの腕を掴む。"
+  },
+  {
+    "memory_id": "mem_000191",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "皇帝が覇王形態に変化する",
+    "evidence_summary": "皇帝の身体表面に走るラインが逆流し、深紅から“光を吸い込む黒”へと反転。 / 皇帝が再び剣を構える。"
+  },
+  {
+    "memory_id": "mem_000192",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタが皇帝に突撃する",
+    "evidence_summary": "宙で方向転換し、獣のように皇帝の懐へ潜り込む。 / 再び皇帝へと飛びかかる。 / ロゼッタの身体が地面を蹴るでもなく、"
+  },
+  {
+    "memory_id": "mem_000193",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "皇帝がロゼッタを攻撃し、ロゼッタが吹き飛ばされる",
+    "evidence_summary": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。 / 精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+  },
+  {
+    "memory_id": "mem_000195",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタの身体が硬直し、皇帝がロゼッタを制御しようとする。",
+    "evidence_summary": "ロゼッタの身体は硬直したまま、声すら出せない。 / ロゼッタの身体が勝手に動き出す。"
+  },
+  {
+    "memory_id": "mem_000198",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "皇帝がロゼッタを連れて行こうとする。",
+    "evidence_summary": "ロゼッタの前で皇帝が立ち止まり、静かに呟く。 / 立ち上がろうとするロゼッタの前に、皇帝が影のように迫る。"
+  },
+  {
+    "memory_id": "mem_000199",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ホーゲルがロゼッタを守るために現れる。",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。 / ホーゲルはロゼッタの背を押す。"
+  },
+  {
+    "memory_id": "mem_000200",
+    "item_type": "event",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ホーゲルがロゼッタを守ろうとする",
+    "evidence_summary": "ホーゲルがロゼッタの手を引き、地下道の奥へ走り出す。 / 眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。"
+  },
+  {
+    "memory_id": "mem_000205",
+    "item_type": "world_constraint",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "人類は宇宙へと進出し、進化した。",
+    "evidence_summary": "人類が宇宙へと歩み出したのは、進化の必然だった。 / 文明が最も進化した果てに辿り着いた、 / 人類は自らを「地球の子」と呼ぶことをやめた。"
+  },
+  {
+    "memory_id": "mem_000221",
+    "item_type": "world_constraint",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "ロゼッタの身体にはスパルタカスの声が仕込まれている。",
+    "evidence_summary": "それはロゼッタの内部に埋め込まれた、封印された演算回路の覚醒音。 / ロゼッタの身体は、皇帝の必殺の一撃で右腕を失い、他の箇所も無事な部分はほとんどない。"
+  },
+  {
+    "memory_id": "mem_000223",
+    "item_type": "world_constraint",
+    "memory_strength": "weak",
+    "confidence": "medium",
+    "outline_usage": "soft_reference",
+    "memory_text": "皇帝の存在は圧として周囲に影響を与える",
+    "evidence_summary": "彼の存在は、声より先に“圧”として襲う。 / 視界が狭まるほど濃密な重圧。 / 敵意ではなく、“支配する側”が生まれながらに纏っている、本能的な格の差。"
+  }
+]

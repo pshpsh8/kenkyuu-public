@@ -1,0 +1,1143 @@
+[
+  {
+    "memory_id": "mem_000029",
+    "source_item_id": "item_0029",
+    "item_type": "character",
+    "claim": "ホーゲルは、迷わなかった。",
+    "memory_text": "ホーゲルは、迷わなかった。",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "どれも“自分の選択だ”とホーゲルは言ってくれたが、その確信は揺れていた。",
+        "reason": "ホーゲルの迷いの有無に最も近い内面描写だが、むしろ『確信は揺れていた』とあり、『迷わなかった』を支持しない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "弱々しい声だった。\n剣闘士として人を殺し、帝国の支配の歯車になり、逃亡し、また戦っている。\nどれも“自分の選択だ”とホーゲルは言ってくれたが、その確信は揺れていた。"
+      }
+    ],
+    "evidence_summary": "どれも“自分の選択だ”とホーゲルは言ってくれたが、その確信は揺れていた。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000030",
+    "source_item_id": "item_0030",
+    "item_type": "character",
+    "claim": "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。",
+    "memory_text": "帝国の歴史上、これを身につける資格を持つ者は――ただ一人。",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "そして皇帝は、その頂点に立つ“観測者”だった。",
+        "reason": "皇帝の特別な地位は示すが、特定の物を身につける資格が歴史上ただ一人であることまでは示していない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "identity_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "帝国にとって、剣闘士は生き物ではなく“道具”だった。\nそして皇帝は、その頂点に立つ“観測者”だった。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。",
+        "reason": "皇帝の経歴や強さには触れているが、claim の中心である唯一の着用資格には結びつかない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "identity_pattern"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "皇帝は右手をわずかに掲げる。\n周囲に円陣を作っていた親衛隊が、無言で歩み寄ってくる。\n彼らの動きには迷いがひとかけらもない。\n皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。\n絶対の忠誠を誓い、皇帝の命令は絶対の律法だ。"
+      }
+    ],
+    "evidence_summary": "そして皇帝は、その頂点に立つ“観測者”だった。 / 皇帝が最強の剣闘士であったからこそ、親衛隊には“剣闘士上がり”が集められていた。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000051",
+    "source_item_id": "item_0051",
+    "item_type": "organization",
+    "claim": "帝国正規の拘束部隊だ。",
+    "memory_text": "帝国正規の拘束部隊だ。",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_2",
+        "text": "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。",
+        "reason": "帝国内の正式な軍事部隊の存在はうかがえるが、対象は『皇帝直属親衛隊』であり、帝国軍そのものの役割が『正規の拘束部隊』だとは示していない。",
+        "unit_score": 1,
+        "best_support_score": 1,
+        "direct_support": false,
+        "support_labels": [
+          "focus_hint_match"
+        ],
+        "focus_match_words": [
+          "親衛"
+        ],
+        "result_rank": 2,
+        "source_paragraph": "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。\n皇帝、所在不明。”"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "“対象剣闘士の一部、処分漏れ。",
+        "reason": "帝国兵への言及はあるが、拘束部隊としての役割や正規性を示す内容ではない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 6,
+        "source_paragraph": "“対象剣闘士の一部、処分漏れ。\nまた、混植因子が帝国兵に感染している兆候を確認。”"
+      }
+    ],
+    "evidence_summary": "“皇帝直属親衛隊、第七分隊が皇城制圧を試みる。 / “対象剣闘士の一部、処分漏れ。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000054",
+    "source_item_id": "item_0054",
+    "item_type": "term",
+    "claim": "剣闘士としての戦闘適応強化……",
+    "memory_text": "剣闘士としての戦闘適応強化……",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "『剣闘士としての戦闘適応強化……",
+        "reason": "claim と最も近い語句を含むが、内容はその機能を明確に否定しており、支持ではなく反証に近い。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "『剣闘士としての戦闘適応強化……\nではない。\n“反乱の指揮者”としての資質を選別し、\n“支配構造へ反逆する個体”を人工的に創出する計画』"
+      }
+    ],
+    "evidence_summary": "『剣闘士としての戦闘適応強化……",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000128",
+    "source_item_id": "item_0128",
+    "item_type": "relation",
+    "claim": "「……行こう、ホーゲル。包囲が来る前に抜ける」",
+    "memory_text": "「……行こう、ホーゲル。包囲が来る前に抜ける」",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタは問いかけるようにホーゲルを見た。",
+        "reason": "ロゼッタとホーゲルが同じ場面で相互に関わっていることは示すが、協力関係や共同行動の提案までは示していない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタは問いかけるようにホーゲルを見た。\n「どうして……彼らは皇帝の元に？」"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "「ホーゲル……私、逃げるだけじゃ嫌なの」",
+        "reason": "ロゼッタがホーゲルに向けて自分の意思を語っており一定の近さはうかがえるが、claim のような『一緒に行こう』という協同行動の呼びかけではない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "「ホーゲル……私、逃げるだけじゃ嫌なの」\nロゼッタは拳を握りしめる。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "ホーゲルが叫ぶ",
+        "reason": "ホーゲル側からロゼッタに注意を向ける場面で、相互作用の存在は補強するが、ally 関係そのものの直接証拠にはならない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ホーゲルが叫ぶ\n「ロゼッタ！　近接は絶対に不利だ！　あいつは——」"
+      }
+    ],
+    "evidence_summary": "ロゼッタは問いかけるようにホーゲルを見た。 / 「ホーゲル……私、逃げるだけじゃ嫌なの」 / ホーゲルが叫ぶ",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000132",
+    "source_item_id": "item_0132",
+    "item_type": "relation",
+    "claim": "そのためなら……俺は手を貸す",
+    "memory_text": "そのためなら……俺は手を貸す",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "「ホーゲル……私、逃げるだけじゃ嫌なの」",
+        "reason": "ロゼッタがホーゲルに向けて自分の意思を示しており、協働の文脈に近いが、ホーゲルを助ける・手を貸すという明示的な支援関係までは示していない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "「ホーゲル……私、逃げるだけじゃ嫌なの」\nロゼッタは拳を握りしめる。"
+      },
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタは問いかけるようにホーゲルを見た。",
+        "reason": "両者の直接的なやり取りは確認できるが、これは単なる相互作用の描写であり、同盟・協力関係そのものの証拠にはならない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタは問いかけるようにホーゲルを見た。\n「どうして……彼らは皇帝の元に？」"
+      }
+    ],
+    "evidence_summary": "「ホーゲル……私、逃げるだけじゃ嫌なの」 / ロゼッタは問いかけるようにホーゲルを見た。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000144",
+    "source_item_id": "item_0144",
+    "item_type": "event",
+    "claim": "ホーゲルがロゼッタに話しかける",
+    "memory_text": "ホーゲルがロゼッタに話しかける",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+        "reason": "ホーゲルがロゼッタに対して能動的に働きかけている点は近いが、行為は『見せる』であり『話しかける』ではない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。\nロゼッタの義眼が微かに光を宿した。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "ロゼッタの背後でホーゲルが震えた声で叫ぶ。",
+        "reason": "ホーゲルの発話行為自体は示唆されるが、ロゼッタに向けて話しかけたとは明示されていない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "ロゼッタの背後でホーゲルが震えた声で叫ぶ。"
+      }
+    ],
+    "evidence_summary": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。 / ロゼッタの背後でホーゲルが震えた声で叫ぶ。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000146",
+    "source_item_id": "item_0146",
+    "item_type": "event",
+    "claim": "ロゼッタが目を覚ます",
+    "memory_text": "ロゼッタが目を覚ます",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。",
+        "reason": "ロゼッタが眠っている状態は示すが、目覚めた事実は示していないため、反対方向の関連証拠にとどまる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。",
+        "reason": "同段落の『意識は薄れかけている』と合わせて、覚醒ではなく意識低下の場面を示している。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。\nロゼッタの視界は揺れていた。\n意識は薄れかけている。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "追いついたホーゲルが声をかけるが、ロゼッタにはもう聞こえていない。",
+        "reason": "外界への反応が失われている描写であり、目を覚ました出来事の支持にはならない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "追いついたホーゲルが声をかけるが、ロゼッタにはもう聞こえていない。\n彼女は、記憶の底で“何かが開く”感覚に飲み込まれる。"
+      }
+    ],
+    "evidence_summary": "眠りこむロゼッタを前に、ホーゲルはゆっくりと、ロゼッタに”見せられない”ログを見ていた。 / ロゼッタの四肢が固定され、首元に抑制装置が嵌められる。 / 追いついたホーゲルが声をかけるが、ロゼッタにはもう聞こえていない。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000148",
+    "source_item_id": "item_0148",
+    "item_type": "event",
+    "claim": "ロゼッタが衝撃波を放つ",
+    "memory_text": "ロゼッタが衝撃波を放つ",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+        "reason": "揺れという衝撃的現象は描かれているが、ロゼッタ自身が衝撃波を放ったのではなく、むしろその影響を受けて吹き飛ばされている。claim の核心動作を支えない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "皇帝の影は、スパルタカスを地面に叩きつけた。\n精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "ロゼッタの身体が勝手に動き出す。",
+        "reason": "ロゼッタの行動開始を示す関連描写ではあるが、衝撃波を放つという具体的行為までは示していない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 6,
+        "source_paragraph": "ロゼッタの身体が勝手に動き出す。"
+      }
+    ],
+    "evidence_summary": "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。 / ロゼッタの身体が勝手に動き出す。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000158",
+    "source_item_id": "item_0158",
+    "item_type": "event",
+    "claim": "ロゼッタの右腕ユニットが再生不能になる",
+    "memory_text": "ロゼッタの右腕ユニットが再生不能になる",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "ロゼッタの右腕が震える。",
+        "reason": "右腕に何らかの異常・変化が起きていることは示すが、再生不能という核心には届かない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ロゼッタの右腕が震える。\n覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。",
+        "reason": "右腕周辺の機能異常や不安定さを補足するが、損傷や再生不能性は示していない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ロゼッタの右腕が震える。\n覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。"
+      }
+    ],
+    "evidence_summary": "ロゼッタの右腕が震える。 / 覚醒したばかりで制御の効かない機能が、彼女の意志に呼応する。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000159",
+    "source_item_id": "item_0159",
+    "item_type": "event",
+    "claim": "ホーゲルがロゼッタに新しい義手を装着する",
+    "memory_text": "ホーゲルがロゼッタに新しい義手を装着する",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+        "reason": "義手に関する最も近い記述であり、ホーゲルがロゼッタの義手の状態を見ていることは分かるが、新しい義手の装着までは示していない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。"
+      }
+    ],
+    "evidence_summary": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000160",
+    "source_item_id": "item_0160",
+    "item_type": "event",
+    "claim": "ホーゲルがロゼッタのために武器を作る",
+    "memory_text": "ホーゲルがロゼッタのために武器を作る",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_5",
+        "text": "ホーゲルはロゼッタに即席盾を手渡した。",
+        "reason": "ロゼッタのために装備品を用意した可能性を示す唯一の近接証拠だが、武器ではなく盾であり、作ったことも直接書かれていない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ホーゲルはロゼッタに即席盾を手渡した。\n金属板と衝撃材を合わせた、粗いが強固な盾。"
+      }
+    ],
+    "evidence_summary": "ホーゲルはロゼッタに即席盾を手渡した。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000163",
+    "source_item_id": "item_0163",
+    "item_type": "event",
+    "claim": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+    "memory_text": "ロゼッタとホーゲルが廃都市南部の旧式自走砲基地跡に身を隠す。",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_6",
+        "text": "夜の廃都市は、息を潜めた獣のようだった。",
+        "reason": "舞台が廃都市であることには触れているが、南部・旧式自走砲基地跡・身を隠す行為は示していない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "前回の続きです。ここまで読んでいただいてありがとうございます。\n夜の廃都市は、息を潜めた獣のようだった。\n高架道路の骨組みだけが残った影の下、\nロゼッタはホーゲル製の即席武器――スクラップ・ブレードを握り直す。"
+      },
+      {
+        "candidate_id": "cand_1",
+        "text": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。",
+        "reason": "ロゼッタとホーゲルが同じ場面にいることは分かるが、隠れていることや具体的な場所は不明。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。\nロゼッタの義眼が微かに光を宿した。"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "追撃者の影が崩落孔から飛び降りてきた。",
+        "reason": "追われている状況はうかがえるが、二人が基地跡に身を隠したという核心事実の直接証拠にはならない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "追撃者の影が崩落孔から飛び降りてきた。\n赤い単眼レンズを持つ黒い強化兵。\nその姿を見た瞬間、ロゼッタの内部記憶が再びフラッシュする。"
+      }
+    ],
+    "evidence_summary": "夜の廃都市は、息を潜めた獣のようだった。 / ホーゲルは古びた端末のスクリーンに浮かぶ「極秘：帝国崩壊報告書」をロゼッタに見せる。 / 追撃者の影が崩落孔から飛び降りてきた。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000175",
+    "source_item_id": "item_0175",
+    "item_type": "event",
+    "claim": "ロゼッタとホーゲルが装甲車に向かう",
+    "memory_text": "ロゼッタとホーゲルが装甲車に向かう",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+        "reason": "二人が同時にある対象へ接近して身を隠した行動は示すが、対象が装甲車であることも、『装甲車に向かう』という移動の核心も直接は示していない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "ロゼッタとホーゲルはその陰に身を滑り込ませた。"
+      }
+    ],
+    "evidence_summary": "ロゼッタとホーゲルはその陰に身を滑り込ませた。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000178",
+    "source_item_id": "item_0178",
+    "item_type": "event",
+    "claim": "ロゼッタと皇帝のデュエルが始まる。",
+    "memory_text": "ロゼッタと皇帝のデュエルが始まる。",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "壱式がロゼッタをロックオンする。",
+        "reason": "対立や戦闘準備を示す可能性はあるが、皇帝とのデュエル開始そのものは示していない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "壱式がロゼッタをロックオンする。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "ロゼッタの身体が勝手に動き出す。",
+        "reason": "ロゼッタ側の異変・行動開始は示すが、デュエル開始や相手が皇帝であることは確認できない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "ロゼッタの身体が勝手に動き出す。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "ロゼッタの本能が覚醒する。",
+        "reason": "戦闘に向かう心理・状態変化の示唆にはなるが、デュエルの発生を直接支える証拠ではない。",
+        "unit_score": 0,
+        "best_support_score": 0,
+        "direct_support": false,
+        "support_labels": [],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "ロゼッタの本能が覚醒する。"
+      }
+    ],
+    "evidence_summary": "壱式がロゼッタをロックオンする。 / ロゼッタの身体が勝手に動き出す。 / ロゼッタの本能が覚醒する。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000182",
+    "source_item_id": "item_0182",
+    "item_type": "event",
+    "claim": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+    "memory_text": "ロゼッタが皇帝に突進し、戦闘が始まる。",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。",
+        "reason": "戦闘的な接触が始まっていることは示すが、行動主体は皇帝であり、claim の『ロゼッタが皇帝に突進』とは一致しない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。\n黒い影が一瞬で間合いを消し、巨大な剣が横薙ぎに走る。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+        "reason": "衝突・戦闘の結果らしき描写ではあるが、やはりロゼッタの突進や戦闘開始の契機を直接支えていない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "皇帝の影は、スパルタカスを地面に叩きつけた。\n精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。"
+      }
+    ],
+    "evidence_summary": "皇帝の踏み込みは、ロゼッタのセンサーが追いつくより速かった。 / 精神世界が地震のように揺れ、ロゼッタは吹き飛ばされる。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000183",
+    "source_item_id": "item_0183",
+    "item_type": "event",
+    "claim": "ロゼッタが皇帝に傷を負わせる。",
+    "memory_text": "ロゼッタが皇帝に傷を負わせる。",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_6",
+        "text": "ロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+        "reason": "ロゼッタが皇帝に攻撃を試みたことは示すが、斬撃は逸らされており、傷を負わせた事実の支持にはならない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "皇帝が黒剣を横に流す。\nロゼッタの斬撃は逸らされた──だがそこで終わらない。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "皇帝が黒剣を横に流す。",
+        "reason": "皇帝がロゼッタの攻撃を受け流した流れを補強するが、被傷の発生は示していない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "皇帝が黒剣を横に流す。\nロゼッタの斬撃は逸らされた──だがそこで終わらない。"
+      }
+    ],
+    "evidence_summary": "ロゼッタの斬撃は逸らされた──だがそこで終わらない。 / 皇帝が黒剣を横に流す。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000186",
+    "source_item_id": "item_0186",
+    "item_type": "event",
+    "claim": "皇帝がコード《皇帝威臨》を起動する",
+    "memory_text": "皇帝がコード《皇帝威臨》を起動する",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "「帝国皇帝──コード：《皇帝威臨》」",
+        "reason": "《皇帝威臨》というコード名が皇帝に対応していることは示すが、起動行為自体は示していない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "「帝国皇帝──コード：《皇帝威臨》」"
+      },
+      {
+        "candidate_id": "cand_1",
+        "text": "スパルタカスプログラムが起動しようとするが、",
+        "reason": "起動という動詞は出るが、対象はスパルタカスプログラムであり、《皇帝威臨》の起動ではない。",
+        "unit_score": 10,
+        "best_support_score": 10,
+        "direct_support": false,
+        "support_labels": [
+          "event_predicate_match",
+          "event_pattern"
+        ],
+        "focus_match_words": [
+          "起動",
+          "起動しよう"
+        ],
+        "result_rank": 1,
+        "source_paragraph": "スパルタカスプログラムが起動しようとするが、\n皇帝のオリジンがそれを押さえつけている。"
+      }
+    ],
+    "evidence_summary": "「帝国皇帝──コード：《皇帝威臨》」 / スパルタカスプログラムが起動しようとするが、",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000187",
+    "source_item_id": "item_0187",
+    "item_type": "event",
+    "claim": "ロゼッタが皇帝に挑む",
+    "memory_text": "ロゼッタが皇帝に挑む",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "皇帝の握る黒手が、ロゼッタの腕を掴む。",
+        "reason": "ロゼッタと皇帝の直接的な接触が描かれており、両者の対峙場面の存在はうかがえるが、挑む主体は皇帝側であり、ロゼッタが皇帝に挑戦したとは言えない。",
+        "unit_score": 4,
+        "best_support_score": 4,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match",
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "皇帝の握る黒手が、ロゼッタの腕を掴む。"
+      },
+      {
+        "candidate_id": "cand_2",
+        "text": "ロゼッタは瞠目する。",
+        "reason": "ロゼッタの反応は示されるが、驚愕であって挑戦・対抗の行為ではない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタは瞠目する。\n皇帝が、剣闘士——？"
+      },
+      {
+        "candidate_id": "cand_3",
+        "text": "皇帝が、剣闘士——？",
+        "reason": "皇帝の存在認識は示されるが、ロゼッタが皇帝に挑むというイベントの発生を直接支えない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 2,
+        "source_paragraph": "ロゼッタは瞠目する。\n皇帝が、剣闘士——？"
+      }
+    ],
+    "evidence_summary": "皇帝の握る黒手が、ロゼッタの腕を掴む。 / ロゼッタは瞠目する。 / 皇帝が、剣闘士——？",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000190",
+    "source_item_id": "item_0190",
+    "item_type": "event",
+    "claim": "ロゼッタが皇帝に蹴撃を放つ",
+    "memory_text": "ロゼッタが皇帝に蹴撃を放つ",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_4",
+        "text": "ロゼッタの斬撃は逸らされた──だがそこで終わらない。",
+        "reason": "ロゼッタが攻撃を継続していることは示すが、攻撃の種類は斬撃であり蹴撃ではない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "皇帝が黒剣を横に流す。\nロゼッタの斬撃は逸らされた──だがそこで終わらない。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "ロゼッタの身体が地面を蹴るでもなく、",
+        "reason": "「蹴る」という語はあるが、地面を蹴ることすらしていないという文脈であり、皇帝への蹴撃を示す証拠にはならない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタの身体が地面を蹴るでもなく、\n宙で方向転換し、獣のように皇帝の懐へ潜り込む。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "宙で方向転換し、獣のように皇帝の懐へ潜り込む。",
+        "reason": "皇帝へ接近したことは示すが、その後に蹴りを放ったとは書かれていない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタの身体が地面を蹴るでもなく、\n宙で方向転換し、獣のように皇帝の懐へ潜り込む。"
+      }
+    ],
+    "evidence_summary": "ロゼッタの斬撃は逸らされた──だがそこで終わらない。 / ロゼッタの身体が地面を蹴るでもなく、 / 宙で方向転換し、獣のように皇帝の懐へ潜り込む。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000194",
+    "source_item_id": "item_0194",
+    "item_type": "event",
+    "claim": "皇帝がスパルタカスを制御できないことを明かす",
+    "memory_text": "皇帝がスパルタカスを制御できないことを明かす",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_3",
+        "text": "戦いを支え、動きを導き、彼女の全身を“戦闘の鬼”へと変貌させていた魂は……皇帝との精神領域戦の末、砕かれ、５つに分裂して世界へ四散した。",
+        "reason": "皇帝とスパルタカス側の魂との対立は示すが、皇帝が制御不能を明かした事実は示していない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "さっきまで耳の奥で怒鳴りつづけていた、あの荒々しい声。\n戦いを支え、動きを導き、彼女の全身を“戦闘の鬼”へと変貌させていた魂は……皇帝との精神領域戦の末、砕かれ、５つに分裂して世界へ四散した。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "そして皇帝は“器”を狩りにきた。",
+        "reason": "スパルタカスの核の喪失と皇帝の行動は示されるが、『制御できないことを明かす』という出来事の核心には直接つながらない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタの魂は空っぽ。\nスパルタカスの核も、散り散りになって失われた。\nそして皇帝は“器”を狩りにきた。"
+      },
+      {
+        "candidate_id": "cand_5",
+        "text": "「皇帝はな、種の浸食率が100％を超えても精神を侵されなかった。むしろ……共生したんだ。誰より美しく、誰より強く。」",
+        "reason": "皇帝の異常性や共生状態の説明であり、スパルタカスを制御できないという告白内容とは別の情報である。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "「皇帝はな、種の浸食率が100％を超えても精神を侵されなかった。むしろ……共生したんだ。誰より美しく、誰より強く。」"
+      }
+    ],
+    "evidence_summary": "戦いを支え、動きを導き、彼女の全身を“戦闘の鬼”へと変貌させていた魂は……皇帝との精神領域戦の末、砕かれ、５つに分裂して世界へ四散した。 / そして皇帝は“器”を狩りにきた。 / 「皇帝はな、種の浸食率が100％を超えても精神を侵されなかった。むしろ……共生したんだ。誰より美しく、誰より強く。」",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000201",
+    "source_item_id": "item_0201",
+    "item_type": "event",
+    "claim": "皇帝がホーゲルを攻撃する",
+    "memory_text": "皇帝がホーゲルを攻撃する",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "皇帝のオリジンがそれを押さえつけている。",
+        "reason": "皇帝側の能動的行為を示す唯一の候補だが、対象がホーゲルではなく、攻撃とも断定できないため核心支持にはならない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "スパルタカスプログラムが起動しようとするが、\n皇帝のオリジンがそれを押さえつけている。"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。",
+        "reason": "ホーゲルの登場は確認できるが、皇帝との接触や攻撃対象であることは示されていない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "object_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ホーゲルが錆びた端末でレーダーを確認しながら低く言う。"
+      }
+    ],
+    "evidence_summary": "皇帝のオリジンがそれを押さえつけている。 / ホーゲルが錆びた端末でレーダーを確認しながら低く言う。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000202",
+    "source_item_id": "item_0202",
+    "item_type": "event",
+    "claim": "ロゼッタが帝国軍に捕獲される",
+    "memory_text": "ロゼッタが帝国軍に捕獲される",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_5",
+        "text": "〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉",
+        "reason": "ロゼッタが帝国側の管理・処置対象になった可能性を示す最も近い証拠だが、捕獲という出来事や帝国軍による実行は明示されていない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "**【帝国中央研究院・極秘文書】\n〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉"
+      },
+      {
+        "candidate_id": "cand_4",
+        "text": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+        "reason": "ロゼッタが何らかの封印を受けた後の状態を示すが、捕獲の発生や帝国軍との直接的な関与は不明である。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 3,
+        "source_paragraph": "封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった"
+      }
+    ],
+    "evidence_summary": "〈対象個体 RZ-013 “ロゼッタ” 封印処置報告〉 / 封印後、帝国は崩壊し、ロゼッタの存在は“禁忌の伝説”になった",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000203",
+    "source_item_id": "item_0203",
+    "item_type": "unresolved",
+    "claim": "赤髪の少女",
+    "memory_text": "赤髪の少女",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+        "reason": "『赤髪の少女』という対象の存在自体は確認できるが、identity_gap としての未解決性や正体不明性を直接示す文ではないため、限定的な関連証拠にとどまる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。"
+      }
+    ],
+    "evidence_summary": "まるで「赤髪の少女」を識別して追跡しているかのように光が収束する。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000204",
+    "source_item_id": "item_0204",
+    "item_type": "unresolved",
+    "claim": "静域の室",
+    "memory_text": "静域の室",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_1",
+        "text": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+        "reason": "「静域の室」という対象の実在と設置自体は示しているが、未解決の謎・空白情報として扱われていることまでは示していないため。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 1,
+        "source_paragraph": "廃都圏地下第七区画に封印施設“静域の室”を設置。\n所在は機密扱いとし、記録上は“実験区画崩落に伴う消失”として偽装。"
+      }
+    ],
+    "evidence_summary": "廃都圏地下第七区画に封印施設“静域の室”を設置。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  },
+  {
+    "memory_id": "mem_000210",
+    "source_item_id": "item_0210",
+    "item_type": "world_constraint",
+    "claim": "ロゼッタは人工心臓を持っている。",
+    "memory_text": "ロゼッタは人工心臓を持っている。",
+    "judgement_status": "unsupported",
+    "memory_status": "excluded",
+    "confidence": "low",
+    "use_in_phase2": false,
+    "phase2_usage": "excluded",
+    "evidence": [
+      {
+        "candidate_id": "cand_5",
+        "text": "ロゼッタが飛び出す。スクラップ・ブレードを構える。",
+        "reason": "ロゼッタに義手があることは身体の一部が人工物である可能性を示すが、人工心臓の有無とは別問題であり、claim の核心には届かない。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 4,
+        "source_paragraph": "ロゼッタが飛び出す。スクラップ・ブレードを構える。\n義手が重い――だが、足はまだ速い。"
+      },
+      {
+        "candidate_id": "cand_6",
+        "text": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+        "reason": "義手の存在をより明確に示すが、人工心臓については何も述べていないため、せいぜい周辺的関連にとどまる。",
+        "unit_score": 2,
+        "best_support_score": 2,
+        "direct_support": false,
+        "support_labels": [
+          "subject_match"
+        ],
+        "focus_match_words": [],
+        "result_rank": 5,
+        "source_paragraph": "ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。"
+      }
+    ],
+    "evidence_summary": "ロゼッタが飛び出す。スクラップ・ブレードを構える。 / ホーゲルはぜいぜいと肩で息をしながら、ロゼッタの壊れた義手を確認した。",
+    "notes": "Unsupported item. Excluded from Phase2 memory; keep for error analysis."
+  }
+]
